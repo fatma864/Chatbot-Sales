@@ -1,0 +1,45 @@
+Traceback (most recent call last):
+  File "<string>", line 9, in <module>
+  File "D:\Chatbot sales\.venv\lib\site-packages\sentence_transformers\util\decorators.py", line 46, in wrapper
+    return func(*args, **kwargs)
+  File "D:\Chatbot sales\.venv\lib\site-packages\sentence_transformers\sentence_transformer\model.py", line 194, in __init__
+    super().__init__(
+  File "D:\Chatbot sales\.venv\lib\site-packages\sentence_transformers\base\model.py", line 236, in __init__
+    modules, self.module_kwargs = self._load_modules(
+  File "D:\Chatbot sales\.venv\lib\site-packages\sentence_transformers\base\model.py", line 1081, in _load_modules
+    return self._load_config_modules(model_name_or_path, **load_kwargs)
+  File "D:\Chatbot sales\.venv\lib\site-packages\sentence_transformers\base\model.py", line 1298, in _load_config_modules
+    module = module_class.load(
+  File "D:\Chatbot sales\.venv\lib\site-packages\sentence_transformers\base\modules\transformer.py", line 2635, in load
+    return cls(model_name_or_path=model_name_or_path, **init_kwargs)
+  File "D:\Chatbot sales\.venv\lib\site-packages\sentence_transformers\util\decorators.py", line 92, in wrapper
+    return func(*args, **kwargs)
+  File "D:\Chatbot sales\.venv\lib\site-packages\sentence_transformers\base\modules\transformer.py", line 847, in __init__
+    self.model = self._load_model(
+  File "D:\Chatbot sales\.venv\lib\site-packages\sentence_transformers\base\modules\transformer.py", line 2337, in _load_model
+    return model_cls.from_pretrained(model_name_or_path, config=config, **model_kwargs)
+  File "D:\Chatbot sales\.venv\lib\site-packages\transformers\models\auto\auto_factory.py", line 402, in from_pretrained
+    return model_class.from_pretrained(
+  File "D:\Chatbot sales\.venv\lib\site-packages\transformers\modeling_utils.py", line 4313, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(model, state_dict, checkpoint_files, load_config)
+  File "D:\Chatbot sales\.venv\lib\site-packages\transformers\modeling_utils.py", line 4456, in _load_pretrained_model
+    loading_info, disk_offload_index = convert_and_load_state_dict_in_model(
+  File "D:\Chatbot sales\.venv\lib\site-packages\transformers\core_model_loading.py", line 1754, in convert_and_load_state_dict_in_model
+    realized_value = mapping.convert(
+  File "D:\Chatbot sales\.venv\lib\site-packages\transformers\core_model_loading.py", line 1008, in convert
+    collected_tensors = self.materialize_tensors()
+  File "D:\Chatbot sales\.venv\lib\site-packages\transformers\core_model_loading.py", line 970, in materialize_tensors
+    tensors = [future.result() for future in tensors if future.result() is not None]
+  File "D:\Chatbot sales\.venv\lib\site-packages\transformers\core_model_loading.py", line 970, in <listcomp>
+    tensors = [future.result() for future in tensors if future.result() is not None]
+  File "C:\Users\iamasd\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "C:\Users\iamasd\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "C:\Users\iamasd\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "D:\Chatbot sales\.venv\lib\site-packages\transformers\core_model_loading.py", line 1262, in _job
+    return _materialize_copy(tensor, device, dtype)
+  File "D:\Chatbot sales\.venv\lib\site-packages\transformers\core_model_loading.py", line 1240, in _materialize_copy
+    tensor = tensor.to(device=device, dtype=dtype)
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 8388608 bytes.

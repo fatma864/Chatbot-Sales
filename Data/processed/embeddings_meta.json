@@ -1,0 +1,10 @@
+{
+  "model": "D:\\hf_cache\\hub\\models--BAAI--bge-m3\\snapshots\\5617a9f61b028005a4858fdac845db406aefb181",
+  "count": 209,
+  "dim": 1024,
+  "text_field": "index_text",
+  "embedding_text_strategy": "top_level_index_text_or_metadata_plus_page_content",
+  "chunks_file": "D:\\Chatbot sales\\Data\\processed\\chunks.json",
+  "fingerprint": "198c7dab3bc782df7c7994d9b7ada355eadf378e74ee3c1cf254cfdd3c3f3386",
+  "created_at": "2026-10-16T18:13:00+00:00"
+}

@@ -1,0 +1,1008 @@
+[
+  {
+    "id": "pos_price_direct",
+    "question": "كام سعر برنامج Select POS؟",
+    "product": "Select POS",
+    "intent": "pricing",
+    "category": "pos_pricing",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "cf62f6620216e025",
+      "dd5822de51da3c50",
+      "5819db20f356f1fa"
+    ],
+    "must_contain": [
+      "4,000"
+    ],
+    "notes": "Select POS cost is documented as 4,000 EGP one-time payment with 1 year free support."
+  },
+  {
+    "id": "pos_price_english",
+    "question": "How much does Select POS cost?",
+    "product": "Select POS",
+    "intent": "pricing",
+    "category": "pos_pricing",
+    "language": "en",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "cf62f6620216e025",
+      "dd5822de51da3c50"
+    ],
+    "must_contain": [
+      "4,000"
+    ],
+    "notes": "English pricing query targeting Select POS 4,000 EGP."
+  },
+  {
+    "id": "pos_price_implicit",
+    "question": "سعر برنامج الكاشير كام وتكلفته بتدفع إزاي؟",
+    "product": "Select POS",
+    "intent": "pricing",
+    "category": "pos_pricing",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "cf62f6620216e025",
+      "dd5822de51da3c50"
+    ],
+    "must_contain": [
+      "4,000"
+    ],
+    "notes": "Implicit product mention (cashier software) mapping to Select POS price and one-time payment structure."
+  },
+  {
+    "id": "pos_offline_capability",
+    "question": "هل Select POS بيشتغل بدون إنترنت لو النت فصل؟",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "pos_features",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "6c6aabf2a2d0d662",
+      "ad3e75373a2233a5"
+    ],
+    "must_contain": [
+      "بدون إنترنت"
+    ],
+    "notes": "FAQ and objections verify that Select POS runs without internet."
+  },
+  {
+    "id": "pos_offline_english",
+    "question": "Can Select POS operate completely offline when the internet goes down?",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "pos_features",
+    "language": "en",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "6c6aabf2a2d0d662",
+      "ad3e75373a2233a5"
+    ],
+    "must_contain": [
+      "بدون إنترنت"
+    ],
+    "notes": "English inquiry regarding Select POS offline mode."
+  },
+  {
+    "id": "pos_branches_limitation",
+    "question": "عندي فرعين وعايز أربطهم على Select POS، هل البرنامج بيدعم أكتر من فرع؟",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "pos_features",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "6c6aabf2a2d0d662",
+      "8988fb00cc6180b3",
+      "b1bf05e2610eeca6"
+    ],
+    "must_contain": [
+      "فرع واحد"
+    ],
+    "notes": "Corpus explicitly specifies that Select POS supports only ONE branch (فرع واحد) and one warehouse."
+  },
+  {
+    "id": "pos_multiple_cashiers_single_branch",
+    "question": "هل أقدر أشغل أكتر من نقطة بيع أو كاشير في نفس الفرع؟",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "pos_features",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "7237d13b4d715ee1",
+      "f19c7f3dadbd8a02",
+      "6c6aabf2a2d0d662"
+    ],
+    "must_contain": [
+      "أكثر من نقطة بيع"
+    ],
+    "notes": "Select POS allows multiple cashiers/points of sale within the single branch."
+  },
+  {
+    "id": "pos_discounts_promotions",
+    "question": "هل Select POS بيدعم تطبيق الخصومات بالنسبة المئوية والعروض الترويجية؟",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "pos_features",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "b571653a827273de",
+      "015fae3d4a7e731a"
+    ],
+    "must_contain": [
+      "الخصم بالنسبة المئوية"
+    ],
+    "notes": "Explicit support for percentage/fixed discounts and offers in Select POS."
+  },
+  {
+    "id": "pos_restaurants_cafes",
+    "question": "عندي مطعم وكافيه، إيه الوظائف اللي بيقدمها Select POS لإدارة الطاولات وقائمة الطعام؟",
+    "product": "Select POS",
+    "intent": "business_use_case",
+    "category": "pos_business_use_cases",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "7543858e0667ee68",
+      "91ddeebc8db0791d",
+      "6707db4c46a8a849"
+    ],
+    "must_contain": [
+      "الطاولات"
+    ],
+    "notes": "Extensive support for restaurants, dining rooms, table merging/splitting, and menu management."
+  },
+  {
+    "id": "pos_kitchen_printer",
+    "question": "هل Select POS بيدعم طباعة طلبات المطبخ وطابعات الإيصالات الحرارية؟",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "pos_features",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "ec0319dc3afd53c6",
+      "844d6d2eae36d403",
+      "91ddeebc8db0791d"
+    ],
+    "must_contain": [
+      "طباعة طلبات المطبخ"
+    ],
+    "notes": "Support for thermal receipt printers and kitchen order printing."
+  },
+  {
+    "id": "pos_ceramics_tiles_conversion",
+    "question": "عندي محل سيراميك وببيع بالمتر والكرتونة، هل البرنامج بيدعم تحويل الوحدات في السيراميك؟",
+    "product": "Select POS",
+    "intent": "business_use_case",
+    "category": "pos_business_use_cases",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "8036c9003ed61515",
+      "016f80f251e94b28",
+      "8360e05240471084"
+    ],
+    "must_contain": [
+      "السيراميك"
+    ],
+    "notes": "Dedicated ceramics support: conversion between square meters, boxes, and individual tiles."
+  },
+  {
+    "id": "pos_shifts_cashier_closing",
+    "question": "إزاي السيستم بيتعامل مع الشيفتات وتقفيل نقدية الكاشير في نهاية اليوم؟",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "pos_features",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "0d1d2e9479aa01d2",
+      "1d0dbf91b28be765",
+      "bef0343f49d2e1c9"
+    ],
+    "must_contain": [
+      "الشيفت"
+    ],
+    "notes": "Shift management, opening/closing cashier drawers, daily reconciliation reports."
+  },
+  {
+    "id": "pos_held_invoices",
+    "question": "لو زبون نسي محفظته وهو بيحاسب، هل أقدر أعلق الفاتورة وأخدم زبون تاني؟",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "pos_features",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "dec5abf82ba73a5d",
+      "b571653a827273de"
+    ],
+    "must_contain": [
+      "تعليق الفاتورة"
+    ],
+    "notes": "Select POS explicitly supports holding invoices (الفواتير المعلقة) and resuming them later."
+  },
+  {
+    "id": "pos_delivery_orders",
+    "question": "هل يوجد نظام لإدارة وتوصيل طلبات الدليفري وتحديد الطيار في Select POS؟",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "pos_features",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "7f2e2ae4eb7f93ae",
+      "a8296052fdce52b5",
+      "decbea68a8db2822"
+    ],
+    "must_contain": [
+      "التوصيل"
+    ],
+    "notes": "Dedicated delivery functionality, assigning drivers/couriers, and delivery tracking."
+  },
+  {
+    "id": "erp_price_core_modules",
+    "question": "ما هو سعر الباقة الأساسية في Select ERP وما هي الموديولات التي تشملها؟",
+    "product": "Select ERP",
+    "intent": "pricing",
+    "category": "erp_pricing",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "847b001da5dd477d",
+      "530937e7d8797cc9",
+      "2054af18dc854ee3"
+    ],
+    "must_contain": [
+      "35,000"
+    ],
+    "notes": "Core package price is 35,000 EGP comprising Accounts, Sales, Purchases, Warehouses."
+  },
+  {
+    "id": "erp_price_core_english",
+    "question": "What is the cost of the core module package in Select ERP and what does it include?",
+    "product": "Select ERP",
+    "intent": "pricing",
+    "category": "erp_pricing",
+    "language": "en",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "847b001da5dd477d",
+      "530937e7d8797cc9",
+      "2054af18dc854ee3"
+    ],
+    "must_contain": [
+      "35,000"
+    ],
+    "notes": "English query for Select ERP core package price (35,000 EGP)."
+  },
+  {
+    "id": "erp_price_hr_module",
+    "question": "كام سعر موديول الموارد البشرية HR في Select ERP؟",
+    "product": "Select ERP",
+    "intent": "pricing",
+    "category": "erp_pricing",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "36fa80e237766aa0",
+      "2054af18dc854ee3",
+      "821f74581696e206"
+    ],
+    "must_contain": [
+      "25,000"
+    ],
+    "notes": "HR module starts from 25,000 EGP."
+  },
+  {
+    "id": "erp_hr_features",
+    "question": "ما هي وظائف موديول HR لإدارة الموظفين والرواتب والجزاءات؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "a8579c92533830f0",
+      "1b221955c7fdf08b",
+      "efac79a464d6d338"
+    ],
+    "must_contain": [
+      "الموارد البشرية"
+    ],
+    "notes": "HR module covers employees, attendance, penalties, advances, leaves, and dues."
+  },
+  {
+    "id": "erp_subscription_vs_ownership",
+    "question": "هل Select ERP بنظام اشتراك شهري أم شراء وترخيص ملكية دائمة؟",
+    "product": "Select ERP",
+    "intent": "pricing",
+    "category": "erp_pricing",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "3892a5c1c3378f33",
+      "124f9a479079b527",
+      "082d807d14c9ef20"
+    ],
+    "must_contain": [
+      "اشتراك شهري"
+    ],
+    "notes": "Select ERP is perpetual customer ownership without recurring monthly subscriptions."
+  },
+  {
+    "id": "erp_ownership_english",
+    "question": "Does Select ERP require a recurring monthly subscription or is it perpetual ownership?",
+    "product": "Select ERP",
+    "intent": "pricing",
+    "category": "erp_pricing",
+    "language": "en",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "3892a5c1c3378f33",
+      "124f9a479079b527"
+    ],
+    "must_contain": [
+      "اشتراك شهري"
+    ],
+    "notes": "English version verifying ownership license vs monthly subscription."
+  },
+  {
+    "id": "erp_fifo_inventory",
+    "question": "هل نظام المخازن في Select ERP يدعم تقييم المخزون بطريقة FIFO ومتوسط التكلفة؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "a9ffe60e287dbd39",
+      "4d7e41ff236f2c36",
+      "44160e3feba89865"
+    ],
+    "must_contain": [
+      "FIFO"
+    ],
+    "notes": "Select ERP explicitly supports FIFO, LIFO, and Average Cost methods."
+  },
+  {
+    "id": "erp_fifo_english",
+    "question": "Which inventory costing methods are supported in Select ERP?",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "en",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "a9ffe60e287dbd39",
+      "4d7e41ff236f2c36"
+    ],
+    "must_contain": [
+      "FIFO"
+    ],
+    "notes": "English query for inventory costing methods."
+  },
+  {
+    "id": "erp_installments_module",
+    "question": "هل يوجد موديول لإدارة مبيعات التقسيط وحسابات الأقساط الشهرية في Select ERP؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "f1c5828e4a8137d4",
+      "f4e12f67d42a74a8",
+      "f65aee6d3e0a2715"
+    ],
+    "must_contain": [
+      "الأقساط"
+    ],
+    "notes": "Optional installment module (15,000 EGP) managing files, late fees, early settlement."
+  },
+  {
+    "id": "erp_manufacturing_assembly",
+    "question": "ما هي إمكانيات موديول الإنتاج والتجميع وأوامر التصنيع في Select ERP؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "7a84dfbf8165b4d2",
+      "7773df9f8eaf3f19",
+      "ac0279249bdaa517",
+      "464a6f6a34f2863a"
+    ],
+    "must_contain": [
+      "التصنيع"
+    ],
+    "notes": "Covers production recipes, assembly, and manufacturing orders."
+  },
+  {
+    "id": "erp_projects_contracting",
+    "question": "عندي شركة مقاولات، هل Select ERP يغطي إدارة المشروعات والمستخلصات؟",
+    "product": "Select ERP",
+    "intent": "business_use_case",
+    "category": "erp_business_use_cases",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "525b5be24a9d81c3",
+      "8cf6f9616b2cb6f6",
+      "d530f4398a371978"
+    ],
+    "must_contain": [
+      "المستخلصات"
+    ],
+    "notes": "Projects and contracting module covering project phases, extractions, and contractor dues."
+  },
+  {
+    "id": "erp_multicompany_multibranch",
+    "question": "هل يدعم Select ERP إدارة أكثر من شركة وأكثر من فرع ومخزن تحت نظام واحد؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "7a4876ecd5b74382",
+      "cb55494b01df1b97"
+    ],
+    "must_contain": [
+      "عدد غير محدود"
+    ],
+    "notes": "Select ERP supports unlimited companies, branches, warehouses, and users."
+  },
+  {
+    "id": "erp_item_pricing_levels",
+    "question": "ما هي مستويات الأسعار المتاحة للأصناف في Select ERP مثل الجملة والتجزئة والتقسيط؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "345fc18b50a74553",
+      "c6309831ebd32327"
+    ],
+    "must_contain": [
+      "مستويات الأسعار"
+    ],
+    "notes": "4 price tiers: Retail/General, Semi-wholesale, Wholesale, Installment."
+  },
+  {
+    "id": "erp_fixed_assets",
+    "question": "هل يحتوي Select ERP على موديول لإدارة الأصول الثابتة واحتساب إهلاكها؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "ab1c91f99d8f1bb1",
+      "3c2b0d22b20e29de",
+      "beae8475b71fa8aa"
+    ],
+    "must_contain": [
+      "الأصول الثابتة"
+    ],
+    "notes": "Fixed assets module managing asset tracking, depreciation, and asset sales."
+  },
+  {
+    "id": "erp_rental_shops",
+    "question": "هل يتوفر موديول لإدارة تأجير المحلات والحجوزات في Select ERP؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "ar",
+    "difficulty": "hard",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "1be35faf7f1fb9ea",
+      "758fce268475edc6"
+    ],
+    "must_contain": [
+      "تأجير المحلات"
+    ],
+    "notes": "Shop rental module managing units, contracts, reservations, and periodic collections."
+  },
+  {
+    "id": "erp_cloud_vs_local",
+    "question": "هل يمكن تشغيل Select ERP على سيرفر محلي Local أو رفعه على Cloud؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "erp_features",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "ffc6dcef367c6429"
+    ],
+    "must_contain": [
+      "Cloud"
+    ],
+    "notes": "Select ERP supports both on-premise local server hosting and Cloud installation."
+  },
+  {
+    "id": "comparison_pos_vs_erp_direct",
+    "question": "إيه الفرق الجوهري بين Select POS وSelect ERP؟",
+    "product": [
+      "Select POS",
+      "Select ERP"
+    ],
+    "intent": "comparison",
+    "category": "comparison",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "cb55494b01df1b97",
+      "d2c084f5357be138"
+    ],
+    "must_contain": [
+      "Select POS",
+      "Select ERP"
+    ],
+    "notes": "Direct structural comparison: ERP is unlimited multi-company/branch vs POS single branch/warehouse."
+  },
+  {
+    "id": "comparison_pos_vs_erp_english",
+    "question": "What is the key difference between Select POS and Select ERP?",
+    "product": [
+      "Select POS",
+      "Select ERP"
+    ],
+    "intent": "comparison",
+    "category": "comparison",
+    "language": "en",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "cb55494b01df1b97",
+      "d2c084f5357be138"
+    ],
+    "must_contain": [
+      "Select POS",
+      "Select ERP"
+    ],
+    "notes": "English version of POS vs ERP comparison."
+  },
+  {
+    "id": "comparison_pricing_difference",
+    "question": "أنهي أغلى في السعر، Select POS ولا Select ERP، وبكام كل واحد؟",
+    "product": [
+      "Select POS",
+      "Select ERP"
+    ],
+    "intent": "comparison",
+    "category": "comparison",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "cb55494b01df1b97",
+      "cf62f6620216e025",
+      "847b001da5dd477d",
+      "2054af18dc854ee3"
+    ],
+    "must_contain": [
+      "4,000",
+      "35,000"
+    ],
+    "notes": "Price comparison: POS is 4,000 EGP while ERP starts at 35,000 EGP."
+  },
+  {
+    "id": "comparison_branches_scale",
+    "question": "عندي سلسلة فروع ومخازن متعددة، أختار POS ولا ERP؟",
+    "product": [
+      "Select POS",
+      "Select ERP"
+    ],
+    "intent": "comparison",
+    "category": "comparison",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "cb55494b01df1b97",
+      "8988fb00cc6180b3",
+      "7a4876ecd5b74382"
+    ],
+    "must_contain": [
+      "Select ERP",
+      "Select POS"
+    ],
+    "notes": "Multi-branch enterprise requirement maps to Select ERP."
+  },
+  {
+    "id": "comparison_single_shop_recommendation",
+    "question": "عندي محل تجاري واحد وكاشير، هل محتاج ERP كامل ولا POS يكفيني؟",
+    "product": [
+      "Select POS",
+      "Select ERP"
+    ],
+    "intent": "comparison",
+    "category": "comparison",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "cb55494b01df1b97",
+      "d2c084f5357be138",
+      "9963babddb42ba0b"
+    ],
+    "must_contain": [
+      "Select POS"
+    ],
+    "notes": "Single store with cashier is best served by Select POS."
+  },
+  {
+    "id": "comparison_cost_and_modules",
+    "question": "هل Select POS يغطي موديولات الحسابات العامة وشجرة الحسابات المعقدة زي ERP؟",
+    "product": [
+      "Select POS",
+      "Select ERP"
+    ],
+    "intent": "comparison",
+    "category": "comparison",
+    "language": "ar",
+    "difficulty": "hard",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "cb55494b01df1b97",
+      "967423ade9fd3412",
+      "bf3b0b9014a1959e"
+    ],
+    "must_contain": [
+      "الحسابات"
+    ],
+    "notes": "ERP has dedicated full general ledger accounts module; POS has lightweight cash/treasury tracking."
+  },
+  {
+    "id": "objection_excel_general",
+    "question": "أنا شغال على Excel وكل حساباتي مظبوطة، ليه أحتاج برنامج مبيعات أو ERP؟",
+    "product": null,
+    "intent": "objection",
+    "category": "objection",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "80b48309eaa3e45c",
+      "8d30bb0f18c0b854"
+    ],
+    "must_contain": [
+      "Excel"
+    ],
+    "notes": "Objection handling for customers using Excel spreadsheets."
+  },
+  {
+    "id": "objection_excel_english",
+    "question": "I manage all my store inventory and sales via Excel. Why should I invest in a software system?",
+    "product": null,
+    "intent": "objection",
+    "category": "objection",
+    "language": "en",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "80b48309eaa3e45c",
+      "8d30bb0f18c0b854"
+    ],
+    "must_contain": [
+      "Excel"
+    ],
+    "notes": "English version of Excel objection handling."
+  },
+  {
+    "id": "objection_paper_notebook",
+    "question": "أنا بكتب كل حركة البيع في الدفتر ومش محتاج برامج، إيه الفرق بين السيستم والدفتر؟",
+    "product": null,
+    "intent": "objection",
+    "category": "objection",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "baf3594b0cac29f1",
+      "699ea94dcdb9c5d7"
+    ],
+    "must_contain": [
+      "دفتر"
+    ],
+    "notes": "Paper ledger objection handling for both POS and ERP."
+  },
+  {
+    "id": "objection_price_expensive",
+    "question": "البرنامج غالي جداً وميزانيتي مش مستحملة المبلغ ده، ليه التكلفة كده؟",
+    "product": null,
+    "intent": "objection",
+    "category": "objection",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "5819db20f356f1fa",
+      "6be811eabab114a6"
+    ],
+    "must_contain": [
+      "السعر"
+    ],
+    "notes": "Cost objection handling, explaining ROI and tailored module selection."
+  },
+  {
+    "id": "objection_cheaper_competitor",
+    "question": "لقيت برامج تانية في السوق بتقدم نفس الميزات بسعر أرخص بكتير",
+    "product": null,
+    "intent": "objection",
+    "category": "objection",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "fb993b529d35d90f",
+      "a2e6d13db2837fea"
+    ],
+    "must_contain": [
+      "أرخص"
+    ],
+    "notes": "Cheaper competitor objection, highlighting perpetual ownership and free support."
+  },
+  {
+    "id": "objection_fear_of_change",
+    "question": "الموظفين عندي متعودين على النظام القديم وخايف الانتقال لنظام جديد يعطل الشغل",
+    "product": "Select ERP",
+    "intent": "objection",
+    "category": "objection",
+    "language": "ar",
+    "difficulty": "hard",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "9f6740790f558a51",
+      "9563a03bb8b74310"
+    ],
+    "must_contain": [
+      "البرنامج القديم"
+    ],
+    "notes": "Handling user resistance to change, training, and gradual transition."
+  },
+  {
+    "id": "objection_api_integration",
+    "question": "محتاج أربط السيستم ببرنامج تاني خارجي أو متجر إلكتروني عن طريق API",
+    "product": null,
+    "intent": "objection",
+    "category": "objection",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "c2d00e1cced965ed",
+      "f505b2edf68008d9"
+    ],
+    "must_contain": [
+      "API"
+    ],
+    "notes": "Handling API and external system integration inquiries."
+  },
+  {
+    "id": "company_support_free_period",
+    "question": "مدة الدعم الفني المجاني بعد شراء البرنامج قد إيه؟",
+    "product": null,
+    "intent": "general_information",
+    "category": "company_support",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "124f9a479079b527",
+      "cf62f6620216e025",
+      "3892a5c1c3378f33"
+    ],
+    "must_contain": [
+      "سنة"
+    ],
+    "notes": "Both POS and ERP include 1 year of free technical support."
+  },
+  {
+    "id": "company_support_duration_english",
+    "question": "How long is the free technical support valid after purchasing the system?",
+    "product": null,
+    "intent": "general_information",
+    "category": "company_support",
+    "language": "en",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "124f9a479079b527",
+      "cf62f6620216e025"
+    ],
+    "must_contain": [
+      "سنة"
+    ],
+    "notes": "English inquiry regarding 1-year free technical support duration."
+  },
+  {
+    "id": "company_demo_trial_ar",
+    "question": "هل ممكن أجرب نسخة تجريبية Demo من البرنامج قبل ما أقرر الشراء؟",
+    "product": null,
+    "intent": "general_information",
+    "category": "company_support",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "f4b03a39782425bc",
+      "534c61a6ae2fd2e0"
+    ],
+    "must_contain": [
+      "Demo"
+    ],
+    "notes": "Trial and live demo requests for both ERP and POS."
+  },
+  {
+    "id": "company_demo_trial_english",
+    "question": "Can I request a live demo or trial before making a purchase?",
+    "product": null,
+    "intent": "general_information",
+    "category": "company_support",
+    "language": "en",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "f4b03a39782425bc",
+      "534c61a6ae2fd2e0"
+    ],
+    "must_contain": [
+      "Demo"
+    ],
+    "notes": "English inquiry for demo trial."
+  },
+  {
+    "id": "company_info_branches_clients",
+    "question": "إيه معلومات شركة Select Code وسنة تأسيسها ومقراتها وفروعها؟",
+    "product": "Company",
+    "intent": "company_information",
+    "category": "company_support",
+    "language": "ar",
+    "difficulty": "easy",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "b094be86ee27706f"
+    ],
+    "must_contain": [
+      "Select Code",
+      "2018"
+    ],
+    "notes": "Founded in 2018, branches in Cairo and Beni Suef, served over 200 companies in Egypt and Gulf."
+  },
+  {
+    "id": "company_custom_development",
+    "question": "هل شركة Select Code بتقدم خدمات برمجة خاصة وتطبيقات موبايل مخصصة بجانب البرامج الجاهزة؟",
+    "product": "Company",
+    "intent": "company_information",
+    "category": "company_support",
+    "language": "ar",
+    "difficulty": "medium",
+    "answerable": true,
+    "relevant_chunk_uids": [
+      "dd1b9e613c852e4d",
+      "61e4fb1ea95a0106"
+    ],
+    "must_contain": [
+      "تطبيقات موبايل"
+    ],
+    "notes": "Select Code services include custom software solutions and mobile applications."
+  },
+  {
+    "id": "unanswerable_clinic_software",
+    "question": "هل عندكم برنامج جاهز لإدارة العيادات والمراكز الطبية وملفات المرضى؟",
+    "product": null,
+    "intent": "product_capability",
+    "category": "unanswerable",
+    "language": "ar",
+    "difficulty": "hard",
+    "answerable": false,
+    "relevant_chunk_uids": [],
+    "must_contain": [],
+    "notes": "Out of scope: No clinic or medical practice management software is documented in Select Code knowledge base."
+  },
+  {
+    "id": "unanswerable_pos_sar_price",
+    "question": "كم سعر برنامج Select POS بالريال السعودي للعملاء في المملكة؟",
+    "product": "Select POS",
+    "intent": "pricing",
+    "category": "unanswerable",
+    "language": "ar",
+    "difficulty": "hard",
+    "answerable": false,
+    "relevant_chunk_uids": [],
+    "must_contain": [],
+    "notes": "Out of scope: Prices are documented strictly in Egyptian Pounds (4,000 EGP). No Saudi Riyal prices exist."
+  },
+  {
+    "id": "unanswerable_pos_ipad_ios",
+    "question": "Can I install and operate Select POS directly on an Apple iPad using iOS?",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "unanswerable",
+    "language": "en",
+    "difficulty": "hard",
+    "answerable": false,
+    "relevant_chunk_uids": [],
+    "must_contain": [],
+    "notes": "Out of scope: Documentation does not support or mention iPad / iOS hardware compatibility for POS."
+  },
+  {
+    "id": "unanswerable_erp_interest_formula",
+    "question": "ما هي المعادلة الرياضية ونسبة الفائدة الشهرية المركبة المستخدمة في حاسبة أقساط Select ERP؟",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "unanswerable",
+    "language": "ar",
+    "difficulty": "hard",
+    "answerable": false,
+    "relevant_chunk_uids": [],
+    "must_contain": [],
+    "notes": "Out of scope: Installment calculator is referenced, but exact financial interest calculation formulas are not documented."
+  },
+  {
+    "id": "unanswerable_pos_gps_tracking_app",
+    "question": "هل يوجد تطبيق تتبع مباشر GPS على الخريطة لمندوبي الدليفري مدمج مع Select POS؟",
+    "product": "Select POS",
+    "intent": "product_capability",
+    "category": "unanswerable",
+    "language": "ar",
+    "difficulty": "hard",
+    "answerable": false,
+    "relevant_chunk_uids": [],
+    "must_contain": [],
+    "notes": "Out of scope: Delivery order dispatch is documented, but live GPS driver map tracking is not mentioned."
+  },
+  {
+    "id": "unanswerable_zkteco_biometric_model",
+    "question": "Does Select ERP support direct integration with ZKTeco uFace 800 facial recognition attendance device?",
+    "product": "Select ERP",
+    "intent": "product_capability",
+    "category": "unanswerable",
+    "language": "en",
+    "difficulty": "hard",
+    "answerable": false,
+    "relevant_chunk_uids": [],
+    "must_contain": [],
+    "notes": "Out of scope: Specific third-party hardware biometric device models are not documented in the knowledge base."
+  }
+]

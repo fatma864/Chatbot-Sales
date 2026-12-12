@@ -1,0 +1,389 @@
+{
+  "status": "completed_with_errors",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "input_file": "Data\\processed\\chunks.json",
+  "total_chunks": 209,
+  "batch_size": 12,
+  "total_batches": 18,
+  "completed_batches": 17,
+  "topics": [
+    {
+      "name": "sales_and_invoice_management",
+      "label_ar": "قدرات المنتج - المبيعات والفواتير",
+      "definition": "Capabilities and features of Select POS related to sales, sales management, and invoice management.",
+      "category": "product_capability",
+      "product_scope": [
+        "Select POS"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "2eb88dddc7fac8cd",
+          "quote": "يدعم النظام تعليق الفاتورة والعودة إليها لاحقًا واستكمال عملية البيع."
+        },
+        {
+          "chunk_id": "0062ddfdf7a53cdd",
+          "quote": "تعليق الفاتورة واستكمالها."
+        }
+      ]
+    },
+    {
+      "name": "restaurant_and_cafe_management_capabilities",
+      "label_ar": "قدرات المنتج - المطاعم والكافيهات",
+      "definition": "Features of Select POS for managing restaurants and cafes, including menu management, table management, and kitchen orders.",
+      "category": "product_capability",
+      "product_scope": [
+        "Select POS"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "0062ddfdf7a53cdd",
+          "quote": "يدعم Select POS احتياجات المطاعم والكافيهات."
+        },
+        {
+          "chunk_id": "da273c29eef4a2a2",
+          "quote": "في المطاعم والكافيهات، يمكن إنشاء الطاولات وتقسيمها على صالات، ونقل الطلبات بين الطاولات، ودمج الطاولات، وفصل الحساب، وإدارة الطلبات المرتبطة بالطاولات."
+        }
+      ]
+    },
+    {
+      "name": "delivery_management_capabilities",
+      "label_ar": "قدرات المنتج - إدارة التوصيل",
+      "definition": "Select POS features for managing delivery operations, including driver registration and tracking.",
+      "category": "product_capability",
+      "product_scope": [
+        "Select|POS"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "a6247762ea835fdd",
+          "quote": "يدعم النظام إدارة عمليات التوصيل."
+        },
+        {
+          "chunk_id": "a6247762ea835fdd",
+          "quote": "يدعم النظام إدارة عمليات التوصيل."
+        }
+      ]
+    },
+    {
+      "name": "industry_specific_support",
+      "label_ar": "|الأنشطة التجارية - محلات العطور والملابس",
+      "definition": "Specific business activities or industries supported by Select POS, such as perfume shops and clothing stores.",
+      "category": "business_activity",
+      "product_scope": [
+        "Select POS"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "7b19ffb0cd9e0f30",
+          "quote": "يدعم النظام احتياجات محلات العطور التي تعتمد على التركيبات."
+        },
+        {
+          "chunk_id": "ed84e908f2b99784",
+          "quote": "إدارة الأصناف، والباركود، والماسح الضوئي، وتعدد الوحدات، والأسعار، والمبيعات، والمخزون، والمشتريات، والعملاء، والموردون، والتقارير."
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "batch": 1,
+      "chunk_ids": [
+        "6ca217d296b1b263",
+        "3c97174d9ecfa36e",
+        "55477f45c9264ab4",
+        "e57b740142c0a78a",
+        "3fca19f5d65b232e",
+        "d2376e2930d4081d",
+        "132208c14b5431e8",
+        "ba290668a5ffb1e8",
+        "646fe6a374bd4ff0",
+        "f95eca9dbcbad120",
+        "2ba81f2089bfd936",
+        "10c36a16886d66e7"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 2,
+      "chunk_ids": [
+        "b60c6226f35e945c",
+        "fae493f3b9d2375f",
+        "b26a8d16136ad95c",
+        "a0aa476552840e12",
+        "65c47f01b47cbbdc",
+        "2d884a9189a43fa2",
+        "b1c1e8943640652f",
+        "3dcab5a9676a3cc4",
+        "0f9524371788a432",
+        "ca9a45296d250ac7",
+        "c262ca3a1b38f3ed",
+        "b9d11dc5f3093bd5"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 3,
+      "chunk_ids": [
+        "1fca9d01b238e32e",
+        "96d669eb900ba7b7",
+        "4223db60d7360068",
+        "a6c089bfb77985ed",
+        "fa908e5aa4231a8d",
+        "a8dfe62d49a552de",
+        "90c43972d48d78b6",
+        "f8f9d860cfbaef1e",
+        "5569dc2e765f1156",
+        "b8e25808c312865c",
+        "ea7d97c07102639e",
+        "3fed06c8f3645216"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 4,
+      "chunk_ids": [
+        "d068c4f23fe533a7",
+        "f5892804fbf1bd46",
+        "97fdc4a845f01a66",
+        "5601f90a9c591b09",
+        "3aa9278607cdae98",
+        "e273274cf7f1a752",
+        "267b3dee3ab6c201",
+        "60d49b49fdd3d5c8",
+        "fa9621c807167950",
+        "b59dba19cce6ee94",
+        "c942289c1a6907e7",
+        "692220f9d897419c"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 5,
+      "chunk_ids": [
+        "45c4def6e42989df",
+        "055959f1a758bf0f",
+        "950e2ed86f421555",
+        "3740df222b192bfa",
+        "d1b3ee3f04dc00b8",
+        "324d538c81c0e3df",
+        "4a399278f8e3fc12",
+        "fe7c550fb41b4168",
+        "7402e0fab6db5491",
+        "30d9f9bad4dbfad0",
+        "d000a3dbac820b39",
+        "297dd99617e97688"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 6,
+      "chunk_ids": [
+        "e75ab6c0cab90794",
+        "da7671819b3db881",
+        "5ed4139e2c0e5f1f",
+        "966f82bcbec8e080",
+        "e7b59b40cd4ccf99",
+        "e49b06d13906bc0a",
+        "12ca0a65a65a0931",
+        "77498098e9340121",
+        "eef3f54444b797c0",
+        "739cd5a3484f9a90",
+        "4f412a274e9e9662",
+        "0ad1b64b7aa02891"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 7,
+      "chunk_ids": [
+        "a18eb2614dfb3173",
+        "d29f6b26052a804f",
+        "e32c87414cedc51c",
+        "ff148f3f7ac8e960",
+        "a268527d8b04f053",
+        "9561377b78c607ea",
+        "18d0df6d04c22449",
+        "8d919f78b35d7247",
+        "4cea2e5272a3e08b",
+        "096a9ed11f9a3751",
+        "6fc87100af001216",
+        "66d563a50b5060e8"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 8,
+      "chunk_ids": [
+        "d669e170229e2805",
+        "0693d84b2c29c5f2",
+        "e82d1738baa127d8",
+        "273ea81fd5b34927",
+        "98984fed594f93bf",
+        "ac8d624b999dee3a",
+        "50f0969f463534a1",
+        "db63b06a685f525b",
+        "a211586a82703be7",
+        "c682501dfed80f39",
+        "56a81d85254a6e4b",
+        "373be01482562501"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 9,
+      "chunk_ids": [
+        "cb6347c427d25e4d",
+        "9910a52a9865e2d1",
+        "ae755b8a3f4b9d96",
+        "8205d186685e2c95",
+        "dc733dbab69df722",
+        "715294b6e809b5b0",
+        "0a292ef2eef2487c",
+        "c5fcba3a49a24b18",
+        "ec07c3228e6ec066",
+        "f2d12a7756e1ba3c",
+        "09f1f66e0e1f4028",
+        "9a98c869766a7a5f"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '20', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1792135080000'}, 'limit_source': 'openrouter_free_tier_per_minute', 'remedy_hint': 'Slow down requests to free models, or retry after the per-minute window resets.', 'provider_name': None}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 10,
+      "chunk_ids": [
+        "c192861f275a14d7",
+        "cc4e562168710984",
+        "040e96139c3d6ef3",
+        "eef4284402cff51d",
+        "ecf5dbfc3615d631",
+        "d555170536660017",
+        "cc07c4b3c95bceea",
+        "3bb5f9b9e9338da0",
+        "6358cfa5fe6e1184",
+        "b68bdac8dd6c4579",
+        "7bbbf5921ef2e585",
+        "4ed6b8e7e8fa1ede"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 11,
+      "chunk_ids": [
+        "e21237c1153579b1",
+        "d2e88e1bba586be4",
+        "285669d4e9c6b4a0",
+        "c3f099b2a2e5137f",
+        "249d06d7e3f7d426",
+        "c4ccc024527b96aa",
+        "1bed00f0c19f5d1d",
+        "b700d1f3a8bcced5",
+        "3b10911dbd6e2baa",
+        "c6e75d9e6b6cb422",
+        "da9f3ab5e33e030e",
+        "1580637e94dbe86e"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 12,
+      "chunk_ids": [
+        "6519cd6d2e095c0a",
+        "798590c0a1869232",
+        "59460c738ebb8ebb",
+        "108472da8a9ba55f",
+        "14fec686ea5e439b",
+        "2f99181b48e04d25",
+        "7c46dc45fb42efc0",
+        "37b18ba640cccce7",
+        "a17593e5bc6437bc",
+        "2d28963fb9da1ac3",
+        "e309abc6db190eb3",
+        "04521e5a9c4efa55"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 13,
+      "chunk_ids": [
+        "4585d07a9abaff96",
+        "a3a132567354bf44",
+        "2d58ec03d610962d",
+        "17a715637f4a68ea",
+        "bfb633f274e4a8dc",
+        "8b09b4f962087949",
+        "e49fa64226300ef2",
+        "8c84f713f3c05aa0",
+        "63d97b8eebdf082a",
+        "628bb76873bdf2fd",
+        "0755589f7d3db906",
+        "1ad05a774f2a70ff"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '20', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1792135080000'}, 'limit_source': 'openrouter_free_tier_per_minute', 'remedy_hint': 'Slow down requests to free models, or retry after the per-minute window resets.', 'provider_name': None}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 14,
+      "chunk_ids": [
+        "6a939f53ad4f62a7",
+        "a4b3033c6afc826f",
+        "ab3eb3b77035015b",
+        "781869b3d2c0cfd9",
+        "773937f303ba2e44",
+        "8fcae0cd99b0b40e",
+        "bf1b06710d845f8c",
+        "426c98056f713ac4",
+        "00ab696b970aa390",
+        "3dc99a956658dab0",
+        "9ee54ddbc88863bb",
+        "a6590c5f71b8e4b4"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 15,
+      "chunk_ids": [
+        "38f22c87719d24ce",
+        "0f613b4d4716483c",
+        "2ba646cf8ad91706",
+        "2a1a6f5d6901acf9",
+        "b5d60057bc9d8cf2",
+        "a8bc665d1a82b8b3",
+        "d1c5b6d2d621da0a",
+        "9e1f8ac0fec24608",
+        "2821b7380069627b",
+        "f22da16e1bf66342",
+        "b40b59c32f3f5a1a",
+        "48c94fe8922afea4"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 16,
+      "chunk_ids": [
+        "67b49e6407f94b52",
+        "9d84811860de7a7d",
+        "0cec79ae3c778ac4",
+        "89a3a4a7d4d31c43",
+        "2dd85702edd825b4",
+        "644004ef85d8a812",
+        "72ae4817a4b325da",
+        "6210454f55b59cf3",
+        "a81348d13247104c",
+        "fa4c805fdf60e918",
+        "c7c858b18067e6c6",
+        "bae77e48178a2950"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    },
+    {
+      "batch": 18,
+      "chunk_ids": [
+        "d75bbe2b829bc832",
+        "f779642d4e572328",
+        "6c769ceb29710339",
+        "ab6ddaeceefc5ac4",
+        "84d1ef3bef06cdeb"
+      ],
+      "error": "OpenAIRateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False, 'provider_error_code': '429', 'limit_source': 'upstream_provider_shared_pool', 'remedy_hint': 'Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing'}}, 'user_id': 'user_3KaPgV8ASJF82LkTIDjUOOyBhGx'}"
+    }
+  ],
+  "review_note": "Candidate topics only. Review and merge them before updating taxonomy.py. No final chunk assignments have been made."
+}

@@ -1,0 +1,4011 @@
+[
+  {
+    "page_content": "# الملف التعريفي بشركة Select Code\n\n## نبذة عن الشركة\n\n**اسم الشركة:** Select Code\n\n**سنة التأسيس:** 2018\n\n**نطاق العمل:** مصر ودول الخليج، بما في ذلك السعودية والكويت.\n\n**عدد الشركات التي تم العمل معها:** أكثر من 200 شركة.\n\n**الفروع:**\n- القاهرة\n- بني سويف",
+    "metadata": {
+      "document_id": "doc_6a3044452ced677a",
+      "source": "Data/raw/Company/company_profile.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "company",
+      "knowledge_type": "company_profile",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "6ca217d296b1b263",
+      "chunk_index": 0,
+      "chunk_type": "company_profile",
+      "section_path": "الملف التعريفي بشركة Select Code > نبذة عن الشركة"
+    }
+  },
+  {
+    "page_content": "## المنتجات والخدمات\n\nتقدم شركة Select Code المنتجات والخدمات التالية:\n\n- **Select ERP:** نظام لتخطيط وإدارة موارد المؤسسة.\n- **Select POS:** نظام نقاط البيع.\n- مواقع الكترونيه وحلول برمجية مخصصة.\n- تطبيقات موبايل.",
+    "metadata": {
+      "document_id": "doc_6a3044452ced677a",
+      "source": "Data/raw/Company/company_profile.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "company",
+      "knowledge_type": "company_profile",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "3c97174d9ecfa36e",
+      "chunk_index": 1,
+      "chunk_type": "company_profile",
+      "section_path": "المنتجات والخدمات"
+    }
+  },
+  {
+    "page_content": "## الخبرة ونقاط تميز الشركة\n\n**الخبرة:**\n- خبرة في السوق المصري والخليجي.\n- العمل مع أكثر من 200 شركة.\n\n**الحلول البرمجية:**\n- توفير حلول برمجية مخصصة حسب نشاط العميل.\n- إمكانية اختيار Select ERP أو Select POS حسب طبيعة النشاط واحتياجات العميل.\n\n**نموذج الملكية:**\n- توفر الشركة نموذج ملكية دائمة للمنتج بدلًا من الاشتراك الشهري.",
+    "metadata": {
+      "document_id": "doc_6a3044452ced677a",
+      "source": "Data/raw/Company/company_profile.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "company",
+      "knowledge_type": "company_profile",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "55477f45c9264ab4",
+      "chunk_index": 2,
+      "chunk_type": "company_profile",
+      "section_path": "الخبرة ونقاط تميز الشركة"
+    }
+  },
+  {
+    "page_content": "## الدعم والصيانة\n\n- دعم فني مستمر.\n- صيانة سنوية.",
+    "metadata": {
+      "document_id": "doc_6a3044452ced677a",
+      "source": "Data/raw/Company/company_profile.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "company",
+      "knowledge_type": "company_profile",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "e57b740142c0a78a",
+      "chunk_index": 3,
+      "chunk_type": "company_profile",
+      "section_path": "الدعم والصيانة"
+    }
+  },
+  {
+    "page_content": "# Select POS vs Select ERP — Product Comparison\n---\n\n# 1. الفرق العام بين Select POS و Select ERP\n\n\n\n### Comparison FAQ: إيه الفرق بين Select POS و Select ERP؟\n\n**Question:**\n\nإيه الفرق بين Select POS و Select ERP؟\n\n**Answer:**\n\nSelect POS هو نظام موجه لإدارة عمليات البيع ونقاط الكاشير والمخزون والعمليات اليومية المرتبطة بالمحلات والأنشطة التجارية.\n\nأما Select ERP فهو نظام لإدارة موارد وعمليات الشركة، وبيوفر وحدات لإدارة مجالات متعددة من العمل، منها المبيعات والمشتريات والمخزون والحسابات، بالإضافة إلى وحدات متخصصة حسب احتياجات الشركة.\n\nاختيار النظام المناسب بيعتمد على طبيعة النشاط وحجم العمليات والفروع والمخازن والوحدات المطلوبة.\n\n**Question Variants:**\n- إيه الفرق بين POS و ERP؟\n- أختار Select POS ولا Select ERP؟\n- هل Select POS زي Select ERP؟\n- أنهي برنامج أنسب لشركتي؟\n- ممكن توضحلي الفرق بين النظامين؟\n- هل ERP أكبر من POS؟\n- إيه الاختلاف بين برنامج الكاشير ونظام ERP؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "3fca19f5d65b232e",
+      "chunk_index": 0,
+      "chunk_type": "product_comparison",
+      "section_path": "1. الفرق العام بين Select POS و Select ERP > Comparison FAQ: إيه الفرق بين Select POS و Select ERP؟",
+      "parent_section": "1. الفرق العام بين Select POS و Select ERP"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: هل Select POS و Select ERP بيقدموا نفس الوظائف؟\n\n**Question:**\n\nهل النظامين بيعملوا نفس الحاجة؟\n\n**Answer:**\n\nفيه وظائف مشتركة بين النظامين، زي المبيعات والمشتريات والمخزون وبعض الوظائف المالية. لكن نطاق الاستخدام والوظائف المتاحة وهيكل النظام بيختلفوا.\n\nSelect POS بيدعم شركة واحدة وفرعًا واحدًا ومخزنًا واحدًا، مع تعدد أجهزة الكاشير داخل الفرع.\n\nSelect ERP بيدعم إدارة الشركات والفروع والمخازن المتعددة وفق المعلومات المتاحة عن النظام، مع تفاصيل الترخيص والإعدادات التي يجب تأكيدها عند الحاجة.\n\n**Question Variants:**\n- هل POS و ERP نفس البرنامج؟\n- هل الاتنين فيهم مخزون ومبيعات؟\n- هل أقدر أستخدم POS بدل ERP؟\n- هل ERP فيه كل مميزات POS؟\n- هل فيه اختلاف في الوظائف بين النظامين؟\n\n---\n\n# 2. الفرق حسب حجم وهيكل النشاط",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "d2376e2930d4081d",
+      "chunk_index": 1,
+      "chunk_type": "product_comparison",
+      "section_path": "1. الفرق العام بين Select POS و Select ERP > Comparison FAQ: هل Select POS و Select ERP بيقدموا نفس الوظائف؟",
+      "parent_section": "1. الفرق العام بين Select POS و Select ERP"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: عندي محل واحد، أختار أنهي نظام؟\n\n**Question:**\n\nعندي محل واحد وعايز أنظم البيع والمخزون، أختار Select POS ولا Select ERP؟\n\n**Answer:**\n\nSelect POS ممكن يكون مناسبًا لو الاحتياج الأساسي هو إدارة البيع والكاشير والمخزون والمشتريات والمصروفات والتقارير داخل فرع واحد ومخزن واحد.\n\nأما لو المحل جزء من منظومة أكبر، أو محتاج وحدات إدارية متعددة، فقد يكون Select ERP خيارًا يستحق التقييم.\n\nالاختيار النهائي بيعتمد على الوظائف المطلوبة والميزانية وطبيعة العمليات.\n\n**Question Variants:**\n- عندي محل صغير، أنهي نظام يناسبني؟\n- أنا محتاج برنامج كاشير ومخزون، أختار إيه؟\n- هل Select POS كفاية لمحل واحد؟\n- هل لازم أشتري ERP لو عندي محل؟\n- أنهي نظام أوفر لاحتياجات محل بسيط؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "132208c14b5431e8",
+      "chunk_index": 2,
+      "chunk_type": "product_comparison",
+      "section_path": "2. الفرق حسب حجم وهيكل النشاط > Comparison FAQ: عندي محل واحد، أختار أنهي نظام؟",
+      "parent_section": "2. الفرق حسب حجم وهيكل النشاط"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: عندي شركة فيها أكتر من فرع، أختار أنهي نظام؟\n\n**Question:**\n\nعندي أكتر من فرع، هل أستخدم Select POS ولا Select ERP؟\n\n**Answer:**\n\nSelect POS بيدعم شركة واحدة وفرعًا واحدًا ومخزنًا واحدًا، لذلك تعدد الفروع مش ضمن الهيكل الموثق له.\n\nSelect ERP بيدعم إدارة شركات وفروع متعددة وفق المعلومات المتاحة عن النظام، مع ضرورة تأكيد تفاصيل الترخيص والإعدادات المطلوبة.\n\nلو النشاط عنده أكتر من فرع، لازم نحدد طريقة إدارة الفروع والمخازن والتقارير المطلوبة قبل ترشيح النظام.\n\n**Question Variants:**\n- عندي فرعين أو أكتر، أنهي برنامج يناسبني؟\n- هل Select POS بيدعم تعدد الفروع؟\n- هل ERP ينفع للشركات متعددة الفروع؟\n- عايز أتابع كل الفروع من نظام واحد، أختار إيه؟\n- هل أقدر أدير فروع متعددة على Select ERP؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "ba290668a5ffb1e8",
+      "chunk_index": 3,
+      "chunk_type": "product_comparison",
+      "section_path": "2. الفرق حسب حجم وهيكل النشاط > Comparison FAQ: عندي شركة فيها أكتر من فرع، أختار أنهي نظام؟",
+      "parent_section": "2. الفرق حسب حجم وهيكل النشاط"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: عندي أكتر من مخزن، أنهي نظام أنسب؟\n\n**Question:**\n\nلو عندي مخازن متعددة، أختار Select POS ولا Select ERP؟\n\n**Answer:**\n\nSelect POS بيدعم مخزنًا واحدًا ضمن الهيكل الموثق له.\n\nSelect ERP بيدعم إدارة مخازن متعددة وفق المعلومات المتاحة عن النظام، مع ضرورة تأكيد تفاصيل الترخيص والإعدادات.\n\nلو تعدد المخازن أساسي في طريقة الشغل، لازم نحدد عدد المخازن وطريقة نقل البضاعة بينها والتقارير المطلوبة قبل الاختيار.\n\n**Question Variants:**\n- عندي مخزنين، هل Select POS مناسب؟\n- هل ERP بيدعم تعدد المخازن؟\n- أقدر أتابع مخازن كتير على نفس النظام؟\n- أنهي نظام يناسب شركة عندها مخازن متعددة؟\n- هل أقدر أتابع حركة البضاعة بين المخازن؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "646fe6a374bd4ff0",
+      "chunk_index": 4,
+      "chunk_type": "product_comparison",
+      "section_path": "2. الفرق حسب حجم وهيكل النشاط > Comparison FAQ: عندي أكتر من مخزن، أنهي نظام أنسب؟",
+      "parent_section": "2. الفرق حسب حجم وهيكل النشاط"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: هل Select POS بيدعم أكتر من كاشير؟\n\n**Question:**\n\nهل لازم أستخدم ERP لو عندي أكتر من كاشير؟\n\n**Answer:**\n\nلا، وجود أكتر من كاشير وحده مش معناه إن النشاط محتاج ERP. Select POS بيدعم تعدد أجهزة الكاشير داخل الفرع الواحد.\n\nالاحتياج إلى Select ERP بيتحدد حسب بقية متطلبات النشاط، مثل تعدد الفروع والمخازن أو الحاجة إلى وحدات إدارية إضافية.\n\n**Question Variants:**\n- عندي 3 أجهزة كاشير، هل محتاج ERP؟\n- هل تعدد الكاشيرات متاح في Select POS؟\n- إمتى أحتاج ERP بدل POS؟\n- هل عدد الكاشيرات وحده بيحدد النظام المناسب؟\n\n---\n\n# 3. الفرق في الوظائف",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "f95eca9dbcbad120",
+      "chunk_index": 5,
+      "chunk_type": "product_comparison",
+      "section_path": "2. الفرق حسب حجم وهيكل النشاط > Comparison FAQ: هل Select POS بيدعم أكتر من كاشير؟",
+      "parent_section": "2. الفرق حسب حجم وهيكل النشاط"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: هل النظامين بيدعموا المبيعات؟\n\n**Question:**\n\nهل Select POS و Select ERP فيهم إدارة مبيعات؟\n\n**Answer:**\n\nأيوه، المبيعات من الوظائف المشتركة بين النظامين.\n\nSelect POS بيدعم فواتير البيع والخصومات والمرتجعات والفواتير المعلقة وطرق دفع متعددة والبيع الآجل.\n\nSelect ERP بيدعم وظائف المبيعات ضمن وحداته، لكن تفاصيل دورة المبيعات المتاحة بتعتمد على الوحدات والإعدادات المستخدمة.\n\n**Question Variants:**\n- هل ERP فيه مبيعات؟\n- هل POS فيه فواتير بيع؟\n- هل الاتنين بيدعموا المرتجعات؟\n- هل نظام ERP مناسب لإدارة مبيعات الشركة؟\n- هل وظائف المبيعات واحدة في النظامين؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "2ba81f2089bfd936",
+      "chunk_index": 6,
+      "chunk_type": "product_comparison",
+      "section_path": "3. الفرق في الوظائف > Comparison FAQ: هل النظامين بيدعموا المبيعات؟",
+      "parent_section": "3. الفرق في الوظائف"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: هل النظامين بيدعموا المخزون والمشتريات؟\n\n**Question:**\n\nهل فيه إدارة مخزون ومشتريات في Select POS و Select ERP؟\n\n**Answer:**\n\nأيوه، إدارة المخزون والمشتريات موجودة ضمن وظائف النظامين.\n\nSelect POS بيدعم تسجيل الأصناف والمشتريات وحركة المخزون والجرد وتعدد الوحدات.\n\nSelect ERP بيدعم إدارة المخزون والمشتريات ضمن وحداته، مع إمكانية إدارة مخازن متعددة وفق المعلومات المتاحة عنه.\n\nلازم نحدد احتياجات النشاط بالتفصيل عشان نعرف مدى ملاءمة كل نظام.\n\n**Question Variants:**\n- هل الاتنين فيهم مخازن؟\n- هل Select ERP بيدعم المشتريات؟\n- هل Select POS فيه جرد؟\n- هل أقدر أتابع حركة الأصناف في النظامين؟\n- أنهي نظام يناسب مخزونًا معقدًا؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "10c36a16886d66e7",
+      "chunk_index": 7,
+      "chunk_type": "product_comparison",
+      "section_path": "3. الفرق في الوظائف > Comparison FAQ: هل النظامين بيدعموا المخزون والمشتريات؟",
+      "parent_section": "3. الفرق في الوظائف"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: هل Select ERP مناسب لو محتاج وحدات إدارية متعددة؟\n\n**Question:**\n\nلو محتاج نظام فيه وحدات إدارية متعددة، هل Select ERP أنسب من Select POS؟\n\n**Answer:**\n\nSelect ERP بيقدم وحدات لإدارة مجالات متعددة من عمليات الشركة، مع إمكانية اختيار الوحدات المناسبة للاحتياج.\n\nSelect POS بيركز على عمليات البيع والكاشير والمخزون والوظائف المرتبطة بالنشاط التجاري.\n\nلو الشركة محتاجة مجموعة من الوحدات الإدارية المتخصصة، لازم نحدد الوحدات المطلوبة ونتأكد من نطاقها في عرض Select ERP.\n\n**Question Variants:**\n- هل ERP فيه وحدات أكتر؟\n- هل Select ERP مناسب لإدارة شركة كاملة؟\n- هل POS مخصص للكاشير؟\n- إمتى أحتاج نظام ERP بدل POS؟\n- هل ERP بيدعم وحدات متخصصة للشركات؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "b60c6226f35e945c",
+      "chunk_index": 8,
+      "chunk_type": "product_comparison",
+      "section_path": "3. الفرق في الوظائف > Comparison FAQ: هل Select ERP مناسب لو محتاج وحدات إدارية متعددة؟",
+      "parent_section": "3. الفرق في الوظائف"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: هل النظامين بيدعموا الحسابات؟\n\n**Question:**\n\nهل Select POS و Select ERP فيهم حسابات؟\n\n**Answer:**\n\nالنظامان بيقدّموا وظائف مرتبطة بالجوانب المالية، لكن نطاق الوظائف المحاسبية والتفاصيل المتاحة لازم تتحدد حسب النظام والوحدات المطلوبة.\n\nSelect POS بيدعم وظائف مرتبطة بالحسابات والخزن والبنوك والمصروفات وحسابات العملاء والموردين.\n\nSelect ERP بيوفر وحدات للحسابات ضمن منظومة إدارة الشركة.\n\nلو المطلوب دورة محاسبية محددة أو تقارير مالية متخصصة، لازم نراجع المتطلبات ونؤكدها من تفاصيل النظام المعتمدة.\n\n**Question Variants:**\n- هل الاتنين فيهم حسابات؟\n- هل Select ERP فيه وحدة حسابات؟\n- هل POS فيه خزنة ومصروفات؟\n- أنهي نظام أنسب للحسابات في شركة كبيرة؟\n- هل فيه اختلاف في الوظائف المحاسبية بين النظامين؟\n\n---\n\n# 4. الفرق في الأنشطة المتخصصة",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "fae493f3b9d2375f",
+      "chunk_index": 9,
+      "chunk_type": "product_comparison",
+      "section_path": "3. الفرق في الوظائف > Comparison FAQ: هل النظامين بيدعموا الحسابات؟",
+      "parent_section": "3. الفرق في الوظائف"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: عندي مطعم أو كافيه، أختار أنهي نظام؟\n\n**Question:**\n\nهل Select POS مناسب للمطاعم والكافيهات، ولا الأفضل Select ERP؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف خاصة بالمطاعم والكافيهات، منها الطاولات والطلبات والطباعة المرتبطة بالمطبخ.\n\nاختيار Select ERP يعتمد على احتياجات النشاط الإدارية الإضافية والوحدات المطلوبة. وجود مطعم أو كافيه وحده مش كفاية لتحديد النظام المناسب.\n\n**Question Variants:**\n- هل POS ينفع للمطاعم؟\n- عندي كافيه وفرع واحد، أختار إيه؟\n- هل ERP مناسب لإدارة شركة مطاعم؟\n- هل لازم ERP لو عندي مطعم؟\n- أنهي نظام يناسب مطعم عنده متطلبات إدارية إضافية؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "b26a8d16136ad95c",
+      "chunk_index": 10,
+      "chunk_type": "product_comparison",
+      "section_path": "4. الفرق في الأنشطة المتخصصة > Comparison FAQ: عندي مطعم أو كافيه، أختار أنهي نظام؟",
+      "parent_section": "4. الفرق في الأنشطة المتخصصة"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: عندي محل عطور أو سيراميك، أنهي نظام مناسب؟\n\n**Question:**\n\nهل Select POS مناسب لمحلات العطور والسيراميك، ولا أحتاج Select ERP؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف مناسبة لبعض احتياجات محلات العطور، منها تركيبات العطور، ويدعم تعدد الوحدات والتحويل بينها، وهو ما قد يناسب سيناريوهات محلات السيراميك.\n\nأما اختيار Select ERP فيعتمد على احتياجات النشاط الإضافية، مثل هيكل الفروع والمخازن والوحدات الإدارية المطلوبة.\n\n**Question Variants:**\n- عندي محل عطور، هل أحتاج ERP؟\n- هل POS ينفع لمحل سيراميك؟\n- هل ERP مناسب لنشاط تجاري متخصص؟\n- أنهي نظام يناسب نشاط عنده وحدات قياس متعددة؟\n- هل نوع النشاط وحده بيحدد اختيار البرنامج؟\n\n---\n\n# 5. الفرق في الأسعار والتكلفة",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "a0aa476552840e12",
+      "chunk_index": 11,
+      "chunk_type": "product_comparison",
+      "section_path": "4. الفرق في الأنشطة المتخصصة > Comparison FAQ: عندي محل عطور أو سيراميك، أنهي نظام مناسب؟",
+      "parent_section": "4. الفرق في الأنشطة المتخصصة"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: سعر Select POS مقارنة بسعر Select ERP كام؟\n\n**Question:**\n\nإيه الفرق في سعر Select POS و Select ERP؟\n\n**Answer:**\n\nالسعر الموثق لـ Select POS هو 4,000 جنيه مصري للشراء.\n\nأما Select ERP فأسعاره بتختلف حسب الوحدات المطلوبة. الأسعار الموثقة تشمل النظام الأساسي بسعر 35,000 جنيه، ووحدة HR التي تبدأ من 25,000 جنيه، وبعض الوحدات الأخرى بسعر 15,000 جنيه للوحدة.\n\nالسعر النهائي لأي نظام أو مجموعة وحدات لازم يتأكد من العرض التجاري المعتمد.\n\n**Question Variants:**\n- أنهي نظام أرخص؟\n- بكام Select POS وبكام Select ERP؟\n- هل ERP أغلى من POS؟\n- إيه تكلفة شراء كل نظام؟\n- هل سعر ERP بيتغير حسب الوحدات؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "65c47f01b47cbbdc",
+      "chunk_index": 12,
+      "chunk_type": "product_comparison",
+      "section_path": "5. الفرق في الأسعار والتكلفة > Comparison FAQ: سعر Select POS مقارنة بسعر Select ERP كام؟",
+      "parent_section": "5. الفرق في الأسعار والتكلفة"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: هل Select POS اشتراك شهري وSelect ERP شراء؟\n\n**Question:**\n\nهل طريقة شراء Select POS مختلفة عن Select ERP؟\n\n**Answer:**\n\nSelect POS موصوف كنظام شراء وليس اشتراكًا شهريًا.\n\nSelect ERP موصوف كذلك كحل يُشترى وفق الوحدات والترخيص المتفق عليه، ولا تنتهي الملكية لمجرد مرور سنة. تفاصيل الصيانة والتحديثات بعد السنة الأولى بتكون حسب الاتفاق.\n\nيجب مراجعة العرض التجاري لكل منتج لتأكيد شروط الترخيص والدعم.\n\n**Question Variants:**\n- هل بدفع اشتراك شهري في POS؟\n- هل ERP ملكي بعد الشراء؟\n- هل فيه تجديد سنوي للنظامين؟\n- هل الصيانة والتحديثات مجانية للأبد؟\n- إيه الفرق في تكلفة الاستخدام بعد أول سنة؟\n\n---\n\n# 6. أسئلة تحديد النظام المناسب",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "2d884a9189a43fa2",
+      "chunk_index": 13,
+      "chunk_type": "product_comparison",
+      "section_path": "5. الفرق في الأسعار والتكلفة > Comparison FAQ: هل Select POS اشتراك شهري وSelect ERP شراء؟",
+      "parent_section": "5. الفرق في الأسعار والتكلفة"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: إمتى أختار Select POS بدل Select ERP؟\n\n**Question:**\n\nإمتى يكون Select POS هو الاختيار الأنسب؟\n\n**Answer:**\n\nSelect POS يستحق التقييم لما تكون الاحتياجات الأساسية هي إدارة المبيعات والكاشير والمخزون والمشتريات والمصروفات والتقارير داخل شركة واحدة وفرع واحد ومخزن واحد.\n\nلو النشاط محتاج تعدد الفروع أو المخازن أو وحدات إدارية إضافية، لازم نقيم مدى ملاءمة Select ERP أو أي إعداد مناسب آخر.\n\n**Question Variants:**\n- إمتى أكتفي ببرنامج POS؟\n- هل محل واحد محتاج ERP؟\n- إيه الحالات اللي تناسب Select POS؟\n- هل أشتري POS لو احتياجاتي بسيطة؟\n- إزاي أعرف إن POS كفاية لشغلي؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "b1c1e8943640652f",
+      "chunk_index": 14,
+      "chunk_type": "product_comparison",
+      "section_path": "6. أسئلة تحديد النظام المناسب > Comparison FAQ: إمتى أختار Select POS بدل Select ERP؟",
+      "parent_section": "6. أسئلة تحديد النظام المناسب"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: إمتى أختار Select ERP بدل Select POS؟\n\n**Question:**\n\nإمتى يكون Select ERP أنسب لنشاطي؟\n\n**Answer:**\n\nSelect ERP يستحق التقييم لما يكون النشاط محتاج إدارة عمليات متعددة من خلال وحدات مختلفة، أو إدارة شركات وفروع ومخازن متعددة، وفق نطاق النظام والترخيص.\n\nالاختيار النهائي لازم يعتمد على احتياجات الشركة الفعلية والوحدات المطلوبة والتكلفة وشروط العرض.\n\n**Question Variants:**\n- إمتى أحتاج ERP؟\n- هل الشركة الكبيرة تحتاج ERP؟\n- هل تعدد الفروع سبب لاختيار ERP؟\n- هل ERP مناسب لو عندي إدارات مختلفة؟\n- إزاي أعرف إن نشاطي محتاج نظام ERP؟\n\n---",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "3dcab5a9676a3cc4",
+      "chunk_index": 15,
+      "chunk_type": "product_comparison",
+      "section_path": "6. أسئلة تحديد النظام المناسب > Comparison FAQ: إمتى أختار Select ERP بدل Select POS؟",
+      "parent_section": "6. أسئلة تحديد النظام المناسب"
+    }
+  },
+  {
+    "page_content": "### Comparison FAQ: هل أقدر أحدد النظام المناسب من خلال أسئلة عن نشاطي؟\n\n**Question:**\n\nممكن تساعدني أختار بين Select POS و Select ERP حسب طبيعة شغلي؟\n\n**Answer:**\n\nأيوه، نقدر نحدد النظام الأقرب للاحتياج بعد معرفة نوع النشاط، وعدد الشركات والفروع والمخازن، وعدد أجهزة الكاشير، والوظائف المطلوبة في المبيعات والمخزون والحسابات، وأي وحدات إدارية إضافية.\n\nبعد جمع المتطلبات، تتم مقارنة الاحتياجات بالوظائف الموثقة لكل منتج، مع تأكيد أي نقطة غير محسومة من فريق المبيعات.\n\n**Question Variants:**\n- ساعدني أختار بين POS و ERP.\n- أنا مش عارف أنهي برنامج مناسب ليا.\n- ممكن تسألني عن نشاطي وترشحلي النظام؟\n- إيه المعلومات اللي محتاج تعرفها عشان تقارن النظامين؟\n- عايز أعرف أنهي نظام يناسب احتياجات شركتي.",
+    "metadata": {
+      "document_id": "doc_0a444d9e6d688bbe",
+      "source": "Data/raw/Company/product_comparsion.md",
+      "products": [
+        "Select POS",
+        "Select ERP"
+      ],
+      "scope": "comparison",
+      "knowledge_type": "product_comparison",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": null,
+      "chunk_id": "0f9524371788a432",
+      "chunk_index": 16,
+      "chunk_type": "product_comparison",
+      "section_path": "6. أسئلة تحديد النظام المناسب > Comparison FAQ: هل أقدر أحدد النظام المناسب من خلال أسئلة عن نشاطي؟",
+      "parent_section": "6. أسئلة تحديد النظام المناسب"
+    }
+  },
+  {
+    "page_content": "# Select ERP FAQ\n\n## General Information\n\n### Q1: هو Select ERP عبارة عن إيه؟\n**Answer:** Select ERP نظام لإدارة عمليات الشركات، وبيضم مجموعة من الوظائف الأساسية وموديولات إضافية يمكن اختيارها حسب طبيعة النشاط واحتياجات الشركة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "ca9a45296d250ac7",
+      "chunk_index": 0,
+      "chunk_type": "faq",
+      "section_path": "Select ERP FAQ > General Information > Q1: هو Select ERP عبارة عن إيه؟"
+    }
+  },
+  {
+    "page_content": "### Q2: هو النظام ده مناسب للشركات الصغيرة ولا الشركات الكبيرة بس؟\n**Answer:** النظام بيدعم أنشطة واحتياجات مختلفة. تحديد مدى مناسبته لشركتك بيعتمد على طبيعة نشاطك والعمليات اللي محتاج تديرها.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "c262ca3a1b38f3ed",
+      "chunk_index": 1,
+      "chunk_type": "faq",
+      "section_path": "Q2: هو النظام ده مناسب للشركات الصغيرة ولا الشركات الكبيرة بس؟"
+    }
+  },
+  {
+    "page_content": "### Q3: أنا عندي شركة صغيرة، هل لازم أشتري كل الموديولات؟\n**Answer:** لأ، النظام فيه باكدج أساسية وموديولات إضافية. تقدر تحدد الموديولات المناسبة حسب احتياجات شركتك، مع تأكيد شروط الترخيص والإضافة من فريق المبيعات.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "b9d11dc5f3093bd5",
+      "chunk_index": 2,
+      "chunk_type": "faq",
+      "section_path": "Q3: أنا عندي شركة صغيرة، هل لازم أشتري كل الموديولات؟"
+    }
+  },
+  {
+    "page_content": "### Q4: أنا مش عارف أبدأ بأنهي موديولات، أعمل إيه؟\n**Answer:** نبدأ بتحديد نشاط الشركة، وهل احتياجك الأساسي للمبيعات والمشتريات والمخازن والحسابات، ولا عندك كمان عمليات متخصصة زي الإنتاج أو التقسيط أو الموارد البشرية.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "1fca9d01b238e32e",
+      "chunk_index": 3,
+      "chunk_type": "faq",
+      "section_path": "Q4: أنا مش عارف أبدأ بأنهي موديولات، أعمل إيه؟"
+    }
+  },
+  {
+    "page_content": "### Q5: هل Select ERP بيغطي أنشطة تجارية مختلفة؟\n**Answer:** معلومات المنتج بتذكر أنشطة منها التجارة والتوزيع والتصنيع والمقاولات والسياحة والتقسيط وتأجير المحلات. الموديولات المناسبة بتختلف حسب طبيعة كل نشاط.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "96d669eb900ba7b7",
+      "chunk_index": 4,
+      "chunk_type": "faq",
+      "section_path": "Q5: هل Select ERP بيغطي أنشطة تجارية مختلفة؟"
+    }
+  },
+  {
+    "page_content": "### Q6: هل Select ERP بيغطي كل عمليات الشركة في مكان واحد؟\n**Answer:** النظام بيضم موديولات لإدارة عمليات متعددة، منها المبيعات والمشتريات والمخازن والحسابات، بالإضافة إلى موديولات متخصصة. تحديد العمليات المغطاة في حالة شركتك بيحتاج مراجعة احتياجاتك والموديولات المطلوبة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "4223db60d7360068",
+      "chunk_index": 5,
+      "chunk_type": "faq",
+      "section_path": "Q6: هل Select ERP بيغطي كل عمليات الشركة في مكان واحد؟"
+    }
+  },
+  {
+    "page_content": "### Q7: هل النظام مناسب لو عندي قسم حسابات صغير؟\n**Answer:** النظام بيضم وظائف وتقارير محاسبية، لكن مدى ملاءمته لطريقة إدارة الحسابات عندك بيتحدد حسب طبيعة شغلك واحتياجاتك.\n\n## Pricing and Modules",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "a6c089bfb77985ed",
+      "chunk_index": 6,
+      "chunk_type": "faq",
+      "section_path": "Pricing and Modules"
+    }
+  },
+  {
+    "page_content": "### Q8: سعر Select ERP كام؟\n**Answer:** سعر الباكدج الأساسية 35,000 جنيه مصري، والتكلفة الإجمالية بتختلف حسب الموديولات الإضافية المطلوبة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "fa908e5aa4231a8d",
+      "chunk_index": 7,
+      "chunk_type": "faq",
+      "section_path": "Q8: سعر Select ERP كام؟"
+    }
+  },
+  {
+    "page_content": "### Q9: لو هاخد ERP مع HR، الإجمالي كام؟\n**Answer:** الباكدج الأساسية سعرها 35,000 جنيه، وموديول HR بيبدأ من 25,000 جنيه؛ يعني التكلفة الحسابية بتبدأ من 60,000 جنيه للمكونين، وفقًا للأسعار المتاحة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "a8dfe62d49a552de",
+      "chunk_index": 8,
+      "chunk_type": "faq",
+      "section_path": "Q9: لو هاخد ERP مع HR، الإجمالي كام؟"
+    }
+  },
+  {
+    "page_content": "### Q10: لو محتاج النظام الأساسي مع الإنتاج والتجميع، هدفع كام؟\n**Answer:** الباكدج الأساسية 35,000 جنيه، وموديول الإنتاج والتجميع 15,000 جنيه؛ بإجمالي حسابي 50,000 جنيه.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "90c43972d48d78b6",
+      "chunk_index": 9,
+      "chunk_type": "faq",
+      "section_path": "Q10: لو محتاج النظام الأساسي مع الإنتاج والتجميع، هدفع كام؟"
+    }
+  },
+  {
+    "page_content": "### Q11: موديول التقسيط بكام؟\n**Answer:** سعر موديول التقسيط المذكور في معلومات المنتج 15,000 جنيه مصري.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "f8f9d860cfbaef1e",
+      "chunk_index": 10,
+      "chunk_type": "faq",
+      "section_path": "Q11: موديول التقسيط بكام؟"
+    }
+  },
+  {
+    "page_content": "### Q12: موديول المشاريع والمقاولات سعره كام؟\n**Answer:** السعر المذكور لموديول المشاريع والمطالبات والمقاولات 15,000 جنيه مصري.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "5569dc2e765f1156",
+      "chunk_index": 11,
+      "chunk_type": "faq",
+      "section_path": "Q12: موديول المشاريع والمقاولات سعره كام؟"
+    }
+  },
+  {
+    "page_content": "### Q13: موديول السياحة بكام؟\n**Answer:** السعر المذكور لموديول السياحة 15,000 جنيه مصري.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "b8e25808c312865c",
+      "chunk_index": 12,
+      "chunk_type": "faq",
+      "section_path": "Q13: موديول السياحة بكام؟"
+    }
+  },
+  {
+    "page_content": "### Q14: موديول تأجير المحلات سعره كام؟\n**Answer:** السعر المذكور لموديول تأجير المحلات 15,000 جنيه مصري.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "ea7d97c07102639e",
+      "chunk_index": 13,
+      "chunk_type": "faq",
+      "section_path": "Q14: موديول تأجير المحلات سعره كام؟"
+    }
+  },
+  {
+    "page_content": "### Q15: موديول الأصول الثابتة بكام؟\n**Answer:** السعر المذكور لموديول الأصول الثابتة 15,000 جنيه مصري.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "3fed06c8f3645216",
+      "chunk_index": 14,
+      "chunk_type": "faq",
+      "section_path": "Q15: موديول الأصول الثابتة بكام؟"
+    }
+  },
+  {
+    "page_content": "### Q16: هل فيه خصم لو اشتريت كذا موديول؟\n**Answer:** معلومات الأسعار المتاحة لا تؤكد وجود خصم على تجميع الموديولات. يُرجى مراجعة فريق المبيعات لمعرفة العروض المتاحة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "d068c4f23fe533a7",
+      "chunk_index": 15,
+      "chunk_type": "faq",
+      "section_path": "Q16: هل فيه خصم لو اشتريت كذا موديول؟"
+    }
+  },
+  {
+    "page_content": "### Q17: هل فيه تكاليف إضافية غير سعر البرنامج؟\n**Answer:** التكلفة النهائية بتعتمد على الباكدج والموديولات والخدمات المتفق عليها. أي تكاليف إضافية لازم تتأكد من عرض السعر الرسمي.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "f5892804fbf1bd46",
+      "chunk_index": 16,
+      "chunk_type": "faq",
+      "section_path": "Q17: هل فيه تكاليف إضافية غير سعر البرنامج؟"
+    }
+  },
+  {
+    "page_content": "### Q18: هل السعر شامل التدريب ونقل البيانات؟\n**Answer:** التدريب ونقل البيانات متاحان وفقًا لما يتم الاتفاق عليه، لكن تفاصيل الخدمات المشمولة في السعر تحتاج إلى تأكيد في العرض التجاري.\n\n## Ownership, Support and Training",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "97fdc4a845f01a66",
+      "chunk_index": 17,
+      "chunk_type": "faq",
+      "section_path": "Ownership, Support and Training"
+    }
+  },
+  {
+    "page_content": "### Q19: هو البرنامج اشتراك شهري ولا بشتريه مرة واحدة؟\n**Answer:** Select ERP قائم على الشراء والملكية، مش اشتراك شهري، وفقًا لمعلومات المنتج.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "5601f90a9c591b09",
+      "chunk_index": 18,
+      "chunk_type": "faq",
+      "section_path": "Q19: هو البرنامج اشتراك شهري ولا بشتريه مرة واحدة؟"
+    }
+  },
+  {
+    "page_content": "### Q20: بعد السنة الأولى البرنامج هيقف؟\n**Answer:** لأ، ملكية البرنامج لا تنتهي بانتهاء السنة الأولى. الصيانة والتحديثات بعد السنة الأولى بتكون باتفاق مدفوع.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "3aa9278607cdae98",
+      "chunk_index": 19,
+      "chunk_type": "faq",
+      "section_path": "Q20: بعد السنة الأولى البرنامج هيقف؟"
+    }
+  },
+  {
+    "page_content": "### Q21: هل فيه دعم فني مجاني؟\n**Answer:** فيه سنة دعم مجانية وفقًا لمعلومات المنتج. تفاصيل الدعم بعد السنة الأولى بتتحدد حسب اتفاق الصيانة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "e273274cf7f1a752",
+      "chunk_index": 20,
+      "chunk_type": "faq",
+      "section_path": "Q21: هل فيه دعم فني مجاني؟"
+    }
+  },
+  {
+    "page_content": "### Q22: هل فيه تدريب على النظام؟\n**Answer:** التدريب متاح أونلاين أو في موقع العميل بالاتفاق. تفاصيل المدة والتكلفة والمحتوى بتتحدد مع الفريق المختص.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "267b3dee3ab6c201",
+      "chunk_index": 21,
+      "chunk_type": "faq",
+      "section_path": "Q22: هل فيه تدريب على النظام؟"
+    }
+  },
+  {
+    "page_content": "### Q23: لو احتجت تحديثات بعد سنة، أعمل إيه؟\n**Answer:** التحديثات والصيانة بعد السنة الأولى بتكون باتفاق مدفوع مع الشركة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "60d49b49fdd3d5c8",
+      "chunk_index": 22,
+      "chunk_type": "faq",
+      "section_path": "Q23: لو احتجت تحديثات بعد سنة، أعمل إيه؟"
+    }
+  },
+  {
+    "page_content": "### Q24: هل لازم أجدد البرنامج كل سنة علشان أفضّل مالكه؟\n**Answer:** وفقًا لمعلومات المنتج، ملكية البرنامج لا تنتهي بعد السنة الأولى. اتفاق الصيانة والتحديثات موضوع منفصل عن انتهاء الملكية.\n\n## Data Migration and Backup",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "fa9621c807167950",
+      "chunk_index": 23,
+      "chunk_type": "faq",
+      "section_path": "Data Migration and Backup"
+    }
+  },
+  {
+    "page_content": "### Q25: أنا شغال على برنامج قديم، هل أقدر أنقل بياناتي لـ Select ERP؟\n**Answer:** أيوه، تقدر تنقل بياناتك إلى Select ERP. تفاصيل نقل البيانات وخطوات التنفيذ بتتحدد حسب البيانات المطلوب نقلها.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "b59dba19cce6ee94",
+      "chunk_index": 24,
+      "chunk_type": "faq",
+      "section_path": "Q25: أنا شغال على برنامج قديم، هل أقدر أنقل بياناتي لـ Select ERP؟"
+    }
+  },
+  {
+    "page_content": "### Q26: هل لازم أبدأ من الصفر لما أغيّر البرنامج؟\n**Answer:** مش بالضرورة؛ نقل البيانات إلى Select ERP متاح. لازم يتحدد نوع البيانات الموجودة في النظام القديم وطريقة نقلها قبل تحديد خطوات التنفيذ.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "c942289c1a6907e7",
+      "chunk_index": 25,
+      "chunk_type": "faq",
+      "section_path": "Q26: هل لازم أبدأ من الصفر لما أغيّر البرنامج؟"
+    }
+  },
+  {
+    "page_content": "### Q27: هل النظام فيه Backup؟\n**Answer:** أيوه، النظام بيدعم النسخ الاحتياطي والاحتفاظ بالبيانات.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "692220f9d897419c",
+      "chunk_index": 26,
+      "chunk_type": "faq",
+      "section_path": "Q27: هل النظام فيه Backup؟"
+    }
+  },
+  {
+    "page_content": "### Q28: لو حصلت مشكلة في البيانات، هل أقدر أرجع نسخة احتياطية؟\n**Answer:** النظام بيدعم النسخ الاحتياطي، لكن خطوات الاستعادة وشروطها لازم تتأكد من الفريق الفني قبل توضيح التفاصيل للعميل.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "45c4def6e42989df",
+      "chunk_index": 27,
+      "chunk_type": "faq",
+      "section_path": "Q28: لو حصلت مشكلة في البيانات، هل أقدر أرجع نسخة احتياطية؟"
+    }
+  },
+  {
+    "page_content": "### Q29: هل كل بيانات البرنامج القديم هتتنقل تلقائيًا؟\n**Answer:** نقل البيانات متاح، لكن البيانات المطلوب نقلها وطريقة التنفيذ بتتحدد حسب حالة العميل. ما ينفعش نفترض إن كل نوع بيانات هيتنقل تلقائيًا بدون مراجعة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "055959f1a758bf0f",
+      "chunk_index": 28,
+      "chunk_type": "faq",
+      "section_path": "Q29: هل كل بيانات البرنامج القديم هتتنقل تلقائيًا؟"
+    }
+  },
+  {
+    "page_content": "### Q30: هل أقدر أنقل بيانات الأصناف من Excel؟\n**Answer:** أيوه، النظام بيدعم استيراد الأصناف من Excel.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "950e2ed86f421555",
+      "chunk_index": 29,
+      "chunk_type": "faq",
+      "section_path": "Q30: هل أقدر أنقل بيانات الأصناف من Excel؟"
+    }
+  },
+  {
+    "page_content": "### Q31: هل أقدر أنقل بيانات العملاء والفواتير والأرصدة كمان؟\n**Answer:** نقل البيانات إلى النظام متاح، لكن أنواع البيانات المدعومة وخطوات ترحيل كل نوع لازم تتحدد مع الفريق المختص حسب بيانات العميل.\n\n## Demo",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "3740df222b192bfa",
+      "chunk_index": 30,
+      "chunk_type": "faq",
+      "section_path": "Demo"
+    }
+  },
+  {
+    "page_content": "### Q32: هل أقدر أشوف Demo قبل ما أشتري؟\n**Answer:** أيوه، متاح Demo علشان تتعرف على النظام وتشوف إمكانياته قبل الشراء.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "d1b3ee3f04dc00b8",
+      "chunk_index": 31,
+      "chunk_type": "faq",
+      "section_path": "Q32: هل أقدر أشوف Demo قبل ما أشتري؟"
+    }
+  },
+  {
+    "page_content": "### Q33: أنا محتاج أشوف النظام شغال قبل ما آخد قرار، ينفع؟\n**Answer:** أيوه، تقدر تطلب Demo للتعرّف على النظام قبل اتخاذ قرار الشراء.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "324d538c81c0e3df",
+      "chunk_index": 32,
+      "chunk_type": "faq",
+      "section_path": "Q33: أنا محتاج أشوف النظام شغال قبل ما آخد قرار، ينفع؟"
+    }
+  },
+  {
+    "page_content": "### Q34: هل الـ Demo بيعرض كل الموديولات؟\n**Answer:** محتوى العرض التوضيحي بيتحدد حسب الموديولات والوظائف المطلوب استعراضها. يُفضّل تحديد احتياجاتك قبل ترتيب العرض.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "4a399278f8e3fc12",
+      "chunk_index": 33,
+      "chunk_type": "faq",
+      "section_path": "Q34: هل الـ Demo بيعرض كل الموديولات؟"
+    }
+  },
+  {
+    "page_content": "### Q35: هل أقدر أشوف الموديول اللي محتاجه تحديدًا في الـ Demo؟\n**Answer:** تقدر توضح للفريق المختص الموديولات اللي مهتم بيها علشان يتحدد محتوى العرض التوضيحي المناسب.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "fe7c550fb41b4168",
+      "chunk_index": 34,
+      "chunk_type": "faq",
+      "section_path": "Q35: هل أقدر أشوف الموديول اللي محتاجه تحديدًا في الـ Demo؟"
+    }
+  },
+  {
+    "page_content": "### Q36: هل فيه نسخة تجريبية أستخدمها بنفسي؟\n**Answer:** المتاح المؤكد هو وجود Demo. أما إتاحة نسخة تجريبية للاستخدام المستقل ومدتها وشروطها فتحتاج إلى تأكيد.\n\n## Companies, Branches, Warehouses and Users",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "7402e0fab6db5491",
+      "chunk_index": 35,
+      "chunk_type": "faq",
+      "section_path": "Companies, Branches, Warehouses and Users"
+    }
+  },
+  {
+    "page_content": "### Q37: عندي 3 فروع و5 مخازن، هل النظام يقدر يديرهم؟\n**Answer:** معلومات المنتج بتذكر دعم عدد غير محدود من الشركات والفروع والمخازن والمستخدمين، مع ضرورة تأكيد أي شروط ترخيص مرتبطة بحالة العميل.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "30d9f9bad4dbfad0",
+      "chunk_index": 36,
+      "chunk_type": "faq",
+      "section_path": "Q37: عندي 3 فروع و5 مخازن، هل النظام يقدر يديرهم؟"
+    }
+  },
+  {
+    "page_content": "### Q38: هل أقدر أدير أكتر من شركة على النظام؟\n**Answer:** النظام بيدعم عددًا غير محدود من الشركات وفقًا لمعلومات المنتج. تفاصيل الترخيص والتكلفة في حالة تعدد الشركات لازم تتأكد من فريق المبيعات.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "d000a3dbac820b39",
+      "chunk_index": 37,
+      "chunk_type": "faq",
+      "section_path": "Q38: هل أقدر أدير أكتر من شركة على النظام؟"
+    }
+  },
+  {
+    "page_content": "### Q39: هل كل الموظفين لازم يشوفوا بيانات كل الفروع؟\n**Answer:** النظام بيدعم ربط المستخدمين بالفروع ومجموعات الصلاحيات. تفاصيل الوصول للبيانات بتعتمد على إعدادات الصلاحيات المتاحة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "297dd99617e97688",
+      "chunk_index": 38,
+      "chunk_type": "faq",
+      "section_path": "Q39: هل كل الموظفين لازم يشوفوا بيانات كل الفروع؟"
+    }
+  },
+  {
+    "page_content": "### Q40: ينفع أخلي موظف المبيعات ما يدخلش على الحسابات؟\n**Answer:** النظام بيدعم مجموعات المستخدمين والصلاحيات. يجب مراجعة إعدادات الصلاحيات التفصيلية لتأكيد السيناريو المطلوب.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "e75ab6c0cab90794",
+      "chunk_index": 39,
+      "chunk_type": "faq",
+      "section_path": "Q40: ينفع أخلي موظف المبيعات ما يدخلش على الحسابات؟"
+    }
+  },
+  {
+    "page_content": "### Q41: هل أقدر أتابع حركة البضاعة بين المخازن؟\n**Answer:** أيوه، النظام بيدعم تحويل المخزون بين المخازن، بالإضافة إلى أذون الإضافة والصرف والجرد وتقارير حركة المخزون.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "da7671819b3db881",
+      "chunk_index": 40,
+      "chunk_type": "faq",
+      "section_path": "Q41: هل أقدر أتابع حركة البضاعة بين المخازن؟"
+    }
+  },
+  {
+    "page_content": "### Q42: هل أقدر أتابع أرصدة المخازن؟\n**Answer:** النظام بيدعم تقارير أرصدة المخزون وحركاته وتكاليفه.\n\n## Items and Inventory",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "5ed4139e2c0e5f1f",
+      "chunk_index": 41,
+      "chunk_type": "faq",
+      "section_path": "Items and Inventory"
+    }
+  },
+  {
+    "page_content": "### Q43: نفس الصنف بيتباع بالكرتونة وبالقطعة، النظام يدعم ده؟\n**Answer:** أيوه، النظام بيدعم تعدد وحدات الصنف والتحويلات بينها، مع إمكانية تحديد وحدات افتراضية للبيع والشراء.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "966f82bcbec8e080",
+      "chunk_index": 42,
+      "chunk_type": "faq",
+      "section_path": "Q43: نفس الصنف بيتباع بالكرتونة وبالقطعة، النظام يدعم ده؟"
+    }
+  },
+  {
+    "page_content": "### Q44: عندي آلاف الأصناف على Excel، هل لازم أدخلهم يدوي؟\n**Answer:** لأ، النظام بيدعم استيراد الأصناف من Excel.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "e7b59b40cd4ccf99",
+      "chunk_index": 43,
+      "chunk_type": "faq",
+      "section_path": "Q44: عندي آلاف الأصناف على Excel، هل لازم أدخلهم يدوي؟"
+    }
+  },
+  {
+    "page_content": "### Q45: هل أقدر أستخدم Barcode للأصناف؟\n**Answer:** معلومات المنتج بتذكر دعم الباركود للأصناف ووحداتها. تفاصيل أجهزة القراءة والطباعة والتوافق تحتاج إلى مراجعة حسب التجهيزات المطلوبة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "e49b06d13906bc0a",
+      "chunk_index": 44,
+      "chunk_type": "faq",
+      "section_path": "Q45: هل أقدر أستخدم Barcode للأصناف؟"
+    }
+  },
+  {
+    "page_content": "### Q46: هل النظام بيدعم اختلاف أسعار البيع حسب العميل؟\n**Answer:** أيوه، النظام بيدعم تحديد أسعار خاصة للعملاء.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "12ca0a65a65a0931",
+      "chunk_index": 45,
+      "chunk_type": "faq",
+      "section_path": "Q46: هل النظام بيدعم اختلاف أسعار البيع حسب العميل؟"
+    }
+  },
+  {
+    "page_content": "### Q47: هل أقدر أوقف بيع صنف من غير ما أحذفه؟\n**Answer:** النظام بيدعم تعطيل الأصناف وإيقاف بيعها أو شرائها وفقًا لإعدادات الصنف.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "77498098e9340121",
+      "chunk_index": 46,
+      "chunk_type": "faq",
+      "section_path": "Q47: هل أقدر أوقف بيع صنف من غير ما أحذفه؟"
+    }
+  },
+  {
+    "page_content": "### Q48: هل النظام بيدعم تاريخ الصلاحية؟\n**Answer:** معلومات المنتج بتذكر إمكانية تسجيل بيانات تاريخ الصلاحية لبعض الأصناف.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "eef3f54444b797c0",
+      "chunk_index": 47,
+      "chunk_type": "faq",
+      "section_path": "Q48: هل النظام بيدعم تاريخ الصلاحية؟"
+    }
+  },
+  {
+    "page_content": "### Q49: هل النظام بيدعم أرقام التشغيلات والأرقام التسلسلية؟\n**Answer:** معلومات المنتج بتذكر دعم أرقام التشغيلات (Lots) والأرقام التسلسلية (Serials) ضمن بيانات الأصناف.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "739cd5a3484f9a90",
+      "chunk_index": 48,
+      "chunk_type": "faq",
+      "section_path": "Q49: هل النظام بيدعم أرقام التشغيلات والأرقام التسلسلية؟"
+    }
+  },
+  {
+    "page_content": "### Q50: إزاي أعرف الأصناف اللي قربت تخلص؟\n**Answer:** النظام بيدعم تحديد حد انخفاض المخزون، مع تقارير أرصدة وحركات الأصناف لمتابعة الكميات.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "4f412a274e9e9662",
+      "chunk_index": 49,
+      "chunk_type": "faq",
+      "section_path": "Q50: إزاي أعرف الأصناف اللي قربت تخلص؟"
+    }
+  },
+  {
+    "page_content": "### Q51: هل فيه جرد للمخازن؟\n**Answer:** أيوه، وظائف المخازن تشمل الجرد والأرصدة الافتتاحية وأذون الإضافة والصرف والتحويلات.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "0ad1b64b7aa02891",
+      "chunk_index": 50,
+      "chunk_type": "faq",
+      "section_path": "Q51: هل فيه جرد للمخازن؟"
+    }
+  },
+  {
+    "page_content": "### Q52: هل النظام بيدعم FIFO وLIFO ومتوسط التكلفة؟\n**Answer:** أيوه، معلومات المنتج بتذكر طرق تقييم المخزون FIFO وLIFO ومتوسط التكلفة (Average Cost).\n\n## Sales, Purchases and Accounting",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "a18eb2614dfb3173",
+      "chunk_index": 51,
+      "chunk_type": "faq",
+      "section_path": "Sales, Purchases and Accounting"
+    }
+  },
+  {
+    "page_content": "### Q53: هل أقدر أبيع بالأجل؟\n**Answer:** أيوه، النظام بيدعم فواتير البيع الآجل.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "d29f6b26052a804f",
+      "chunk_index": 52,
+      "chunk_type": "faq",
+      "section_path": "Q53: هل أقدر أبيع بالأجل؟"
+    }
+  },
+  {
+    "page_content": "### Q54: هل أقدر أحدد حد ائتماني لكل عميل؟\n**Answer:** أيوه، النظام بيدعم تحديد حدود ائتمانية للعملاء.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "e32c87414cedc51c",
+      "chunk_index": 53,
+      "chunk_type": "faq",
+      "section_path": "Q54: هل أقدر أحدد حد ائتماني لكل عميل؟"
+    }
+  },
+  {
+    "page_content": "### Q55: هل أقدر أعمل عرض سعر قبل إصدار الفاتورة؟\n**Answer:** أيوه، عروض الأسعار من الوظائف المذكورة ضمن موديول المبيعات.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "ff148f3f7ac8e960",
+      "chunk_index": 54,
+      "chunk_type": "faq",
+      "section_path": "Q55: هل أقدر أعمل عرض سعر قبل إصدار الفاتورة؟"
+    }
+  },
+  {
+    "page_content": "### Q56: هل النظام بيدعم مرتجعات المبيعات؟\n**Answer:** مرتجعات المبيعات من الوظائف المذكورة ضمن معلومات المنتج.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "a268527d8b04f053",
+      "chunk_index": 55,
+      "chunk_type": "faq",
+      "section_path": "Q56: هل النظام بيدعم مرتجعات المبيعات؟"
+    }
+  },
+  {
+    "page_content": "### Q57: هل أقدر أسجل فواتير مشتريات نقدية وآجلة؟\n**Answer:** أيوه، النظام بيدعم فواتير المشتريات النقدية والآجلة، بالإضافة إلى مرتجعات المشتريات وطلبات وأوامر الشراء.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "9561377b78c607ea",
+      "chunk_index": 56,
+      "chunk_type": "faq",
+      "section_path": "Q57: هل أقدر أسجل فواتير مشتريات نقدية وآجلة؟"
+    }
+  },
+  {
+    "page_content": "### Q58: هل النظام فيه حسابات بنكية وخزائن؟\n**Answer:** أيوه، وظائف الحسابات تشمل التعامل مع الخزائن والبنوك والتحصيلات والمدفوعات والتحويلات والتقارير المرتبطة بها.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "18d0df6d04c22449",
+      "chunk_index": 57,
+      "chunk_type": "faq",
+      "section_path": "Q58: هل النظام فيه حسابات بنكية وخزائن؟"
+    }
+  },
+  {
+    "page_content": "### Q59: هل النظام فيه تقارير مالية؟\n**Answer:** أيوه، تشمل التقارير المذكورة ميزان المراجعة والقوائم المالية وكشوف الحسابات وتقارير البنوك والخزائن ومراكز التكلفة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "8d919f78b35d7247",
+      "chunk_index": 58,
+      "chunk_type": "faq",
+      "section_path": "Q59: هل النظام فيه تقارير مالية؟"
+    }
+  },
+  {
+    "page_content": "### Q60: هل أقدر أقسم الفاتورة على أكتر من طريقة دفع؟\n**Answer:** أيوه، Select ERP بيدعم الدفع بأكتر من طريقة في نفس الفاتورة، بحيث تقدر تجمع بين طرق دفع مختلفة لتسوية قيمة الفاتورة.\n\n## Specialized Modules",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "4cea2e5272a3e08b",
+      "chunk_index": 59,
+      "chunk_type": "faq",
+      "section_path": "Specialized Modules"
+    }
+  },
+  {
+    "page_content": "### Q61: أنا عندي مصنع، هل فيه موديول للإنتاج؟\n**Answer:** أيوه، النظام يوفر موديولًا للإنتاج والتجميع، بالإضافة إلى موديول لأوامر التصنيع.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "096a9ed11f9a3751",
+      "chunk_index": 60,
+      "chunk_type": "faq",
+      "section_path": "Q61: أنا عندي مصنع، هل فيه موديول للإنتاج؟"
+    }
+  },
+  {
+    "page_content": "### Q62: أنا ببيع بالتقسيط، هل أقدر أتابع الأقساط؟\n**Answer:** أيوه، موديول التقسيط يدعم ملفات التقسيط والتحصيلات والتسويات المبكرة ومتابعة حالات الأقساط وتقاريرها.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "6fc87100af001216",
+      "chunk_index": 61,
+      "chunk_type": "faq",
+      "section_path": "Q62: أنا ببيع بالتقسيط، هل أقدر أتابع الأقساط؟"
+    }
+  },
+  {
+    "page_content": "### Q63: أنا شركة مقاولات، هل فيه إدارة للمشاريع؟\n**Answer:** أيوه، يتوفر موديول للمشاريع والمطالبات والمقاولات، ويشمل وظائف وتقارير مرتبطة بالمشاريع والقطاعات.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "66d563a50b5060e8",
+      "chunk_index": 62,
+      "chunk_type": "faq",
+      "section_path": "Q63: أنا شركة مقاولات، هل فيه إدارة للمشاريع؟"
+    }
+  },
+  {
+    "page_content": "### Q64: أنا شركة سياحة، هل فيه إدارة للرحلات والخدمات؟\n**Answer:** أيوه، يتوفر موديول للسياحة يشمل فواتير الخدمات والرحلات والجداول وقوائم الأسعار وتقارير مرتبطة بها.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "d669e170229e2805",
+      "chunk_index": 63,
+      "chunk_type": "faq",
+      "section_path": "Q64: أنا شركة سياحة، هل فيه إدارة للرحلات والخدمات؟"
+    }
+  },
+  {
+    "page_content": "### Q65: عندي محلات للإيجار، هل أقدر أتابع الحجوزات؟\n**Answer:** أيوه، موديول تأجير المحلات يدعم متابعة الحجوزات والإيجارات الحالية والمكتملة والملغاة وتواريخ التسليم والاسترجاع.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "0693d84b2c29c5f2",
+      "chunk_index": 64,
+      "chunk_type": "faq",
+      "section_path": "Q65: عندي محلات للإيجار، هل أقدر أتابع الحجوزات؟"
+    }
+  },
+  {
+    "page_content": "### Q66: هل فيه موديول لإدارة الأصول الثابتة؟\n**Answer:** أيوه، يتوفر موديول للأصول الثابتة يشمل تسجيل الأصول ومجموعاتها ومتابعة حالاتها وبعض العمليات المرتبطة بها.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "e82d1738baa127d8",
+      "chunk_index": 65,
+      "chunk_type": "faq",
+      "section_path": "Q66: هل فيه موديول لإدارة الأصول الثابتة؟"
+    }
+  },
+  {
+    "page_content": "### Q67: هل فيه موديول للموارد البشرية والرواتب؟\n**Answer:** أيوه، موديول HR يشمل بيانات الموظفين والعقود والحضور والانصراف والإجازات والورديات والرواتب والاستحقاقات والاستقطاعات وغيرها من الوظائف المذكورة في معلومات المنتج.\n\n## Deployment and Integration",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "273ea81fd5b34927",
+      "chunk_index": 66,
+      "chunk_type": "faq",
+      "section_path": "Deployment and Integration"
+    }
+  },
+  {
+    "page_content": "### Q68: هل أقدر أشغّل النظام على Cloud؟\n**Answer:** أيوه، معلومات المنتج بتذكر دعم التشغيل المحلي أو على Cloud. تفاصيل الاستضافة ومتطلباتها وتكلفتها تحتاج إلى تأكيد.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "98984fed594f93bf",
+      "chunk_index": 67,
+      "chunk_type": "faq",
+      "section_path": "Q68: هل أقدر أشغّل النظام على Cloud؟"
+    }
+  },
+  {
+    "page_content": "### Q69: لو الإنترنت فصل، هل النظام هيكمل شغل؟\n**Answer:** النظام بيدعم التشغيل المحلي أو على Cloud، لكن إمكانية التشغيل بدون إنترنت والوظائف المتاحة أثناء انقطاع الاتصال تحتاج إلى تأكيد من الفريق الفني حسب طريقة الإعداد.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "ac8d624b999dee3a",
+      "chunk_index": 68,
+      "chunk_type": "faq",
+      "section_path": "Q69: لو الإنترنت فصل، هل النظام هيكمل شغل؟"
+    }
+  },
+  {
+    "page_content": "### Q70: هل النظام بيدعم التكامل مع تطبيقات الهاتف؟\n**Answer:** معلومات المنتج بتذكر وجود تكامل مع تطبيقات الهاتف. أما التطبيقات المدعومة وطبيعة التكامل المتاح فتحتاج إلى تحديد حسب الاحتياج.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "50f0969f463534a1",
+      "chunk_index": 69,
+      "chunk_type": "faq",
+      "section_path": "Q70: هل النظام بيدعم التكامل مع تطبيقات الهاتف؟"
+    }
+  },
+  {
+    "page_content": "### Q71: هل أقدر أربط النظام بأي برنامج خارجي؟\n**Answer:** لا يمكن تأكيد دعم أي برنامج خارجي بشكل عام. يجب تحديد اسم النظام المطلوب ربطه والغرض من التكامل ومراجعة الإمكانيات المتاحة مع الفريق الفني.\n\n## Choosing the Right Setup",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "db63b06a685f525b",
+      "chunk_index": 70,
+      "chunk_type": "faq",
+      "section_path": "Choosing the Right Setup"
+    }
+  },
+  {
+    "page_content": "### Q72: عندي محل واحد وكاشير واحد، أحتاج إيه من موديولات ERP؟\n**Answer:** الاختيار بيعتمد على احتياجات المحل. نحتاج إلى معرفة ما إذا كانت الاحتياجات تقتصر على البيع والمخزون أم تشمل الحسابات والمشتريات والموظفين وعمليات أخرى.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "a211586a82703be7",
+      "chunk_index": 71,
+      "chunk_type": "faq",
+      "section_path": "Q72: عندي محل واحد وكاشير واحد، أحتاج إيه من موديولات ERP؟"
+    }
+  },
+  {
+    "page_content": "### Q73: عندي شركة توزيع ومخازن كتير، أبدأ منين؟\n**Answer:** نحدد أولًا احتياجاتك في المبيعات والمشتريات والمخازن والحسابات، وبعدها نراجع الموديولات التي تغطي العمليات المطلوبة.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "c682501dfed80f39",
+      "chunk_index": 72,
+      "chunk_type": "faq",
+      "section_path": "Q73: عندي شركة توزيع ومخازن كتير، أبدأ منين؟"
+    }
+  },
+  {
+    "page_content": "### Q74: عندي مصنع وعايز أتابع الخامات والإنتاج والمخزون، أحتاج إيه؟\n**Answer:** نراجع احتياجاتك في المخازن والإنتاج والتجميع وأوامر التصنيع، ثم نحدد الموديولات المناسبة وفقًا لدورة العمل الفعلية.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "56a81d85254a6e4b",
+      "chunk_index": 73,
+      "chunk_type": "faq",
+      "section_path": "Q74: عندي مصنع وعايز أتابع الخامات والإنتاج والمخزون، أحتاج إيه؟"
+    }
+  },
+  {
+    "page_content": "### Q75: أنا محتاج النظام عشان التقارير بس، هل ينفع؟\n**Answer:** النظام يوفر تقارير في مجالات متعددة، لكن تحديد مدى ملاءمته لاحتياجك يتطلب معرفة نوع التقارير والبيانات التي تريد متابعتها.",
+    "metadata": {
+      "document_id": "doc_53ac672ccf525f64",
+      "source": "Data/raw/ERP/faq.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "373be01482562501",
+      "chunk_index": 74,
+      "chunk_type": "faq",
+      "section_path": "Q75: أنا محتاج النظام عشان التقارير بس، هل ينفع؟"
+    }
+  },
+  {
+    "page_content": "# Product Knowledge — Select ERP\n\n## 1. نبذة عن النظام\n\nSelect ERP هو نظام لإدارة الأعمال، ويضم مجموعة من الموديولات التي تغطي العمليات الإدارية والمالية والتجارية المختلفة.\n\nتشمل الموديولات المتاحة:\n\n* الحسابات\n* المبيعات\n* المشتريات\n* الأصناف\n* العملاء والموردون والمستفيدون\n* المخازن\n* الفروع والشركات\n* المستخدمون والصلاحيات\n* الأصول الثابتة\n* الإنتاج والتجميع\n* الموارد البشرية (HR)\n* الأقساط\n* أوامر التصنيع\n* المشروعات والمستخلصات والمقاولات\n* إدارة تأجير المحلات\n* السياحة\n\n### الفرق بين Select ERP و Select POS\n\n* **Select ERP:** يدعم إدارة عدد غير محدود من الشركات والفروع والمخازن والمستخدمين والأصناف.\n* **Select POS:** مخصص لشركة واحدة وفرع واحد ومخزن واحد، مع إمكانية وجود أكثر من نقطة بيع (POS).",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "cb6347c427d25e4d",
+      "chunk_index": 0,
+      "chunk_type": "product_knowledge",
+      "section_path": "Product Knowledge — Select ERP > 1. نبذة عن النظام > الفرق بين Select ERP و Select POS"
+    }
+  },
+  {
+    "page_content": "## 2. الموديولات الأساسية والاختيارية\n\n### الموديولات الأساسية\n\nتتكون الباقة الأساسية من أربعة موديولات:\n\n1. الحسابات.\n2. المبيعات.\n3. المشتريات.\n4. المخازن.\n\n**سعر الباقة الأساسية: 35,000 جنيه مصري.**\n\n### الموديولات الاختيارية\n\n| الموديول                              |                  السعر |\n| ------------------------------------- | ---------------------: |\n| الموارد البشرية (HR)                  |    يبدأ من 25,000 جنيه |\n| الإنتاج والتجميع                      |            15,000 جنيه |\n| الأقساط                               |            15,000 جنيه |\n| السياحة                               |            15,000 جنيه |\n| المشروعات والمستخلصات والمقاولات      |            15,000 جنيه |\n| أوامر التصنيع                         |            15,000 جنيه |\n| الأصول الثابتة                        |            15,000 جنيه |\n| إدارة تأجير المحلات                   |            15,000 جنيه |\n| الموديولات الاختيارية الأخرى المذكورة | 15,000 جنيه لكل موديول |\n\n### أمثلة على الأسعار\n\n* الباقة الأساسية فقط: 35,000 جنيه.\n* الباقة الأساسية + HR: يبدأ السعر من 60,000 جنيه.\n* الباقة الأساسية + HR + موديول اختياري بسعر 15,000 جنيه: يبدأ السعر من 75,000 جنيه.\n* الباقة الأساسية + الإنتاج والتجميع: 50,000 جنيه.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "9910a52a9865e2d1",
+      "chunk_index": 1,
+      "chunk_type": "product_knowledge",
+      "section_path": "2. الموديولات الأساسية والاختيارية > أمثلة على الأسعار"
+    }
+  },
+  {
+    "page_content": "## 3. الملكية والدعم والتدريب\n\n* النظام مملوك للعميل، ولا يوجد اشتراك شهري.\n* التدريب يكون أونلاين أو في مقر العميل حسب الاتفاق.\n* الدعم مجاني لمدة سنة واحدة.\n* بعد السنة الأولى، تكون الصيانة والتحديثات بموجب عقد سنوي مدفوع.\n* انتهاء السنة الأولى لا يعني انتهاء ملكية النظام أو صلاحية الترخيص.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "ae755b8a3f4b9d96",
+      "chunk_index": 2,
+      "chunk_type": "product_knowledge",
+      "section_path": "3. الملكية والدعم والتدريب"
+    }
+  },
+  {
+    "page_content": "## 4. المميزات العامة\n\n* إمكانية إضافة عدد غير محدود من المستخدمين.\n* إمكانية إضافة عدد غير محدود من الأصناف.\n* إمكانية إدارة عدد غير محدود من الشركات والفروع والمخازن.\n* النسخ الاحتياطي.\n* التكامل مع الموبايل.\n* إمكانية استخدام النظام بنظام Local أو Cloud.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "8205d186685e2c95",
+      "chunk_index": 3,
+      "chunk_type": "product_knowledge",
+      "section_path": "4. المميزات العامة"
+    }
+  },
+  {
+    "page_content": "## 5. إدارة العملاء والموردين والمستفيدين\n\nيتيح النظام إدارة أنواع مختلفة من المستفيدين، تشمل:\n\n* العملاء.\n* الموردين.\n* المقاولين.\n* الموظفين.\n* المستثمرين.\n\n### وظائف إدارة المستفيدين\n\n* تصنيف المستفيدين إلى أنواع ومجموعات.\n* تحديد الظهور والفروع المرتبطة بالمستفيد.\n* إدارة البيانات المالية للمستفيد.\n* إيقاف المستفيد أو إعادة تفعيله.\n* استخراج تقارير للمستفيدين حسب النوع والفترة وحالة الإيقاف.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "dc733dbab69df722",
+      "chunk_index": 4,
+      "chunk_type": "product_knowledge",
+      "section_path": "5. إدارة العملاء والموردين والمستفيدين > وظائف إدارة المستفيدين"
+    }
+  },
+  {
+    "page_content": "## 6. موديول الحسابات\n\nيختص موديول الحسابات بتسجيل وإدارة العمليات المالية.\n\n### العمليات المالية\n\n* سندات القبض والصرف من الخزينة أو البنك.\n* العُهد والسلف.\n* الرواتب.\n* الخصومات المكتسبة والممنوحة.\n* التحويلات البنكية.\n* التحويلات بين الفروع.\n* الشيكات.\n* تسوية فواتير العملاء والموردين.\n\n### إعدادات الحسابات\n\n* القيود اليومية.\n* الموافقات.\n* إعدادات الحسابات.\n* مراكز التكلفة.\n* السنوات المالية.\n* أنواع القيود.\n* طرق الدفع.\n* أسعار التوصيل.\n* ربط الحسابات بالفروع والمخازن.\n\n### التقارير\n\n* كشوف الحسابات.\n* تقارير مراكز التكلفة.\n* تقارير البنوك والخزائن.\n* ميزان المراجعة.\n* القوائم المالية.\n* تقارير الشيكات.\n* تقارير الخصومات.\n* تقارير التسويات.\n* تقارير التحويلات.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "715294b6e809b5b0",
+      "chunk_index": 5,
+      "chunk_type": "product_knowledge",
+      "section_path": "6. موديول الحسابات > التقارير"
+    }
+  },
+  {
+    "page_content": "## 7. موديول الأصناف\n\nيدعم النظام إدارة أنواع مختلفة من الأصناف، تشمل:\n\n* الأصناف المخزنية.\n* الخدمات.\n* الأصناف المركبة.\n* الأصناف المصنعة.\n\n### بيانات الأصناف\n\n* اسم الصنف وكوده.\n* الشركة المصنعة وبلد المنشأ.\n* تصنيف الصنف.\n* صور الأصناف.\n* طرق تحديد التكلفة.\n* وحدات متعددة للصنف مع إمكانية التحويل بينها.\n* وحدة افتراضية للبيع ووحدة افتراضية للشراء.\n* باركود لكل وحدة.\n* الوزن.\n* العمولة.\n* مستويات الأسعار.\n\n### مستويات الأسعار\n\nتتضمن مستويات الأسعار:\n\n1. سعر التجزئة أو السعر العام.\n2. سعر نصف الجملة.\n3. سعر الجملة.\n4. سعر التقسيط.\n\n### خصائص إضافية للأصناف\n\n* ضريبة القيمة المضافة.\n* تحديد أصناف النقص.\n* بيانات الأدوية والثلاجات.\n* تواريخ الصلاحية.\n* الأرقام المسلسلة.\n* أرقام التشغيلات أو الدُفعات.\n* الضمان.\n* الإضافات والألوان والمقاسات.\n* اسم الصنف الذي يظهر في الفاتورة.\n* منع مرتجعات الشراء لبعض الأصناف.\n* الحوافز.\n* قواعد الخصم.\n* إيقاف الصنف أو إيقاف بيعه أو شرائه.\n* استيراد الأصناف من Excel.\n* التحقق من الباركود المكرر.\n* بطاقة الصنف والأسعار والأرصدة.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "0a292ef2eef2487c",
+      "chunk_index": 6,
+      "chunk_type": "product_knowledge",
+      "section_path": "7. موديول الأصناف > خصائص إضافية للأصناف"
+    }
+  },
+  {
+    "page_content": "## 8. موديول المخازن\n\nيتيح النظام إدارة المخازن وحركة الأصناف بينها.\n\n### العمليات المخزنية\n\n* استلام الأصناف وإضافتها.\n* صرف الأصناف.\n* التحويل بين المخازن.\n* الجرد.\n* الأرصدة الافتتاحية.\n* أذون الإضافة والصرف.\n* العينات والهدايا.\n* الهالك.\n\n### طرق احتساب التكلفة\n\n* FIFO — الوارد أولًا يُصرف أولًا.\n* LIFO — الوارد أخيرًا يُصرف أولًا.\n* Average Cost — متوسط التكلفة.\n\n### التقارير\n\nيوفر الموديول تقارير عن الأرصدة والحركات المخزنية والتكاليف.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "c5fcba3a49a24b18",
+      "chunk_index": 7,
+      "chunk_type": "product_knowledge",
+      "section_path": "8. موديول المخازن > التقارير"
+    }
+  },
+  {
+    "page_content": "## 9. موديول المبيعات\n\nيدعم موديول المبيعات أنواعًا مختلفة من الفواتير والعمليات البيعية.\n\n### العمليات\n\n* فواتير البيع الفوري.\n* فواتير البيع النقدي اليومي.\n* فواتير البيع الآجل.\n* فواتير البيع بالتقسيط.\n* مرتجعات المبيعات.\n* عروض الأسعار.\n* الفواتير المعلقة وجميع الفواتير.\n\n### وظائف إضافية\n\n* حدود الائتمان للعملاء.\n* تحديد أسعار خاصة للعملاء.\n* التعامل مع ضريبة القيمة المضافة.\n\n### التقارير\n\n* المبيعات اليومية.\n* تقارير المبيعات التفصيلية والإجمالية خلال فترة.\n* المبيعات بدون أصناف.\n* أرباح المبيعات والأصناف.\n* مرتجعات المبيعات.\n* مسحوبات العملاء من المبيعات.\n* تقارير عروض الأسعار.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "ec07c3228e6ec066",
+      "chunk_index": 8,
+      "chunk_type": "product_knowledge",
+      "section_path": "9. موديول المبيعات > التقارير"
+    }
+  },
+  {
+    "page_content": "## 10. موديول المشتريات\n\nيدعم موديول المشتريات إدارة عمليات الشراء ومتابعتها.\n\n### العمليات\n\n* طلبات الشراء.\n* أوامر الشراء.\n* عروض أسعار الموردين.\n* فواتير الشراء الفوري.\n* فواتير الشراء الآجل.\n* مرتجعات الشراء الفورية.\n* مرتجعات الشراء الآجلة.\n* الفواتير المعلقة وجميع الفواتير.\n\n### التقارير\n\n* تقارير المشتريات التفصيلية والإجمالية خلال فترة.\n* المشتريات بدون أصناف.\n* مرتجعات المشتريات.\n* توريدات الموردين.\n* أسعار الموردين.\n* تقارير ضريبة القيمة المضافة.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "f2d12a7756e1ba3c",
+      "chunk_index": 9,
+      "chunk_type": "product_knowledge",
+      "section_path": "10. موديول المشتريات > التقارير"
+    }
+  },
+  {
+    "page_content": "## 11. موديول الأصول الثابتة\n\nموديول اختياري لإدارة الأصول الثابتة، مثل:\n\n* السيارات.\n* الأجهزة.\n* الأثاث.\n* المعدات.\n\n### الوظائف\n\n* إدارة مجموعات الأصول.\n* تسجيل أكواد الأصول وأسمائها وملاحظاتها.\n* تسجيل بيانات المتابعة والتدقيق.\n* إيقاف الأصل أو التخلص منه.\n* تسجيل حالات البيع أو الخردة أو الفقد أو السرقة أو إيقاف التأجير.\n* إدارة أنواع التأمين وشركات التأمين.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "09f1f66e0e1f4028",
+      "chunk_index": 10,
+      "chunk_type": "product_knowledge",
+      "section_path": "11. موديول الأصول الثابتة > الوظائف"
+    }
+  },
+  {
+    "page_content": "## 12. موديول الإنتاج والتجميع\n\nموديول اختياري يدعم العمليات التالية:\n\n* الإنتاج.\n* التجميع.\n* فك التجميع.\n* تقارير الإنتاج والتجميع.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "9a98c869766a7a5f",
+      "chunk_index": 11,
+      "chunk_type": "product_knowledge",
+      "section_path": "12. موديول الإنتاج والتجميع"
+    }
+  },
+  {
+    "page_content": "## 13. موديول الموارد البشرية (HR)\n\nموديول اختياري يبدأ سعره من 25,000 جنيه.\n\n### إدارة الموظفين\n\n* بيانات الموظفين وحالاتهم.\n* القرارات الإدارية.\n* التكليفات.\n* الترقيات والنقل.\n* العقود وإنهاء الخدمة.\n* الإنذارات.\n\n### المستحقات والاستقطاعات\n\n* المكافآت والجزاءات.\n* خصومات الجودة.\n* العمل الإضافي.\n* المأموريات.\n* السلف والأقساط.\n* الإجازات والأذونات.\n* الورديات وجداول العمل.\n* الحضور والانصراف والبصمة.\n* الرواتب.\n* الإضافات والاستقطاعات الثابتة.\n* الاستقطاعات الشهرية.\n* الزيادات السنوية.\n* البدلات.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "c192861f275a14d7",
+      "chunk_index": 12,
+      "chunk_type": "product_knowledge",
+      "section_path": "13. موديول الموارد البشرية (HR) > المستحقات والاستقطاعات"
+    }
+  },
+  {
+    "page_content": "## 14. موديول الأقساط\n\nموديول اختياري بسعر 15,000 جنيه.\n\n### إدارة الأقساط\n\nيمكن إنشاء ملفات الأقساط بناءً على:\n\n* فاتورة جديدة.\n* فاتورة سابقة.\n* فاتورة مباشرة.\n* عملية بدون فاتورة.\n* قرض.\n\n### العمليات\n\n* تسجيل المدفوعات.\n* الخصومات.\n* التسوية المبكرة.\n* إنهاء الأقساط.\n\n### حالات الأقساط\n\n* نشط.\n* متوقف.\n* متأخر.\n* مسدد مبكرًا.\n* مكتمل.\n\n### وظائف إضافية\n\n* تقسيم مناطق التحصيل.\n* استخدام حاسبة الأقساط.\n* إدارة الأصناف المرتبطة بالأقساط.\n* تقارير الأقساط والتحصيل.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "cc4e562168710984",
+      "chunk_index": 13,
+      "chunk_type": "product_knowledge",
+      "section_path": "14. موديول الأقساط > وظائف إضافية"
+    }
+  },
+  {
+    "page_content": "## 15. موديول أوامر التصنيع\n\nموديول اختياري بسعر 15,000 جنيه، ويشمل:\n\n* إدارة أوامر التصنيع.\n* متابعة حالات الأوامر.\n* إدارة التسليم.\n* تقارير أوامر التصنيع.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "040e96139c3d6ef3",
+      "chunk_index": 14,
+      "chunk_type": "product_knowledge",
+      "section_path": "15. موديول أوامر التصنيع"
+    }
+  },
+  {
+    "page_content": "## 16. موديول المشروعات والمستخلصات والمقاولات\n\nموديول اختياري بسعر 15,000 جنيه.\n\nيدعم التعامل مع أنشطة تشمل:\n\n* المقاولات.\n* التوريدات.\n* التوريد والتركيب.\n* رحلات السيارات.\n\n### الوظائف\n\n* إدارة المشروعات والمستخلصات والقطاعات.\n* إدارة الوحدات.\n* إدارة أنواع الخصومات.\n* إدارة الرحلات.\n* إدارة أصناف المقاولات والتوريدات.\n* استخراج التقارير المرتبطة بهذه العمليات.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "eef4284402cff51d",
+      "chunk_index": 15,
+      "chunk_type": "product_knowledge",
+      "section_path": "16. موديول المشروعات والمستخلصات والمقاولات > الوظائف"
+    }
+  },
+  {
+    "page_content": "## 17. موديول إدارة تأجير المحلات\n\nموديول اختياري بسعر 15,000 جنيه.\n\n### إدارة الحجوزات والتأجير\n\n* الحجوزات الحالية.\n* عمليات التأجير الحالية.\n* عمليات التأجير المنتهية.\n* العمليات الملغاة.\n\n### إدارة الأصناف\n\n* حالات الأصناف.\n* مجموعات الأصناف.\n* الأصناف والتصنيفات.\n* تغييرات الأسعار.\n* البروفات.\n* مواعيد التسليم والإرجاع.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "ecf5dbfc3615d631",
+      "chunk_index": 16,
+      "chunk_type": "product_knowledge",
+      "section_path": "17. موديول إدارة تأجير المحلات > إدارة الأصناف"
+    }
+  },
+  {
+    "page_content": "## 18. موديول السياحة\n\nموديول اختياري بسعر 15,000 جنيه، ويشمل إدارة الفواتير والخدمات والرحلات السياحية.\n\n### إدارة الخدمات والفواتير\n\n* فواتير الخدمات.\n* الخدمات والرحلات.\n* الجداول.\n* أنواع الخدمات.\n* قوائم الأسعار.\n* الفواتير الحالية وجميع الفواتير والمغلقة.\n\n### التقارير\n\n* تقارير الخدمات والرحلات.\n* تقارير المبيعات.\n* تقارير الجداول.\n* تقارير التحصيل والمدفوعات.\n* تقارير الفنادق.\n* كشوف حسابات العملاء.\n* تقارير الفنادق الأعلى تعاملًا.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "d555170536660017",
+      "chunk_index": 17,
+      "chunk_type": "product_knowledge",
+      "section_path": "18. موديول السياحة > التقارير"
+    }
+  },
+  {
+    "page_content": "## 19. الإعدادات والإدارة العامة\n\nتتضمن إعدادات النظام وإدارته:\n\n### إعدادات الشركات والفروع والمخازن\n\n* إدارة الشركات.\n* إدارة الفروع.\n* إدارة المخازن.\n* إدارة نقاط البيع (POS).\n* ربط المخازن بالفروع.\n* إعدادات النظام.\n* إعدادات الطباعة.\n* توقيعات التقارير.\n\n### البيانات العامة\n\n* البنوك.\n* المسميات الوظيفية.\n* الفنادق.\n* الدول.\n* المحافظات.\n* المدن.\n\n### المستخدمون والصلاحيات\n\n* إدارة المستخدمين.\n* مجموعات الصلاحيات.\n* ربط المستخدمين بالفروع.\n* ربط المستخدمين بمجموعات الصلاحيات.",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "cc07c4b3c95bceea",
+      "chunk_index": 18,
+      "chunk_type": "product_knowledge",
+      "section_path": "19. الإعدادات والإدارة العامة > المستخدمون والصلاحيات"
+    }
+  },
+  {
+    "page_content": "## 20. الأنشطة التي يمكن أن تستفيد من الموديولات\n\n| النشاط                    | الموديولات المرتبطة به                                |\n| ------------------------- | ----------------------------------------------------- |\n| التوزيع والتجارة          | المبيعات، المشتريات، المخازن، الحسابات                |\n| المصانع                   | الموديولات الأساسية، الإنتاج والتجميع، أوامر التصنيع  |\n| المقاولات                 | الموديولات الأساسية، المشروعات والمستخلصات والمقاولات |\n| الشركات التي لديها موظفون | الموديولات الأساسية، الموارد البشرية                  |\n| البيع بالتقسيط            | الموديولات الأساسية، الأقساط                          |\n| شركات السياحة             | الموديولات الأساسية، السياحة                          |\n| تأجير المحلات             | الموديولات الأساسية، إدارة تأجير المحلات              |",
+    "metadata": {
+      "document_id": "doc_6103ee441d04f43c",
+      "source": "Data/raw/ERP/product_knowledge.md",
+      "products": [
+        "Select ERP"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select ERP",
+      "chunk_id": "3bb5f9b9e9338da0",
+      "chunk_index": 19,
+      "chunk_type": "product_knowledge",
+      "section_path": "20. الأنشطة التي يمكن أن تستفيد من الموديولات"
+    }
+  },
+  {
+    "page_content": "# FAQ — Select POS\n\n# 1. معلومات عامة عن Select POS\n\n### FAQ: ما هو Select POS؟\n\n**Question:**\n\nما هو برنامج Select POS؟\n\n**Answer:**\n\nSelect POS هو برنامج لإدارة عمليات البيع والمخزون والحسابات الأساسية داخل الأنشطة التجارية، مثل المحلات التجارية ومحلات الملابس والسوبر ماركت ومحلات العطور والمطاعم والكافيهات. بيساعد صاحب النشاط على تسجيل الفواتير ومتابعة الأصناف والمخزون والمشتريات والمصروفات والتقارير.\n\n**Question Variants:**\n- ممكن أعرف إيه هو Select POS؟\n- البرنامج ده بيعمل إيه؟\n- إيه استخدامات برنامج Select POS؟\n- محتاج أعرف البرنامج بيقدم إيه.\n- هو Select POS برنامج كاشير بس؟\n- إيه الفرق بين برنامج الكاشير وبرنامج Select POS؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "6358cfa5fe6e1184",
+      "chunk_index": 0,
+      "chunk_type": "faq",
+      "section_path": "1. معلومات عامة عن Select POS > FAQ: ما هو Select POS؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: مين الأنشطة اللي ممكن تستخدم Select POS؟\n\n**Question:**\n\nSelect POS مناسب لأنهي أنواع من المحلات والأنشطة؟\n\n**Answer:**\n\nSelect POS مناسب لمجموعة من الأنشطة التجارية، منها المحلات العامة ومحلات الملابس والسوبر ماركت ومحلات العطور والمطاعم والكافيهات والأنشطة اللي عندها توصيل للعملاء ومحلات السيراميك والبلاط. مدى مناسبة البرنامج للنشاط بيتحدد حسب طبيعة الشغل والوظائف المطلوبة.\n\n**Question Variants:**\n- البرنامج ينفع لمحل ملابس؟\n- ينفع للسوبر ماركت؟\n- هل مناسب لمحلات العطور؟\n- عندي مطعم، هل البرنامج مناسب ليا؟\n- ينفع لكافيه؟\n- هل البرنامج ينفع لمحل سيراميك؟\n- عندي محل صغير، أقدر أستخدمه؟\n- هل البرنامج مناسب لأي نشاط تجاري؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "b68bdac8dd6c4579",
+      "chunk_index": 1,
+      "chunk_type": "faq",
+      "section_path": "FAQ: مين الأنشطة اللي ممكن تستخدم Select POS؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS مناسب للمحلات الصغيرة؟\n\n**Question:**\n\nعندي محل صغير، هل محتاج برنامج زي Select POS؟\n\n**Answer:**\n\nSelect POS ممكن يكون مناسب للمحلات الصغيرة اللي محتاجة تنظم المبيعات والمخزون والفواتير والمشتريات. تحديد مدى مناسبته بيعتمد على احتياجات المحل الحالية وطريقة إدارته وحجم العمليات اليومية.\n\n**Question Variants:**\n- عندي محل صغير جدًا، هل البرنامج هيفيدني؟\n- أنا ببيع حاجات بسيطة، محتاج البرنامج ليه؟\n- هل البرنامج مناسب للمشروعات الصغيرة؟\n- مش عندي مبيعات كتير، هل أحتاج نظام؟\n- إيه الفايدة اللي هتعود عليا لو استخدمت البرنامج؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "7bbbf5921ef2e585",
+      "chunk_index": 2,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS مناسب للمحلات الصغيرة؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيجمع المبيعات والمخزون في برنامج واحد؟\n\n**Question:**\n\nهل أقدر أتابع المبيعات والمخزون من نفس البرنامج؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم إدارة المبيعات والمخزون، بالإضافة إلى وظائف مرتبطة بالمشتريات والعملاء والموردين والمصروفات والحسابات والتقارير.\n\n**Question Variants:**\n- هل البرنامج فيه مبيعات ومخازن؟\n- أقدر أتابع البيع والمخزون من مكان واحد؟\n- هل محتاج برنامج للمبيعات وبرنامج تاني للمخزون؟\n- هل كل العمليات دي موجودة في Select POS؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "4ed6b8e7e8fa1ede",
+      "chunk_index": 3,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيجمع المبيعات والمخزون في برنامج واحد؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل البرنامج بيصدر تقارير عن الشغل؟\n\n**Question:**\n\nهل أقدر أعرف مبيعاتي وحالة المخزون من خلال التقارير؟\n\n**Answer:**\n\nSelect POS بيوفر تقارير مرتبطة بالمبيعات والمخزون والمشتريات والمصروفات والحسابات وغيرها من العمليات الموجودة في النظام، وده بيساعد صاحب النشاط على متابعة شغله.\n\n**Question Variants:**\n- أقدر أعرف بعت بكام النهارده؟\n- هل فيه تقارير للمبيعات؟\n- أقدر أراجع حركة المخزون؟\n- هل البرنامج بيطلع تقارير عن أداء المحل؟\n- إزاي أتابع حركة البيع والشراء؟\n\n---\n\n# 2. الإنترنت والتشغيل وهيكل النشاط",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "e21237c1153579b1",
+      "chunk_index": 4,
+      "chunk_type": "faq",
+      "section_path": "2. الإنترنت والتشغيل وهيكل النشاط"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيشتغل من غير إنترنت؟\n\n**Question:**\n\nهل البرنامج بيشتغل من غير إنترنت؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم التشغيل بدون إنترنت.\n\n**Question Variants:**\n- هل لازم يكون فيه نت عشان البرنامج يشتغل؟\n- ينفع أستخدم البرنامج لو الإنترنت قطع؟\n- هل البرنامج Offline؟\n- لو النت فصل، أقدر أكمل شغل عادي؟\n- هل البرنامج محتاج إنترنت طول الوقت؟\n- هل انقطاع الإنترنت هيوقف البيع؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "d2e88e1bba586be4",
+      "chunk_index": 5,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيشتغل من غير إنترنت؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أستخدم Select POS في شركة واحدة وفرع واحد ومخزن واحد؟\n\n**Question:**\n\nإيه حدود هيكل الشركات والفروع والمخازن في Select POS؟\n\n**Answer:**\n\nالهيكل الموثق لـ Select POS بيدعم شركة واحدة وفرعًا واحدًا ومخزنًا واحدًا. لو النشاط محتاج أكتر من فرع أو مخزن، لازم نحدد الاحتياج قبل اقتراح النظام المناسب.\n\n**Question Variants:**\n- البرنامج بيدعم كام شركة؟\n- أقدر أفتح أكتر من شركة على نفس البرنامج؟\n- هل ينفع يكون عندي أكتر من فرع؟\n- أقدر أضيف مخزنين؟\n- هل Select POS بيدعم تعدد الفروع؟\n- عندي فرعين ومخزنين، هل البرنامج مناسب ليا؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "285669d4e9c6b4a0",
+      "chunk_index": 6,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أستخدم Select POS في شركة واحدة وفرع واحد ومخزن واحد؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أستخدم أكتر من جهاز كاشير؟\n\n**Question:**\n\nهل Select POS بيدعم أكتر من كاشير؟\n\n**Answer:**\n\nSelect POS بيدعم استخدام أكتر من كاشير أو نقطة بيع داخل الفرع، مع الالتزام بهيكل البرنامج الخاص بالشركة والفرع والمخزن.\n\n**Question Variants:**\n- عندي اتنين كاشير، ينفع يشتغلوا على البرنامج؟\n- أقدر أشغل أكتر من جهاز بيع؟\n- هل كل كاشير ممكن يستخدم جهاز مختلف؟\n- عندي كذا موظف على الكاشير، هل البرنامج مناسب؟\n- هل تعدد أجهزة الكاشير معناه إني أقدر أفتح أكتر من فرع؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "c3f099b2a2e5137f",
+      "chunk_index": 7,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أستخدم أكتر من جهاز كاشير؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أتابع شغل أكتر من موظف؟\n\n**Question:**\n\nهل Select POS بيساعدني أتابع عمليات الكاشير والموظفين؟\n\n**Answer:**\n\nSelect POS بيدعم تعدد الكاشير والمستخدمين داخل هيكل النشاط الموثق، وبيوفر وظائف مرتبطة بالورديات وحركة الكاشير. تفاصيل الصلاحيات المتاحة لكل مستخدم بتتحدد حسب إعدادات النظام.\n\n**Question Variants:**\n- أقدر أعرف كل كاشير باع بكام؟\n- هل كل موظف ممكن يكون له حساب؟\n- أقدر أتابع ورديات الموظفين؟\n- هل البرنامج بيساعدني أراجع حركة الكاشير؟\n- هل ممكن أفرق بين عمليات الموظفين؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "249d06d7e3f7d426",
+      "chunk_index": 8,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أتابع شغل أكتر من موظف؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل البرنامج بيدعم النسخ الاحتياطي؟\n\n**Question:**\n\nهل فيه Backup للبيانات؟\n\n**Answer:**\n\nالنسخ الاحتياطي من الوظائف المرتبطة باستخدام Select POS، لكن تفاصيل طريقة النسخ الاحتياطي ومكان حفظ النسخ واستعادتها لازم تتحدد وفق آلية النظام المعتمدة.\n\n**Question Variants:**\n- هل بيانات المحل ممكن تتعملها نسخة احتياطية؟\n- إزاي أحافظ على بياناتي؟\n- لو الجهاز حصل فيه مشكلة، أعمل إيه؟\n- هل فيه Backup للبرنامج؟\n- هل أقدر أسترجع بياناتي بعد فقدانها؟\n\n---\n\n# 3. المستخدمون والصلاحيات",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "c4ccc024527b96aa",
+      "chunk_index": 9,
+      "chunk_type": "faq",
+      "section_path": "3. المستخدمون والصلاحيات"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أضيف أكتر من مستخدم؟\n\n**Question:**\n\nهل البرنامج بيسمح بإضافة أكتر من مستخدم؟\n\n**Answer:**\n\nSelect POS بيدعم تعدد المستخدمين والكاشير داخل الفرع. تفاصيل إعداد حسابات المستخدمين والصلاحيات المتاحة بتعتمد على إعدادات النظام.\n\n**Question Variants:**\n- أقدر أعمل حساب لكل موظف؟\n- هل البرنامج بيدعم أكتر من User؟\n- ينفع كل موظف يدخل بحسابه؟\n- عندي كذا موظف، أقدر أضيفهم؟\n- هل لازم كل الموظفين يستخدموا نفس الحساب؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "1bed00f0c19f5d1d",
+      "chunk_index": 10,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أضيف أكتر من مستخدم؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل ممكن أتحكم في صلاحيات الموظفين؟\n\n**Question:**\n\nهل أقدر أحدد الموظف يقدر يعمل إيه جوه البرنامج؟\n\n**Answer:**\n\nSelect POS بيدعم المستخدمين والصلاحيات. تفاصيل الصلاحيات الممكن تخصيصها لكل دور أو مستخدم لازم تتحدد حسب الإمكانيات المتاحة في إعدادات النظام.\n\n**Question Variants:**\n- أقدر أمنع الكاشير من تعديل بعض البيانات؟\n- هل كل موظف ممكن يكون له صلاحيات مختلفة؟\n- أقدر أحدد مين يقدر يعدل الفواتير؟\n- هل أقدر أتحكم في صلاحيات المستخدمين؟\n- هل الموظف لازم يكون عنده صلاحية على كل وظائف البرنامج؟\n\n---\n\n# 4. الأصناف والباركود والوحدات والأسعار",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "b700d1f3a8bcced5",
+      "chunk_index": 11,
+      "chunk_type": "faq",
+      "section_path": "4. الأصناف والباركود والوحدات والأسعار"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم إضافة الأصناف؟\n\n**Question:**\n\nأقدر أسجل المنتجات والأصناف بتاعتي في البرنامج؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم إدارة الأصناف وبياناتها، بما يشمل معلومات الصنف والأسعار والتكلفة وبيانات المخزون.\n\n**Question Variants:**\n- أقدر أضيف المنتجات اللي ببيعها؟\n- هل البرنامج فيه إدارة أصناف؟\n- عندي منتجات كتير، أقدر أسجلها كلها؟\n- هل أقدر أتابع بيانات كل صنف؟\n- هل البرنامج بيسجل سعر البيع والتكلفة؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "3b10911dbd6e2baa",
+      "chunk_index": 12,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم إضافة الأصناف؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم الباركود؟\n\n**Question:**\n\nهل أقدر أستخدم الباركود مع الأصناف؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم التعامل مع الباركود، وبيوفر وظائف مرتبطة بتسجيل الأصناف واستخدام الباركود وأجهزة المسح والطباعة الخاصة بالملصقات.\n\n**Question Variants:**\n- هل البرنامج فيه Barcode؟\n- ينفع أبيع باستخدام قارئ الباركود؟\n- هل أقدر أضيف باركود لكل منتج؟\n- عندي أصناف كتير، هل الباركود هيساعدني؟\n- هل البرنامج بيدعم Scanner؟\n- هل أقدر أطبع باركود للأصناف؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "c6e75d9e6b6cb422",
+      "chunk_index": 13,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم الباركود؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أضيف أكتر من سعر للصنف؟\n\n**Question:**\n\nهل البرنامج بيسمح بتسجيل أسعار الأصناف؟\n\n**Answer:**\n\nSelect POS بيدعم تسجيل بيانات الأسعار الخاصة بالأصناف. لو المطلوب نظام تسعير معين أو أكتر من سعر حسب فئة العميل أو طريقة البيع، لازم نتأكد من تفاصيل السيناريو والإمكانيات المطلوبة.\n\n**Question Variants:**\n- أقدر أغير سعر المنتج؟\n- هل سعر البيع والتكلفة بيتسجلوا؟\n- هل ينفع الصنف يكون له أكتر من سعر؟\n- أقدر أتعامل مع أسعار مختلفة لنفس المنتج؟\n- هل البرنامج بيساعدني أراجع أسعار الأصناف؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "da9f3ab5e33e030e",
+      "chunk_index": 14,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أضيف أكتر من سعر للصنف؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم أكتر من وحدة للصنف؟\n\n**Question:**\n\nهل أقدر أبيع الصنف بأكتر من وحدة قياس؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم تعدد الوحدات والتحويل بينها. مثال: ممكن يكون الصنف مرتبطًا بوحدات مختلفة زي المتر والكرتونة والقطعة، مع تحديد التحويل المناسب للصنف.\n\n**Question Variants:**\n- أقدر أبيع نفس المنتج بالقطعة وبالكرتونة؟\n- هل البرنامج بيدعم تحويل الوحدات؟\n- عندي صنف بيتباع بالمتر وبالقطعة، ينفع؟\n- هل أقدر أتعامل مع وحدات مختلفة لنفس الصنف؟\n- هل تحويل الوحدات بيختلف حسب المنتج؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "1580637e94dbe86e",
+      "chunk_index": 15,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم أكتر من وحدة للصنف؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل البرنامج مناسب لمحلات السيراميك والبلاط؟\n\n**Question:**\n\nعندي محل سيراميك، هل Select POS مناسب لطبيعة شغلي؟\n\n**Answer:**\n\nSelect POS بيدعم التعامل مع وحدات متعددة وتحويلات الوحدات، وده ممكن يساعد في سيناريوهات محلات السيراميك والبلاط اللي بتتعامل مع المتر والكرتونة والقطعة. لازم تتحدد وحدات كل صنف والتحويلات المستخدمة في النشاط.\n\n**Question Variants:**\n- هل البرنامج ينفع لمحل سيراميك؟\n- أبيع السيراميك بالمتر والكرتونة، ينفع؟\n- عندي بلاط بيتحسب بالقطعة والمتر، أقدر أسجله؟\n- هل البرنامج بيدعم اختلاف التحويل من صنف للتاني؟\n- هل ينفع أتابع مخزون السيراميك بوحدات مختلفة؟\n\n---\n\n# 5. المبيعات وفواتير البيع والمرتجعات",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "6519cd6d2e095c0a",
+      "chunk_index": 16,
+      "chunk_type": "faq",
+      "section_path": "5. المبيعات وفواتير البيع والمرتجعات"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم فواتير البيع؟\n\n**Question:**\n\nهل أقدر أعمل فواتير بيع على البرنامج؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم تسجيل فواتير البيع ومتابعة عمليات البيع والأصناف والكميات والأسعار المرتبطة بالفواتير.\n\n**Question Variants:**\n- أقدر أسجل كل عملية بيع؟\n- هل البرنامج فيه شاشة بيع؟\n- هل أقدر أطلع فاتورة للعميل؟\n- إزاي أسجل مبيعات المحل؟\n- هل البرنامج بيساعدني أتابع فواتير البيع؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "798590c0a1869232",
+      "chunk_index": 17,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم فواتير البيع؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أعمل خصم على الفاتورة؟\n\n**Question:**\n\nهل البرنامج بيدعم الخصومات والعروض؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم العروض والخصومات المرتبطة بعمليات البيع. تفاصيل تطبيق الخصم بتعتمد على نوع العرض أو الخصم المطلوب.\n\n**Question Variants:**\n- أقدر أعمل خصم للعميل؟\n- هل فيه عروض على المنتجات؟\n- هل ممكن أطبق خصم على الفاتورة؟\n- هل البرنامج بيدعم العروض التجارية؟\n- أقدر أستخدم الخصومات أثناء البيع؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "59460c738ebb8ebb",
+      "chunk_index": 18,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أعمل خصم على الفاتورة؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم مرتجعات البيع؟\n\n**Question:**\n\nلو العميل رجع منتج، أقدر أسجل المرتجع؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم مرتجعات البيع، وده بيساعد على تسجيل عمليات الإرجاع ومتابعة أثرها على حركة البيع والمخزون وفق آلية النظام.\n\n**Question Variants:**\n- لو العميل رجع بضاعة، أعمل إيه؟\n- هل البرنامج فيه مرتجع مبيعات؟\n- أقدر أرجع صنف من فاتورة بيع؟\n- هل المرتجعات بتتسجل في النظام؟\n- إزاي أتابع المنتجات المرتجعة؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "108472da8a9ba55f",
+      "chunk_index": 19,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم مرتجعات البيع؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أعلّق فاتورة وأكملها بعدين؟\n\n**Question:**\n\nهل البرنامج بيدعم الفواتير المعلقة؟\n\n**Answer:**\n\nSelect POS بيدعم تعليق فواتير البيع، وده بيساعد في التعامل مع بعض مواقف البيع اللي محتاجة تأجيل إتمام الفاتورة.\n\n**Question Variants:**\n- هل أقدر أوقف الفاتورة مؤقتًا؟\n- ينفع أسيب فاتورة وأرجع أكملها؟\n- هل فيه Suspended Invoices؟\n- لو العميل لسه بيختار المنتجات، أقدر أعلّق الفاتورة؟\n- هل ممكن أرجع لفاتورة معلقة بعدين؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "14fec686ea5e439b",
+      "chunk_index": 20,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أعلّق فاتورة وأكملها بعدين؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أبيع بالأجل؟\n\n**Question:**\n\nهل Select POS بيدعم البيع الآجل للعملاء؟\n\n**Answer:**\n\nSelect POS بيدعم البيع الآجل، وبيوفر وظائف مرتبطة بمتابعة حسابات العملاء والمبالغ المستحقة وفق آلية النظام.\n\n**Question Variants:**\n- هل أقدر أبيع للعميل ويدفع بعدين؟\n- هل البرنامج بيدعم البيع بالدين؟\n- أقدر أسجل المبلغ اللي العميل لسه مدفعوش؟\n- هل فيه حسابات للعملاء؟\n- إزاي أتابع مديونيات العملاء؟\n\n---\n\n# 6. طرق الدفع والتحصيل",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "2f99181b48e04d25",
+      "chunk_index": 21,
+      "chunk_type": "faq",
+      "section_path": "6. طرق الدفع والتحصيل"
+    }
+  },
+  {
+    "page_content": "### FAQ: إيه طرق الدفع اللي بيدعمها Select POS؟\n\n**Question:**\n\nالعميل يقدر يدفع إزاي من خلال البرنامج؟\n\n**Answer:**\n\nSelect POS بيدعم تسجيل طرق دفع متعددة، منها النقد والشيكات وفيزا وماستركارد والتحويل البنكي والمحافظ الإلكترونية ووسائل الدفع الإلكتروني والبيع الآجل، وفق إعدادات النظام.\n\n**Question Variants:**\n- هل البرنامج بيدعم الدفع كاش؟\n- ينفع أسجل الدفع بالفيزا؟\n- هل فيه دفع بالشيك؟\n- أقدر أسجل تحويل بنكي؟\n- هل البرنامج بيدعم المحافظ الإلكترونية؟\n- هل أقدر أسجل البيع الآجل؟\n- إيه طرق الدفع الموجودة في Select POS؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "7c46dc45fb42efc0",
+      "chunk_index": 22,
+      "chunk_type": "faq",
+      "section_path": "FAQ: إيه طرق الدفع اللي بيدعمها Select POS؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أستخدم أكتر من طريقة دفع في نفس الفاتورة؟\n\n**Question:**\n\nلو العميل دفع جزء كاش وجزء بالفيزا، ينفع؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم استخدام أكتر من طريقة دفع في الفاتورة الواحدة.\n\n**Question Variants:**\n- ينفع العميل يدفع جزء كاش وجزء فيزا؟\n- هل ممكن أقسم قيمة الفاتورة على طريقتين للدفع؟\n- أقدر أسجل جزء تحويل بنكي وجزء نقدي؟\n- هل الفاتورة ممكن يكون ليها أكتر من Payment Method؟\n- لو العميل دفع بأكتر من وسيلة، أسجلها إزاي؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "37b18ba640cccce7",
+      "chunk_index": 23,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أستخدم أكتر من طريقة دفع في نفس الفاتورة؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أتابع المبالغ المستحقة على العملاء؟\n\n**Question:**\n\nهل البرنامج بيساعدني أعرف مين عليه فلوس؟\n\n**Answer:**\n\nSelect POS بيدعم البيع الآجل والوظائف المرتبطة بحسابات العملاء، وده بيساعد على متابعة المبالغ المستحقة وفق طريقة تسجيل العمليات في النظام.\n\n**Question Variants:**\n- أقدر أعرف العملاء اللي عليهم مديونيات؟\n- هل البرنامج فيه حسابات عملاء؟\n- أقدر أراجع المبالغ اللي لسه متحصّلتش؟\n- هل البيع الآجل بيتسجل في حساب العميل؟\n- إزاي أتابع التحصيل من العملاء؟\n\n---\n\n# 7. الورديات وحركة الكاشير والخزينة",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "a17593e5bc6437bc",
+      "chunk_index": 24,
+      "chunk_type": "faq",
+      "section_path": "7. الورديات وحركة الكاشير والخزينة"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم الورديات؟\n\n**Question:**\n\nهل أقدر أفتح وأتابع ورديات الكاشير؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم الورديات ومتابعة حركة الكاشير اليومية.\n\n**Question Variants:**\n- هل البرنامج فيه نظام ورديات؟\n- أقدر أتابع شغل الكاشير في كل وردية؟\n- هل ينفع أراجع الوردية بعد ما تخلص؟\n- إزاي أتابع حركة البيع خلال اليوم؟\n- هل البرنامج مناسب للمحلات اللي فيها أكتر من كاشير؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "2d28963fb9da1ac3",
+      "chunk_index": 25,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم الورديات؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أراجع حساب الكاشير في نهاية اليوم؟\n\n**Question:**\n\nإزاي أتابع حركة الكاشير اليومية؟\n\n**Answer:**\n\nSelect POS بيوفر وظائف مرتبطة بالورديات وحركة الكاشير اليومية، وده بيساعد في مراجعة العمليات المرتبطة بالشغل خلال اليوم.\n\n**Question Variants:**\n- أقدر أراجع حساب الكاشير آخر اليوم؟\n- هل فيه متابعة لحركة النقدية؟\n- إزاي أعرف حركة البيع والتحصيل خلال الوردية؟\n- هل البرنامج بيساعدني في مراجعة الشيفت؟\n- أقدر أتابع حركة الكاشير يوم بيوم؟\n\n---\n\n# 8. المخزون والمشتريات",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "e309abc6db190eb3",
+      "chunk_index": 26,
+      "chunk_type": "faq",
+      "section_path": "8. المخزون والمشتريات"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم إدارة المخزون؟\n\n**Question:**\n\nهل أقدر أتابع المخزون والكميات الموجودة عندي؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم إدارة المخزون ومتابعة الأصناف وحركتها، بالإضافة إلى وظائف مرتبطة بالمشتريات والجرد وتقارير المخزون.\n\n**Question Variants:**\n- أقدر أعرف عندي كام قطعة من كل صنف؟\n- هل البرنامج فيه إدارة مخازن؟\n- أقدر أتابع حركة البضاعة؟\n- هل البرنامج بيساعدني في الجرد؟\n- إزاي أعرف الكميات الموجودة من المنتجات؟\n- هل المخزون مرتبط بعمليات البيع؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "04521e5a9c4efa55",
+      "chunk_index": 27,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم إدارة المخزون؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أسجل المشتريات من الموردين؟\n\n**Question:**\n\nهل البرنامج بيدعم تسجيل فواتير الشراء؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم تسجيل المشتريات ومتابعة الموردين وحركة الأصناف المرتبطة بعمليات الشراء.\n\n**Question Variants:**\n- أقدر أسجل البضاعة اللي بشتريها؟\n- هل البرنامج فيه فواتير مشتريات؟\n- ينفع أسجل مشترياتي من الموردين؟\n- هل المشتريات بتأثر على المخزون؟\n- إزاي أتابع حركة الشراء؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "4585d07a9abaff96",
+      "chunk_index": 28,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أسجل المشتريات من الموردين؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أتابع الموردين؟\n\n**Question:**\n\nهل Select POS بيدعم تسجيل بيانات الموردين؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم إدارة بيانات الموردين والوظائف المرتبطة بعمليات الشراء.\n\n**Question Variants:**\n- أقدر أسجل كل الموردين؟\n- هل البرنامج فيه ملف للمورد؟\n- أقدر أراجع مشترياتي من كل مورد؟\n- هل بيانات الموردين موجودة داخل البرنامج؟\n- إزاي أنظم التعاملات مع الموردين؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "a3a132567354bf44",
+      "chunk_index": 29,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أتابع الموردين؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أسجل الهالك والجرد وحركات المخزون؟\n\n**Question:**\n\nهل البرنامج بيساعدني في متابعة الهالك والجرد وحركة البضاعة؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف مرتبطة بحركة المخزون والجرد وبعض الحركات المخزنية، بما يساعد على متابعة الكميات وحركة الأصناف وفق العمليات المتاحة في النظام.\n\n**Question Variants:**\n- أقدر أعمل جرد للمخزون؟\n- هل البرنامج بيسجل الهالك؟\n- إزاي أتابع حركة الأصناف؟\n- هل أقدر أراجع كميات البضاعة؟\n- هل فيه تقارير لحركة المخزون؟\n\n---\n\n# 9. العملاء والمصروفات والحسابات",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "2d58ec03d610962d",
+      "chunk_index": 30,
+      "chunk_type": "faq",
+      "section_path": "9. العملاء والمصروفات والحسابات"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم تسجيل العملاء؟\n\n**Question:**\n\nأقدر أسجل بيانات العملاء على البرنامج؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم إدارة بيانات العملاء، بالإضافة إلى وظائف مرتبطة بعمليات البيع وحسابات العملاء.\n\n**Question Variants:**\n- هل أقدر أعمل ملف لكل عميل؟\n- ينفع أسجل بيانات العملاء؟\n- هل البرنامج فيه Customer Management؟\n- أقدر أراجع عمليات البيع الخاصة بعميل؟\n- هل أقدر أتابع حسابات العملاء؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "17a715637f4a68ea",
+      "chunk_index": 31,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم تسجيل العملاء؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أسجل المصروفات؟\n\n**Question:**\n\nهل البرنامج بيدعم تسجيل مصروفات المحل؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم تسجيل المصروفات ومتابعتها ضمن وظائف البرنامج.\n\n**Question Variants:**\n- أقدر أسجل مصاريف المحل اليومية؟\n- هل فيه جزء للمصروفات؟\n- ينفع أتابع مصروفات النشاط؟\n- إزاي أسجل المصاريف داخل البرنامج؟\n- هل أقدر أراجع المصروفات في التقارير؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "bfb633f274e4a8dc",
+      "chunk_index": 32,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أسجل المصروفات؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم الحسابات والخزن والبنوك؟\n\n**Question:**\n\nهل البرنامج فيه وظائف للحسابات والخزن والبنوك؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف مرتبطة بالحسابات والخزن والبنوك، بالإضافة إلى عمليات البيع والشراء والمصروفات. تفاصيل العمليات الحسابية المطلوبة لازم تتحدد حسب احتياجات النشاط.\n\n**Question Variants:**\n- هل البرنامج فيه خزنة؟\n- أقدر أتابع حركة النقدية؟\n- هل فيه حسابات وبنوك؟\n- أقدر أراجع حركة الخزنة؟\n- هل البرنامج بيسجل المصروفات والإيرادات؟\n\n---\n\n# 10. المطاعم والكافيهات",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "8b09b4f962087949",
+      "chunk_index": 33,
+      "chunk_type": "faq",
+      "section_path": "10. المطاعم والكافيهات"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS مناسب للمطاعم؟\n\n**Question:**\n\nهل البرنامج ينفع لمطعم؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف مناسبة لسيناريوهات المطاعم، منها التعامل مع الطاولات والطلبات والطباعة المرتبطة بالمطبخ. مدى مناسبته بيتحدد حسب طريقة تشغيل المطعم والوظائف المطلوبة.\n\n**Question Variants:**\n- هل البرنامج مناسب للمطاعم؟\n- عندي مطعم، أقدر أستخدمه؟\n- هل فيه إدارة للطلبات؟\n- هل البرنامج بيدعم الطاولات؟\n- هل ينفع لمطعم عنده طلبات داخلية؟\n- إيه وظائف Select POS اللي ممكن تفيد المطاعم؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "e49fa64226300ef2",
+      "chunk_index": 34,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS مناسب للمطاعم؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أسجل الطاولات والطلبات داخل المطعم؟\n\n**Question:**\n\nهل البرنامج بيدعم إدارة الطاولات والطلبات؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف مرتبطة بطاولات المطعم والطلبات، وده بيساعد في تنظيم عملية تسجيل الطلبات داخل النشاط.\n\n**Question Variants:**\n- أقدر أسجل طلب على ترابيزة؟\n- هل فيه إدارة للطاولات؟\n- ينفع أتابع طلبات المطعم؟\n- هل البرنامج بيدعم الصالات والطاولات؟\n- إزاي أتعامل مع طلبات العملاء داخل المطعم؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "8c84f713f3c05aa0",
+      "chunk_index": 35,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أسجل الطاولات والطلبات داخل المطعم؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم طباعة طلبات المطبخ؟\n\n**Question:**\n\nهل أقدر أطبع الطلبات للمطبخ؟\n\n**Answer:**\n\nSelect POS بيدعم الطباعة المرتبطة بطلبات المطاعم والمطبخ، وفق تجهيزات وإعدادات الطباعة المستخدمة.\n\n**Question Variants:**\n- هل فيه طباعة للمطبخ؟\n- أقدر أبعت الطلب للمطبخ للطباعة؟\n- هل البرنامج بيدعم Kitchen Printer؟\n- ينفع أطبع طلبات الأكل؟\n- هل فيه طباعة خاصة بالمطاعم؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "63d97b8eebdf082a",
+      "chunk_index": 36,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم طباعة طلبات المطبخ؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل البرنامج مناسب للكافيهات؟\n\n**Question:**\n\nهل Select POS ينفع لكافيه؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف مرتبطة ببيئة المطاعم والكافيهات، ومنها الطاولات والطلبات والطباعة المرتبطة بالمطبخ. لازم نحدد طبيعة شغل الكافيه والوظائف اللي محتاجها للتأكد من مدى المناسبة.\n\n**Question Variants:**\n- عندي كافيه، هل البرنامج مناسب؟\n- هل ينفع لكافيه فيه ترابيزات؟\n- أقدر أسجل طلبات المشروبات؟\n- هل البرنامج مناسب للكافيهات والمطاعم؟\n- إيه الوظائف اللي ممكن أستخدمها في الكافيه؟\n\n---\n\n# 11. التوصيل ومندوبي الدليفري",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "628bb76873bdf2fd",
+      "chunk_index": 37,
+      "chunk_type": "faq",
+      "section_path": "11. التوصيل ومندوبي الدليفري"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم نشاط التوصيل؟\n\n**Question:**\n\nهل البرنامج مناسب لمحل أو مطعم عنده دليفري؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف مرتبطة بمندوبي التوصيل والتحصيل، وده ممكن يساعد في تنظيم بعض عمليات البيع والتوصيل. تفاصيل دورة التوصيل المطلوبة لازم تتحدد حسب طبيعة النشاط.\n\n**Question Variants:**\n- عندي دليفري، هل البرنامج ينفع؟\n- هل البرنامج بيدعم مندوبي التوصيل؟\n- أقدر أتابع شغل المندوبين؟\n- هل ينفع لمطعم عنده طلبات توصيل؟\n- إزاي أتابع التحصيل من مندوبي الدليفري؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "0755589f7d3db906",
+      "chunk_index": 38,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم نشاط التوصيل؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أتابع تحصيلات مندوب التوصيل؟\n\n**Question:**\n\nهل Select POS بيساعدني أتابع التحصيل من المندوبين؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف مرتبطة بمندوبي التوصيل والتحصيل. تفاصيل متابعة كل مندوب وتسوية حساباته لازم تتحدد حسب دورة العمل المطلوبة والإمكانيات المتاحة.\n\n**Question Variants:**\n- المندوب بيجمع فلوس من العملاء، أتابعها إزاي؟\n- هل فيه متابعة لتحصيلات الدليفري؟\n- أقدر أراجع المبالغ اللي مع المندوب؟\n- هل البرنامج بيساعدني أنظم حسابات المندوبين؟\n- إزاي أتابع عمليات التحصيل؟\n\n---\n\n# 12. محلات العطور وتركيبات العطور",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "1ad05a774f2a70ff",
+      "chunk_index": 39,
+      "chunk_type": "faq",
+      "section_path": "12. محلات العطور وتركيبات العطور"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS مناسب لمحلات العطور؟\n\n**Question:**\n\nهل البرنامج ينفع لمحل عطور؟\n\n**Answer:**\n\nأيوه، Select POS مناسب لسيناريوهات محلات العطور، وبيوفر وظائف مرتبطة بالأصناف والمبيعات والمخزون، بالإضافة إلى التعامل مع تركيبات العطور.\n\n**Question Variants:**\n- عندي محل عطور، هل البرنامج مناسب؟\n- هل ينفع لمحلات البرفانات؟\n- أقدر أتابع مخزون العطور؟\n- هل البرنامج مناسب للعطور المركبة؟\n- إيه اللي ممكن أستفيد منه في محل العطور؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "6a939f53ad4f62a7",
+      "chunk_index": 40,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS مناسب لمحلات العطور؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل البرنامج بيدعم تركيبات العطور؟\n\n**Question:**\n\nهل أقدر أتعامل مع تركيبات العطور داخل Select POS؟\n\n**Answer:**\n\nSelect POS بيدعم وظائف مرتبطة بتركيبات العطور. تفاصيل طريقة تسجيل التركيبة ومكوناتها وحساب استهلاك الخامات لازم تتحدد حسب السيناريو المطلوب.\n\n**Question Variants:**\n- هل البرنامج فيه تركيبات عطور؟\n- أقدر أسجل تركيبة البرفان؟\n- هل ينفع لمحل بيخلط العطور؟\n- هل البرنامج بيدعم مكونات التركيبة؟\n- إزاي أتعامل مع تركيبات العطور على البرنامج؟\n\n---\n\n# 13. الطباعة والأجهزة",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "a4b3033c6afc826f",
+      "chunk_index": 41,
+      "chunk_type": "faq",
+      "section_path": "13. الطباعة والأجهزة"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم طباعة الفواتير؟\n\n**Question:**\n\nهل أقدر أطبع فواتير البيع؟\n\n**Answer:**\n\nأيوه، Select POS بيدعم طباعة الفواتير، مع دعم أنواع من الطابعات المستخدمة في نقاط البيع والطباعة الورقية.\n\n**Question Variants:**\n- هل أقدر أطبع فاتورة للعميل؟\n- هل البرنامج بيدعم طابعة الكاشير؟\n- ينفع أطبع الفواتير على Printer؟\n- هل فيه طباعة فواتير البيع؟\n- هل أقدر أستخدم طابعة حرارية؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "ab3eb3b77035015b",
+      "chunk_index": 42,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيدعم طباعة الفواتير؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل البرنامج بيدعم طباعة A4؟\n\n**Question:**\n\nهل أقدر أطبع الفواتير على ورق A4؟\n\n**Answer:**\n\nSelect POS بيدعم الطباعة على طابعات A4، بالإضافة إلى طابعات نقاط البيع، وفق إعدادات الطباعة والتجهيزات المستخدمة.\n\n**Question Variants:**\n- هل أقدر أطبع على ورق A4؟\n- هل البرنامج بيدعم طابعة عادية؟\n- ينفع أستخدم طابعة مكتبية؟\n- هل فيه دعم لطابعات A4 وطابعات الكاشير؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "781869b3d2c0cfd9",
+      "chunk_index": 43,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل البرنامج بيدعم طباعة A4؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أستخدم قارئ باركود وطابعة ملصقات؟\n\n**Question:**\n\nهل البرنامج بيدعم أجهزة الباركود وطباعة الملصقات؟\n\n**Answer:**\n\nSelect POS بيدعم التعامل مع الباركود وأجهزة المسح والطباعة المرتبطة بملصقات الأصناف، وفق الأجهزة والإعدادات المتوافقة مع النظام.\n\n**Question Variants:**\n- أقدر أوصل Barcode Scanner؟\n- هل البرنامج بيدعم طابعة باركود؟\n- أقدر أطبع استيكرات الأصناف؟\n- هل ينفع أستخدم قارئ باركود في البيع؟\n- إيه الأجهزة اللي ممكن أستخدمها مع البرنامج؟\n\n---\n\n# 14. التقارير ومتابعة أداء النشاط",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "773937f303ba2e44",
+      "chunk_index": 44,
+      "chunk_type": "faq",
+      "section_path": "14. التقارير ومتابعة أداء النشاط"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أعرف إجمالي المبيعات؟\n\n**Question:**\n\nهل البرنامج بيوضح إجمالي مبيعاتي؟\n\n**Answer:**\n\nSelect POS بيوفر تقارير مرتبطة بالمبيعات، وده بيساعد على متابعة عمليات البيع خلال الفترات المتاحة في التقارير.\n\n**Question Variants:**\n- أقدر أعرف إجمالي البيع؟\n- هل فيه تقرير بمبيعات اليوم؟\n- أقدر أراجع المبيعات خلال فترة معينة؟\n- هل البرنامج بيوضح حركة البيع؟\n- إزاي أعرف مبيعات المحل؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "8fcae0cd99b0b40e",
+      "chunk_index": 45,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أعرف إجمالي المبيعات؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أراجع حركة المخزون من التقارير؟\n\n**Question:**\n\nهل فيه تقارير للمخزون؟\n\n**Answer:**\n\nأيوه، Select POS بيوفر تقارير مرتبطة بالمخزون وحركة الأصناف، وده بيساعد على متابعة الكميات والحركات المخزنية.\n\n**Question Variants:**\n- أقدر أطلع تقرير بالمخزون؟\n- هل فيه تقرير بالكميات الموجودة؟\n- أقدر أراجع حركة الأصناف؟\n- هل البرنامج بيوضح حركة المخزون؟\n- إزاي أتابع حالة البضاعة عندي؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "bf1b06710d845f8c",
+      "chunk_index": 46,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أراجع حركة المخزون من التقارير؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أتابع المشتريات والمصروفات في التقارير؟\n\n**Question:**\n\nهل البرنامج بيوفر تقارير للمشتريات والمصروفات؟\n\n**Answer:**\n\nSelect POS بيوفر تقارير مرتبطة بالمشتريات والمصروفات، بالإضافة إلى تقارير المبيعات والمخزون والحسابات.\n\n**Question Variants:**\n- أقدر أراجع مشترياتي؟\n- هل فيه تقارير للمصروفات؟\n- أقدر أعرف صرفت كام خلال الشهر؟\n- هل أقدر أتابع حركة الشراء؟\n- هل التقارير بتغطي أكتر من جانب في النشاط؟\n\n---\n\n# 15. السعر والملكية والدعم والتدريب",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "426c98056f713ac4",
+      "chunk_index": 47,
+      "chunk_type": "faq",
+      "section_path": "15. السعر والملكية والدعم والتدريب"
+    }
+  },
+  {
+    "page_content": "### FAQ: سعر Select POS كام؟\n\n**Question:**\n\nبكام برنامج Select POS؟\n\n**Answer:**\n\nالسعر المذكور لـ Select POS هو 4,000 جنيه مصري للشراء. لو فيه احتياجات إضافية أو شروط تجارية مختلفة، يتم التأكد من السعر النهائي من فريق المبيعات.\n\n**Question Variants:**\n- البرنامج سعره كام؟\n- بكام نظام Select POS؟\n- هل فيه تكلفة لشراء البرنامج؟\n- سعر البرنامج 4,000 جنيه؟\n- عايز أعرف تكلفة البرنامج للمحل.",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "00ab696b970aa390",
+      "chunk_index": 48,
+      "chunk_type": "faq",
+      "section_path": "FAQ: سعر Select POS كام؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS اشتراك شهري؟\n\n**Question:**\n\nهل لازم أدفع اشتراك شهري عشان أستخدم البرنامج؟\n\n**Answer:**\n\nSelect POS موصوف كنظام شراء وليس اشتراكًا شهريًا. تفاصيل الصيانة والتحديثات بعد السنة الأولى بتكون بالاتفاق.\n\n**Question Variants:**\n- هل البرنامج باشتراك شهري؟\n- هل لازم أدفع كل شهر؟\n- هل البرنامج ملكي بعد ما أشتريه؟\n- هل فيه تجديد سنوي إجباري؟\n- هل بدفع اشتراك طول فترة الاستخدام؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "3dc99a956658dab0",
+      "chunk_index": 49,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS اشتراك شهري؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل البرنامج بيبقى ملكي بعد الشراء؟\n\n**Question:**\n\nلو اشتريت Select POS، هل البرنامج بيبقى ملكي؟\n\n**Answer:**\n\nSelect POS قائم على الشراء وليس الاشتراك الشهري. تفاصيل حقوق الاستخدام وشروط الترخيص بتتأكد من العرض التجاري المعتمد.\n\n**Question Variants:**\n- هل البرنامج ملكي بعد الشراء؟\n- هل لازم أدفع كل شهر عشان يفضل شغال؟\n- هل الشراء مرة واحدة؟\n- هل استخدام البرنامج مرتبط باشتراك مستمر؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "9ee54ddbc88863bb",
+      "chunk_index": 50,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل البرنامج بيبقى ملكي بعد الشراء؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل فيه دعم فني مجاني؟\n\n**Question:**\n\nهل الدعم الفني مجاني مع Select POS؟\n\n**Answer:**\n\nSelect POS بيشمل سنة واحدة من الدعم المجاني. تفاصيل الدعم بعد السنة الأولى بتتحدد حسب الاتفاق مع الشركة.\n\n**Question Variants:**\n- هل فيه دعم فني بعد الشراء؟\n- الدعم مجاني لمدة قد إيه؟\n- هل أول سنة فيها دعم مجاني؟\n- لو قابلت مشكلة في البرنامج، مين هيساعدني؟\n- هل الدعم الفني بيستمر بعد السنة الأولى؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "a6590c5f71b8e4b4",
+      "chunk_index": 51,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل فيه دعم فني مجاني؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل التحديثات والصيانة مجانية بعد السنة الأولى؟\n\n**Question:**\n\nهل لازم أدفع مقابل الصيانة والتحديثات بعد أول سنة؟\n\n**Answer:**\n\nبعد السنة الأولى، الصيانة والتحديثات بتكون بالاتفاق. يتم تأكيد التفاصيل والتكلفة من فريق المبيعات وفق الاتفاق المعتمد.\n\n**Question Variants:**\n- هل التحديثات مجانية طول الوقت؟\n- هل فيه مصاريف صيانة بعد السنة الأولى؟\n- هدفع كام مقابل التحديثات؟\n- هل البرنامج بيحتاج تجديد سنوي؟\n- إيه اللي بيحصل بعد انتهاء سنة الدعم المجاني؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "38f22c87719d24ce",
+      "chunk_index": 52,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل التحديثات والصيانة مجانية بعد السنة الأولى؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل فيه تدريب على البرنامج؟\n\n**Question:**\n\nهل هتعلم إزاي أستخدم Select POS؟\n\n**Answer:**\n\nفيه فترة تدريب مرتبطة باستخدام Select POS. تفاصيل التدريب وطريقته ومواعيده يتم تأكيدها مع فريق المبيعات حسب الاتفاق.\n\n**Question Variants:**\n- هل فيه تدريب قبل ما أبدأ؟\n- هل حد هيشرحلي استخدام البرنامج؟\n- أنا مش خبير كمبيوتر، هل أقدر أتعلم عليه؟\n- هل الموظفين ممكن يتدربوا على البرنامج؟\n- هل التدريب مشمول في العرض؟\n\n---\n\n# 16. أسئلة تحتاج تأكيد من فريق المبيعات",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "0f613b4d4716483c",
+      "chunk_index": 53,
+      "chunk_type": "faq",
+      "section_path": "16. أسئلة تحتاج تأكيد من فريق المبيعات"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أنقل بياناتي من البرنامج القديم إلى Select POS؟\n\n**Question:**\n\nعندي برنامج قديم وعايز أنقل بياناتي إلى Select POS، هل ده متاح؟\n\n**Answer:**\n\nإمكانية نقل البيانات من النظام القديم تحتاج إلى تأكيد من فريق المبيعات أو الفريق الفني بعد معرفة النظام الحالي ونوع البيانات المطلوبة للنقل.\n\n**Question Variants:**\n- هل أقدر أنقل أصنافي من البرنامج القديم؟\n- عندي بيانات على Excel، ينفع أنقلها؟\n- هل فيه Migration من نظام قديم؟\n- أقدر أنقل بيانات العملاء والمخزون؟\n- هل نقل البيانات متاح لكل الأنظمة؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "2ba646cf8ad91706",
+      "chunk_index": 54,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أنقل بياناتي من البرنامج القديم إلى Select POS؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيتكامل مع برامج أو أنظمة خارجية؟\n\n**Question:**\n\nهل أقدر أربط Select POS ببرنامج تاني؟\n\n**Answer:**\n\nإمكانية التكامل مع الأنظمة الخارجية تحتاج إلى تأكيد من الفريق المختص بعد تحديد النظام المطلوب الربط به وطبيعة البيانات والعمليات المطلوبة.\n\n**Question Variants:**\n- هل البرنامج بيدعم Integration؟\n- أقدر أربطه بموقع إلكتروني؟\n- هل فيه ربط مع نظام تاني؟\n- هل البرنامج بيدعم APIs؟\n- أقدر أربطه بتطبيق خارجي؟\n- هل التكامل متاح مع أي برنامج؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "2a1a6f5d6901acf9",
+      "chunk_index": 55,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS بيتكامل مع برامج أو أنظمة خارجية؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل أقدر أجرب Select POS قبل الشراء؟\n\n**Question:**\n\nهل فيه Demo أو نسخة تجريبية من البرنامج؟\n\n**Answer:**\n\nيتم تأكيد إمكانية التجربة أو العرض التوضيحي وتفاصيله من فريق المبيعات قبل الاتفاق على الشراء.\n\n**Question Variants:**\n- هل أقدر أشوف البرنامج قبل ما أشتريه؟\n- هل فيه Demo؟\n- ينفع أجرب البرنامج الأول؟\n- هل ممكن أشوف طريقة الشغل عليه؟\n- هل فيه نسخة تجريبية؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "b5d60057bc9d8cf2",
+      "chunk_index": 56,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل أقدر أجرب Select POS قبل الشراء؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS بيدعم أكتر من فرع أو مخزن؟\n\n**Question:**\n\nعندي أكتر من فرع أو مخزن، هل أقدر أديرهم على Select POS؟\n\n**Answer:**\n\nالهيكل الموثق لـ Select POS بيدعم شركة واحدة وفرعًا واحدًا ومخزنًا واحدًا. لو النشاط محتاج تعدد الفروع أو المخازن، لازم نراجع الاحتياج مع فريق المبيعات لتحديد النظام المناسب.\n\n**Question Variants:**\n- هل أقدر أضيف فرع تاني؟\n- عندي مخزنين، هل البرنامج مناسب؟\n- هل أقدر أدير كذا فرع من مكان واحد؟\n- هل البرنامج بيدعم تعدد المخازن؟\n- لو عندي فروع كتير، أختار إيه؟\n\n---\n\n# 17. أسئلة لتحديد مدى مناسبة البرنامج للنشاط",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "a8bc665d1a82b8b3",
+      "chunk_index": 57,
+      "chunk_type": "faq",
+      "section_path": "17. أسئلة لتحديد مدى مناسبة البرنامج للنشاط"
+    }
+  },
+  {
+    "page_content": "### FAQ: إزاي أعرف إذا كان Select POS مناسب لنشاطي؟\n\n**Question:**\n\nإزاي أحدد إذا كان البرنامج مناسب لطبيعة شغلي؟\n\n**Answer:**\n\nتحديد مدى مناسبة Select POS بيعتمد على نوع النشاط وطريقة البيع وعدد الفروع والمخازن وعدد أجهزة الكاشير والوظائف المطلوبة، مثل إدارة المخزون والباركود والمرتجعات والدفع والورديات والتقارير.\n\n**Question Variants:**\n- إزاي أعرف البرنامج مناسب لمشروعي؟\n- محتاج برنامج لمحل، أبدأ منين؟\n- إيه المعلومات اللي محتاجين تعرفوها عن نشاطي؟\n- هل البرنامج مناسب لطريقة شغلي؟\n- ممكن تساعدني أختار النظام المناسب؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "d1c5b6d2d621da0a",
+      "chunk_index": 58,
+      "chunk_type": "faq",
+      "section_path": "FAQ: إزاي أعرف إذا كان Select POS مناسب لنشاطي؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: إيه المعلومات المطلوبة قبل ترشيح Select POS؟\n\n**Question:**\n\nإيه اللي محتاج تعرفه عن نشاطي عشان تحدد إذا كان Select POS مناسب؟\n\n**Answer:**\n\nمهم نعرف نوع النشاط، وطريقة البيع، وعدد الفروع والمخازن، وعدد أجهزة الكاشير، وطبيعة الأصناف ووحدات القياس، واحتياجات المخزون والمشتريات والحسابات والتقارير، وأي متطلبات إضافية خاصة بالنشاط.\n\n**Question Variants:**\n- محتاجين تعرفوا إيه قبل ما أرشح البرنامج؟\n- إيه الأسئلة اللي هتسألوهالي عن المحل؟\n- إزاي أشرح احتياجات شغلي؟\n- إيه التفاصيل اللي تساعدكم تحددوا النظام المناسب؟\n- هل نوع النشاط بيأثر على اختيار البرنامج؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "9e1f8ac0fec24608",
+      "chunk_index": 59,
+      "chunk_type": "faq",
+      "section_path": "FAQ: إيه المعلومات المطلوبة قبل ترشيح Select POS؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS مناسب لو عندي أكتر من كاشير في نفس الفرع؟\n\n**Question:**\n\nعندي أكتر من كاشير في نفس المحل، هل Select POS مناسب؟\n\n**Answer:**\n\nSelect POS بيدعم تعدد أجهزة الكاشير داخل الفرع. لازم نحدد عدد الأجهزة وطريقة تشغيلها عشان نتأكد من ملاءمة الإعداد المطلوب.\n\n**Question Variants:**\n- عندي 3 كاشيرات في نفس الفرع، ينفع؟\n- هل البرنامج بيدعم أكتر من نقطة بيع؟\n- أقدر أشغل كذا كاشير في نفس المحل؟\n- هل تعدد الكاشير متاح داخل الفرع الواحد؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "2821b7380069627b",
+      "chunk_index": 60,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS مناسب لو عندي أكتر من كاشير في نفس الفرع؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS مناسب لو ببيع بأكتر من وحدة قياس؟\n\n**Question:**\n\nعندي منتجات بتتباع بالقطعة والكرتونة والمتر، هل البرنامج مناسب؟\n\n**Answer:**\n\nSelect POS بيدعم تعدد الوحدات والتحويل بينها. لازم نحدد طبيعة الأصناف ووحدات القياس والتحويلات المطلوبة للتأكد من ملاءمة طريقة العمل.\n\n**Question Variants:**\n- عندي منتجات بوحدات مختلفة، ينفع؟\n- أبيع نفس الصنف بالقطعة وبالكرتونة، هل البرنامج مناسب؟\n- عندي محل سيراميك، هل وحدات المتر والكرتونة مدعومة؟\n- هل ممكن كل صنف يكون له تحويل مختلف؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "f22da16e1bf66342",
+      "chunk_index": 61,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS مناسب لو ببيع بأكتر من وحدة قياس؟"
+    }
+  },
+  {
+    "page_content": "### FAQ: هل Select POS مناسب لو محتاج إدارة مبيعات ومخزون فقط؟\n\n**Question:**\n\nأنا محتاج مبيعات ومخزون وتقارير، هل لازم أستخدم كل وظائف البرنامج؟\n\n**Answer:**\n\nSelect POS بيضم وظائف للمبيعات والمخزون والمشتريات والمصروفات والحسابات والتقارير. تحديد الوظائف المستخدمة ومدى ملاءمة البرنامج بيعتمد على احتياجات النشاط وإعداداته.\n\n**Question Variants:**\n- أنا محتاج مبيعات ومخزون بس، هل ينفع؟\n- هل لازم أستخدم كل أجزاء البرنامج؟\n- عندي احتياجات بسيطة، هل البرنامج مناسب؟\n- أقدر أركز على الوظائف اللي محتاجها؟\n- هل البرنامج مناسب لو هدفي تنظيم البيع والمخزون؟",
+    "metadata": {
+      "document_id": "doc_5cd72d236109b6c7",
+      "source": "Data/raw/POS/02_faq.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "faq",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "b40b59c32f3f5a1a",
+      "chunk_index": 62,
+      "chunk_type": "faq",
+      "section_path": "FAQ: هل Select POS مناسب لو محتاج إدارة مبيعات ومخزون فقط؟"
+    }
+  },
+  {
+    "page_content": "# Product Knowledge – Select POS\n\n## 1. تعريف Select POS\n\nSelect POS هو نظام نقاط بيع وإدارة أعمال يساعد الشركات والمحلات والأنشطة التجارية على إدارة المبيعات والفواتير والأصناف والمخزون والعملاء والموردين والمشتريات والمصروفات والحسابات والتقارير.\n\nيستهدف النظام الأنشطة التجارية المحلية المختلفة، مثل المحلات التجارية، ومحلات الملابس، والسوبر ماركت، ومحلات العطور، والمطاعم، والكافيهات، والأنشطة التي تعتمد على التوصيل، ومحلات السيراميك، وغيرها من الأنشطة التجارية المحلية.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "48c94fe8922afea4",
+      "chunk_index": 0,
+      "chunk_type": "product_knowledge",
+      "section_path": "Product Knowledge – Select POS > 1. تعريف Select POS"
+    }
+  },
+  {
+    "page_content": "## 2. هيكل Select POS\n\nيعتمد Select POS على الهيكل التالي: شركة واحدة، وفرع واحد، ومخزن واحد، وأكثر من نقطة بيع أو كاشير.\n\nيدعم Select POS ما يلي:\n\n* إضافة شركة واحدة.\n* إضافة فرع واحد.\n* إضافة أكثر من نقطة بيع أو كاشير.\n* إضافة مخزن واحد.\n* إضافة المستخدمين وإدارة صلاحياتهم.\n* العمل دون الحاجة إلى الإنترنت.\n* النسخ الاحتياطي.\n* فترة تدريب على البرنامج.\n* نظام الشيفتات.\n* العروض والخصومات، سواء بالنسبة المئوية أو بقيمة محددة.\n* التعامل مع أكثر من وحدة للصنف وتحويل الوحدات.\n* استخدام الباركود وأجهزة المسح الضوئي.\n* استخدام الميزان حسب إعدادات النشاط.\n* الطباعة.\n* إدارة المبيعات والمشتريات والمخزون والحسابات والمصروفات.\n* عرض التقارير المختلفة.\n\n### 2.1 السعر والدعم والملكية\n\n* سعر Select POS هو 4,000 جنيه مصري، تُدفع مرة واحدة.\n* يتوفر دعم فني مجاني لمدة سنة.\n* تتوفر صيانة وتحديثات للبرنامج سنويًا.\n* يعتمد البرنامج على الملكية، وليس على باقات أو اشتراك شهري.\n* يكون البرنامج ملكًا للعميل.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "67b49e6407f94b52",
+      "chunk_index": 1,
+      "chunk_type": "product_knowledge",
+      "section_path": "2. هيكل Select POS > 2.1 السعر والدعم والملكية"
+    }
+  },
+  {
+    "page_content": "## 3. الشركة والفرع والمخزن ونقاط البيع\n\n### 3.1 الشركة\n\nيدعم Select POS إضافة بيانات شركة واحدة.\n\n### 3.2 الفرع\n\nيدعم النظام التعامل مع فرع واحد.\n\n### 3.3 المخزن\n\nيدعم النظام مخزنًا واحدًا. ويمكن من خلاله:\n\n* تحديد مكان الصنف داخل المخزن، مثل الرف والعمود والقسم.\n* متابعة أرصدة المخزون.\n* متابعة حركة المخزون.\n\n### 3.4 نقاط البيع والكاشير\n\nيمكن إضافة أكثر من نقطة بيع داخل الفرع.\n\n### 3.5 الخلاصة\n\nيمكن أن يكون لدى العميل شركة واحدة، وفرع واحد، ومخزن واحد، وأكثر من كاشير أو نقطة بيع.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "9d84811860de7a7d",
+      "chunk_index": 2,
+      "chunk_type": "product_knowledge",
+      "section_path": "3. الشركة والفرع والمخزن ونقاط البيع > 3.5 الخلاصة"
+    }
+  },
+  {
+    "page_content": "## 4. المستخدمون والصلاحيات\n\nيدعم النظام إضافة المستخدمين وإدارة صلاحياتهم حسب المهام التي يقومون بها، مع إمكانية إضافة عدد غير محدود من المستخدمين، وفقًا للمعلومات المتاحة عن المنتج.\n\nتشمل الصلاحيات المرتبطة بالنظام:\n\n* المبيعات.\n* المشتريات.\n* حذف الفواتير.\n* تعديل الأسعار.\n* الخصومات.\n* التقارير.\n* المخزون.\n* الحسابات.\n\nيمكن منح كل مستخدم الصلاحيات المناسبة لطبيعة عمله.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "0cec79ae3c778ac4",
+      "chunk_index": 3,
+      "chunk_type": "product_knowledge",
+      "section_path": "4. المستخدمون والصلاحيات"
+    }
+  },
+  {
+    "page_content": "## 5. العملاء والموردون\n\n### 5.1 العملاء\n\nيمكن من خلال النظام:\n\n* إضافة العملاء وبياناتهم.\n* ربط العميل بالحسابات.\n* تسجيل الرصيد الافتتاحي.\n* إجراء البيع الآجل.\n* سداد الفواتير الآجلة.\n* تسوية حساب العميل.\n* استخراج كشف حساب العميل.\n* متابعة مديونية العملاء.\n* تسجيل العميل أثناء إنشاء الفاتورة.\n\n### 5.2 الموردون\n\nيمكن من خلال النظام:\n\n* إضافة الموردين وبياناتهم.\n* ربط الموردين بالحسابات.\n* تسجيل الأرصدة الافتتاحية.\n* تسوية حساب المورد.\n* استخراج كشف حساب المورد.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "89a3a4a7d4d31c43",
+      "chunk_index": 4,
+      "chunk_type": "product_knowledge",
+      "section_path": "5. العملاء والموردون > 5.2 الموردون"
+    }
+  },
+  {
+    "page_content": "## 6. إدارة الأصناف\n\nيدعم النظام الوظائف التالية:\n\n* إنشاء مجموعات الأصناف وإضافة عدد كبير من الأصناف وإنشاء بطاقة لكل صنف.\n* البحث عن الصنف بالاسم أو الكود.\n* إدخال الصنف أو الوحدة عن طريق الباركود.\n* استخدام جهاز المسح الضوئي، بما في ذلك داخل الفاتورة.\n* استخدام الميزان حسب إعدادات النشاط.\n* تحديد أسعار البيع، مثل سعر التجزئة أو السعر العام، وسعر نصف الجملة، وسعر الجملة.\n* تغيير أسعار الأصناف وحدود الأصناف ومكان الصنف.\n* تحديد مكان الصنف داخل المخزن، مثل الرف والعمود والقسم.\n* تغيير التكلفة الثابتة وإعادة حساب تكلفة صنف أو تكلفة جميع الأصناف.\n* معرفة رصيد الصنف والكميات الداخلة والخارجة وإجمالي التكلفة من بطاقة الصنف وحدود الصنف.\n* إنشاء وطباعة الباركود باستخدام تصميمات مختلفة، مع إمكانية إظهار السعر على الباركود.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "2dd85702edd825b4",
+      "chunk_index": 5,
+      "chunk_type": "product_knowledge",
+      "section_path": "6. إدارة الأصناف"
+    }
+  },
+  {
+    "page_content": "## 7. تعدد الوحدات وتحويل الوحدات\n\nيدعم Select POS التعامل مع أكثر من وحدة للصنف. ويمكن:\n\n* إضافة أكثر من وحدة للصنف.\n* تحديد معامل التحويل بين الوحدات.\n* التعامل مع الوحدات الكبيرة والصغيرة.\n\nمثال عام: يمكن تعريف وحدة كبيرة مثل «دستة» وربطها بعدد معين من القطع، حسب إعدادات الصنف.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "644004ef85d8a812",
+      "chunk_index": 6,
+      "chunk_type": "product_knowledge",
+      "section_path": "7. تعدد الوحدات وتحويل الوحدات"
+    }
+  },
+  {
+    "page_content": "## 8. محلات السيراميك\n\nيدعم Select POS احتياجات محلات السيراميك التي تعتمد على التعامل مع الأصناف بأكثر من وحدة، مثل المتر والكرتونة والبلاطة.\n\n### 8.1 تحويل الوحدات في السيراميك\n\nيمكن تعريف معامل التحويل بين الوحدات حسب إعدادات الصنف. وفي حالة الكرتونة، يمكن تحديد عدد البلاطات التي تحتوي عليها الكرتونة حسب الصنف؛ لأن عدد البلاطات داخل الكرتونة قد يختلف من صنف سيراميك إلى آخر.\n\nمثال توضيحي: يمكن تعريف صنف سيراميك بوحدات المتر والبلاطة والكرتونة، مع تحديد معامل التحويل بين هذه الوحدات وفقًا لإعدادات الصنف.\n\n### 8.2 مميزات Select POS المناسبة لمحلات السيراميك\n\nتشمل المميزات ذات الصلة:\n\n* تعدد الوحدات وتحويل الوحدات.\n* إدارة الأصناف وتحديد أسعار البيع.\n* الباركود.\n* إدارة المخزون.\n* المبيعات والمشتريات.\n* إدارة العملاء والموردين.\n* الحسابات والتقارير.\n\nلا يُفترض وجود قيمة ثابتة لعدد البلاطات داخل الكرتونة؛ إذ يتم تحديد ذلك وفقًا لإعدادات كل صنف.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "72ae4817a4b325da",
+      "chunk_index": 7,
+      "chunk_type": "product_knowledge",
+      "section_path": "8. محلات السيراميك > 8.2 مميزات Select POS المناسبة لمحلات السيراميك"
+    }
+  },
+  {
+    "page_content": "## 9. إدارة المخزون وحركة المخزن\n\nيدعم النظام إدارة مخزن واحد، وتشمل الوظائف:\n\n* الأرصدة الافتتاحية.\n* استلام المخزون وصرف المخزون.\n* أذون الاستلام وأذون الصرف.\n* تسجيل هالك الأصناف والمواد.\n* صرف الهدايا والعينات.\n* جرد المخزون.\n* متابعة حركة المخزون وأرصدته.\n\nتتوفر تقارير تفصيلية وإجمالية لحركة المخزون، مثل تقارير الصرف والهالك والاستلام والجرد والأرصدة الافتتاحية.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "6210454f55b59cf3",
+      "chunk_index": 8,
+      "chunk_type": "product_knowledge",
+      "section_path": "9. إدارة المخزون وحركة المخزن"
+    }
+  },
+  {
+    "page_content": "## 10. المبيعات ونقطة البيع\n\nيدعم Select POS البيع الفوري من خلال نقطة البيع. ويمكن:\n\n* إنشاء فاتورة بيع وتوليد رقم الفاتورة تلقائيًا.\n* إنشاء رقم التصريح أو الإذن حسب إعدادات النظام.\n* البحث عن الصنف بالاسم أو الكود، واستخدام الباركود والماسح الضوئي.\n* إضافة العميل أثناء إنشاء الفاتورة.\n* اختيار نوع السعر: تجزئة أو نصف جملة أو جملة.\n* إضافة خصم بالنسبة المئوية أو بقيمة محددة.\n* إضافة الضريبة عند الحاجة.\n* إجراء البيع الآجل.\n* تعليق الفاتورة واستكمال الفاتورة المعلقة.\n* طباعة الفاتورة.\n\n### 10.1 مرتجع المبيعات\n\nيدعم النظام إنشاء فاتورة مرتجع مبيعات؛ أي يمكن تنفيذ مرتجع المبيعات كعملية داخل النظام، وليس مجرد تقرير.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "a81348d13247104c",
+      "chunk_index": 9,
+      "chunk_type": "product_knowledge",
+      "section_path": "10. المبيعات ونقطة البيع > 10.1 مرتجع المبيعات"
+    }
+  },
+  {
+    "page_content": "## 11. طرق الدفع\n\nيدعم النظام طرق دفع متعددة:\n\n* الدفع النقدي.\n* الشيك.\n* MasterCard.\n* Visa.\n* التحويل البنكي.\n* المحافظ الإلكترونية.\n* الدفع الإلكتروني.\n* الدفع الآجل.\n\nكما يدعم استخدام أكثر من طريقة دفع في الفاتورة نفسها. مثال: يمكن للعميل دفع جزء من قيمة الفاتورة نقدًا والجزء الآخر باستخدام Visa.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "fa4c805fdf60e918",
+      "chunk_index": 10,
+      "chunk_type": "product_knowledge",
+      "section_path": "11. طرق الدفع"
+    }
+  },
+  {
+    "page_content": "## 12. العروض والخصومات\n\nيدعم Select POS:\n\n* العروض.\n* الخصومات بالنسبة المئوية.\n* الخصومات بقيمة محددة.\n\nيمكن استخدام صلاحيات المستخدمين للتحكم في العمليات المتعلقة بالخصومات، وفقًا للصلاحيات المحددة لكل مستخدم.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "c7c858b18067e6c6",
+      "chunk_index": 11,
+      "chunk_type": "product_knowledge",
+      "section_path": "12. العروض والخصومات"
+    }
+  },
+  {
+    "page_content": "## 13. اليومية والشيفتات\n\nيدعم النظام نظام الشيفتات وإدارة اليومية. ويمكن:\n\n* فتح الشيفت.\n* تحديد الرصيد الافتتاحي.\n* تسجيل عمليات البيع أثناء الشيفت.\n* حساب إجمالي المبيعات والنقدية.\n* إغلاق الشيفت.\n* إجراء تسوية الشيفت.\n* استخراج تقرير الشيفت.\n* إنشاء اليومية النقدية وإغلاقها وفتح يومية جديدة.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "bae77e48178a2950",
+      "chunk_index": 12,
+      "chunk_type": "product_knowledge",
+      "section_path": "13. اليومية والشيفتات"
+    }
+  },
+  {
+    "page_content": "## 14. الفواتير المعلقة\n\nيدعم النظام تعليق الفاتورة والعودة إليها لاحقًا واستكمال عملية البيع.\n\nتناسب هذه الخاصية الأنشطة التي تحتاج إلى إدارة أكثر من طلب في الوقت نفسه، مثل المطاعم والكافيهات.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "2eb88dddc7fac8cd",
+      "chunk_index": 13,
+      "chunk_type": "product_knowledge",
+      "section_path": "14. الفواتير المعلقة"
+    }
+  },
+  {
+    "page_content": "## 15. المطاعم والكافيهات\n\nيدعم Select POS احتياجات المطاعم والكافيهات. ويمكن:\n\n* إنشاء وإدارة قائمة الطعام.\n* إضافة الأصناف إلى القائمة وإزالتها.\n* إنشاء الطاولات وتقسيمها على صالات.\n* نقل الطلب من طاولة إلى أخرى.\n* دمج الطاولات وفصل الحساب.\n* حجز الطاولات.\n* تعليق الفاتورة واستكمالها.\n* نقل الفاتورة.\n* إضافة طلب آخر.\n* طباعة طلبات المطبخ.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "0062ddfdf7a53cdd",
+      "chunk_index": 14,
+      "chunk_type": "product_knowledge",
+      "section_path": "15. المطاعم والكافيهات"
+    }
+  },
+  {
+    "page_content": "## 16. الطاولات والصالات\n\nفي المطاعم والكافيهات، يمكن إنشاء الطاولات وتقسيمها على صالات، ونقل الطلبات بين الطاولات، ودمج الطاولات، وفصل الحساب، وإدارة الطلبات المرتبطة بالطاولات.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "da273c29eef4a2a2",
+      "chunk_index": 15,
+      "chunk_type": "product_knowledge",
+      "section_path": "16. الطاولات والصالات"
+    }
+  },
+  {
+    "page_content": "## 17. التوصيل\n\nيدعم النظام إدارة عمليات التوصيل. ويمكن:\n\n* تسجيل مندوبي التوصيل.\n* إدارة عمليات التوصيل.\n* متابعة عملية التوصيل حتى وصول الطلب.\n* متابعة عملية التحصيل.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "a6247762ea835fdd",
+      "chunk_index": 16,
+      "chunk_type": "product_knowledge",
+      "section_path": "17. التوصيل"
+    }
+  },
+  {
+    "page_content": "## 18. محلات العطور\n\nيدعم النظام احتياجات محلات العطور التي تعتمد على التركيبات. ويمكن التعامل مع:\n\n* تركيبات العطور.\n* نوع التركيبة.\n* الوحدة والكمية.\n* اسم الصنف.\n\nويتم التعامل مع الأصناف والأسعار والمخزون والمبيعات حسب إعدادات النشاط.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "7b19ffb0cd9e0f30",
+      "chunk_index": 17,
+      "chunk_type": "product_knowledge",
+      "section_path": "18. محلات العطور"
+    }
+  },
+  {
+    "page_content": "## 19. المشتريات\n\nيدعم النظام:\n\n* فواتير المشتريات.\n* مرتجع المشتريات.\n* إدارة الموردين.\n* تسجيل أرصدة الموردين.\n* تسوية حسابات الموردين.\n* متابعة حركة المشتريات.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "4d5682d43c4d0cdf",
+      "chunk_index": 18,
+      "chunk_type": "product_knowledge",
+      "section_path": "19. المشتريات"
+    }
+  },
+  {
+    "page_content": "## 20. المصروفات\n\nيمكن من خلال النظام:\n\n* إضافة أنواع المصروفات، مثل الكهرباء والغاز، وأنواع أخرى حسب احتياج النشاط.\n* تسجيل المصروف.\n* كتابة وصف أو بيان للمصروف.\n* تسجيل قيمة المصروف.\n* استخراج تقارير المصروفات التفصيلية والإجمالية.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "837b7fe2b813cbe2",
+      "chunk_index": 19,
+      "chunk_type": "product_knowledge",
+      "section_path": "20. المصروفات"
+    }
+  },
+  {
+    "page_content": "## 21. الحسابات والخزائن والبنوك\n\nيدعم النظام:\n\n* متابعة حركة الحسابات.\n* الإيداعات والمسحوبات.\n* إضافة الخزائن.\n* إضافة الحسابات البنكية.\n* ربط العملاء والموردين بالحسابات.\n* تسجيل الأرصدة الافتتاحية.\n* تسوية الحسابات.\n* سداد الفواتير الآجلة.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "b51f765b4bebf2ed",
+      "chunk_index": 20,
+      "chunk_type": "product_knowledge",
+      "section_path": "21. الحسابات والخزائن والبنوك"
+    }
+  },
+  {
+    "page_content": "## 22. الطباعة\n\nيدعم Select POS خيارات متعددة للطباعة، منها:\n\n* طباعة فواتير البيع.\n* استخدام طابعات فواتير POS.\n* استخدام طابعات A4.\n* طباعة الباركود.\n* استخدام أكثر من طابعة.\n* طباعة طلبات المطبخ في المطاعم والكافيهات.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "3f66505393fade52",
+      "chunk_index": 21,
+      "chunk_type": "product_knowledge",
+      "section_path": "22. الطباعة"
+    }
+  },
+  {
+    "page_content": "## 23. التقارير\n\n### 23.1 تقارير المبيعات\n\n* إجمالي أرباح اليوم.\n* تفاصيل أرباح اليوم.\n* إجمالي المبيعات خلال فترة.\n* تفاصيل المبيعات خلال فترة.\n* تقارير مرتجع المبيعات وفواتير مرتجع المبيعات.\n\n### 23.2 تقارير المشتريات\n\n* تقارير المشتريات.\n* تقارير مرتجع المشتريات.\n\n### 23.3 تقارير الحسابات\n\n* كشف الحساب.\n* حركة الحساب.\n* كشف حساب العملاء.\n* كشف حساب الموردين.\n* مديونيات العملاء.\n\n### 23.4 تقارير المصروفات\n\n* تقرير المصروفات التفصيلي.\n* تقرير المصروفات الإجمالي.\n\n### 23.5 تقارير الخصومات\n\n* الخصومات الممنوحة.\n* الخصومات المكتسبة.\n\n### 23.6 تقارير المخزون\n\n* تقرير صرف المخزون.\n* تقرير الهالك.\n* تقرير استلام المخزون.\n* تقرير الجرد.\n* تقرير الأرصدة الافتتاحية.\n* أرصدة الأصناف.\n\n### 23.7 تقارير حدود المخزون\n\nيمكن معرفة:\n\n* الأصناف التي وصلت إلى أقل من نقطة إعادة الطلب.\n* الأصناف الأقل من الحد الأدنى.\n* الأصناف التي تجاوزت الحد الأقصى.\n* الأصناف التي لم يتم بيعها.\n\n### 23.8 تقارير الأصناف\n\n* أسعار الأصناف.\n* الأصناف الأكثر مبيعًا.\n* أرباح الأصناف.\n\n### 23.9 تقارير الضرائب\n\n* ضريبة القيمة المضافة المدفوعة والمحصلة.\n* ضريبة الخدمة المدفوعة والمحصلة.\n\n### 23.10 تقارير الشيفتات\n\n* إجمالي المبيعات.\n* النقدية.\n* تسوية الشيفت.\n* تقرير الشيفت.\n\n### 23.11 استعلام عن سعر\n\nيمكن الاستعلام عن سعر الصنف.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "54445b1947482a29",
+      "chunk_index": 22,
+      "chunk_type": "product_knowledge",
+      "section_path": "23. التقارير > 23.11 استعلام عن سعر"
+    }
+  },
+  {
+    "page_content": "## 24. ربط النشاط التجاري بمميزات Select POS\n\n### 24.1 المحلات التجارية\n\nنقطة البيع، والمبيعات، والأصناف، والباركود، والماسح الضوئي، والمخزون، والمشتريات، والعملاء والموردون، والمصروفات، والحسابات، والتقارير.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "a62f6bd7bec01520",
+      "chunk_index": 23,
+      "chunk_type": "product_knowledge",
+      "section_path": "24. ربط النشاط التجاري بمميزات Select POS > 24.1 المحلات التجارية"
+    }
+  },
+  {
+    "page_content": "### 24.2 محلات الملابس\n\nإدارة الأصناف، والباركود، والماسح الضوئي، وتعدد الوحدات، والأسعار، والمبيعات، والمخزون، والمشتريات، والعملاء، والموردون، والتقارير.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "ed84e908f2b99784",
+      "chunk_index": 24,
+      "chunk_type": "product_knowledge",
+      "section_path": "24. ربط النشاط التجاري بمميزات Select POS > 24.2 محلات الملابس"
+    }
+  },
+  {
+    "page_content": "### 24.3 السوبر ماركت\n\nنقطة البيع، والباركود، والماسح الضوئي، والميزان حسب إعدادات النشاط، وتعدد الوحدات، والمخزون، والمشتريات، والأسعار، والمبيعات، وطرق الدفع المختلفة، والتقارير.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "d75bbe2b829bc832",
+      "chunk_index": 25,
+      "chunk_type": "product_knowledge",
+      "section_path": "24. ربط النشاط التجاري بمميزات Select POS > 24.3 السوبر ماركت"
+    }
+  },
+  {
+    "page_content": "### 24.4 محلات العطور\n\nنقطة البيع، والتركيبات، والأصناف، والوحدات، والكميات، والأسعار، والمخزون، والمبيعات، والعملاء، والموردون، والتقارير.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "f779642d4e572328",
+      "chunk_index": 26,
+      "chunk_type": "product_knowledge",
+      "section_path": "24. ربط النشاط التجاري بمميزات Select POS > 24.4 محلات العطور"
+    }
+  },
+  {
+    "page_content": "### 24.5 المطاعم والكافيهات\n\nنقطة البيع، وقائمة الطعام، والطاولات، والصالات، وحجز الطاولات، ونقل الطلبات بين الطاولات، ودمج الطاولات، وفصل الحساب، والفواتير المعلقة، وإضافة طلبات أخرى، وطباعة طلبات المطبخ، والتوصيل، والمبيعات، والمخزون، والمصروفات، والحسابات، والتقارير.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "6c769ceb29710339",
+      "chunk_index": 27,
+      "chunk_type": "product_knowledge",
+      "section_path": "24. ربط النشاط التجاري بمميزات Select POS > 24.5 المطاعم والكافيهات"
+    }
+  },
+  {
+    "page_content": "### 24.6 الأنشطة التي تعتمد على التوصيل\n\nإدارة التوصيل، وتسجيل مندوبي التوصيل، ومتابعة الطلبات، ومتابعة التحصيل، والمبيعات، والعملاء، والحسابات.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "ab6ddaeceefc5ac4",
+      "chunk_index": 28,
+      "chunk_type": "product_knowledge",
+      "section_path": "24. ربط النشاط التجاري بمميزات Select POS > 24.6 الأنشطة التي تعتمد على التوصيل"
+    }
+  },
+  {
+    "page_content": "### 24.7 محلات السيراميك\n\nنقطة البيع، وإدارة الأصناف، وتعدد الوحدات وتحويلها، والتعامل بالمتر والكرتونة والبلاطة، وتحديد معامل التحويل وعدد البلاطات داخل الكرتونة حسب إعداد الصنف، والباركود، والمبيعات، والمشتريات، والمخزون، والعملاء والموردون، والحسابات، والتقارير.",
+    "metadata": {
+      "document_id": "doc_d4d57b4de51ccab3",
+      "source": "Data/raw/POS/product_knowledge.md",
+      "products": [
+        "Select POS"
+      ],
+      "scope": "product",
+      "knowledge_type": "product_knowledge",
+      "language": "ar",
+      "prompt_version": "1.0",
+      "product": "Select POS",
+      "chunk_id": "84d1ef3bef06cdeb",
+      "chunk_index": 29,
+      "chunk_type": "product_knowledge",
+      "section_path": "24. ربط النشاط التجاري بمميزات Select POS > 24.7 محلات السيراميك"
+    }
+  }
+]
